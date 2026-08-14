@@ -1,6 +1,12 @@
 Welcome to the Design wiki!
 
 Problems 
+- Emotion recognition
+- Side-quests: Breaking out the routine
+- Reading on a smartphone
+- Ludopathy Uniandes
+
+
 
 Interviews format 
 
