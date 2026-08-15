@@ -362,8 +362,8 @@ sleeping until late afternoon without engaging in any structured or demanding ac
 
 ## 5. User Journey Maps
 
-### Journey Map 1: [User Persona / Problem]
-* **Flow Description:** Emotions - Santiago's Journey Map - Navigating an emotion he doesn’t know how to process
+### Journey Map 1: Emotions - Santiago's Journey Map
+* **Flow Description:** Navigating an emotion he doesn’t know how to process
 * **Visual Diagram:**
 
 <img width="1260" height="653" alt="Screenshot 2026-08-14 at 9 05 41 PM" src="https://github.com/user-attachments/assets/95e17676-1393-47c8-8cb7-da43c8f36683" />
