@@ -99,13 +99,11 @@ The following recordings and transcripts document the interviews conducted by th
 
 ---
 
-## 3. Interview Summary Podcast & Transcripts
+## 3. Interview Summary Podcast
 
-* **Summary Podcast (Max 5 minutes):** [Link to audio file / Podcast embed]
-* **Full Audio Recordings & Transcripts:**
-  * **Interview 1 (Felipe Gaitan):** [Transcripción](https://github.com/user-attachments/files/31090692/transcripcion-entrevista-felipegaitan.md)
-  * **Interview 2 ([Member Name]):** [Link to Audio / Transcript]
-  * **Interview 3 ([Member Name]):** [Link to Audio / Transcript]
+The following podcast summarizes the main findings from the interviews and includes short parts from each one. The complete transcripts and recordings (when authorized) are included in the individual evidence at the end of the previous section.
+
+- Podcast: [Add podcast link]
 
 ---
 
