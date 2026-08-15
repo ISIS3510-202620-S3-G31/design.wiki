@@ -4,7 +4,7 @@ Welcome to our project wiki for **ISIS-3510: Mobile Applications Development**.
 
 ---
 
-## 👥 Team Members
+## Team Members
 
 * Felipe Gaitán
 * David Elías
@@ -13,7 +13,7 @@ Welcome to our project wiki for **ISIS-3510: Mobile Applications Development**.
 
 ---
 
-## 📑 Deliverables
+## Deliverables
 
 * 🚀 **[MS2 – Design Thinking Process Practice](./MS2)**
 * ⚪ MS3 *(Coming soon)*
