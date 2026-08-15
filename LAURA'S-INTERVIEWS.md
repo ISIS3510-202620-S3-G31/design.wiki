@@ -216,53 +216,53 @@ Perooooo, si no, me tocaría pensar en itnar recordar qué hice, revisaría mi g
 MA 
 
 [5:58 PM, 09/08/2026] lau: Cuéntame la última vez que alguien te preguntó cómo estabas y no supiste bien qué responder. ¿Qué pasó?
-[6:00 PM, 09/08/2026] Queen ❤️: La última vez fue la semana pasada, cuando paso el accidente con Silvio!!que me preguntaron como estaba y no supe que responder
+[6:00 PM, 09/08/2026] Queen : La última vez fue la semana pasada, cuando paso el accidente con Silvio!!que me preguntaron como estaba y no supe que responder
 [6:01 PM, 09/08/2026] lau: ou
 [6:01 PM, 09/08/2026] lau: ¿Qué terminaste respondiendo? ¿Y qué hiciste después?
-[6:02 PM, 09/08/2026] Queen ❤️: Respondí más o menos y se me llorociaron los ojos
-[6:02 PM, 09/08/2026] Queen ❤️: Después respire le pedí mucha fortaleza a Dios
-[6:02 PM, 09/08/2026] Queen ❤️: Para estar tranquila y entender lo que vivi
+[6:02 PM, 09/08/2026] Queen : Respondí más o menos y se me llorociaron los ojos
+[6:02 PM, 09/08/2026] Queen : Después respire le pedí mucha fortaleza a Dios
+[6:02 PM, 09/08/2026] Queen : Para estar tranquila y entender lo que vivi
 [6:03 PM, 09/08/2026] lau: y terminaste entendiendo?
-[6:04 PM, 09/08/2026] Queen ❤️: Si amor!! Que no todo se puede controlar, que hay cosas y situaciones que solo pasan y ya
-[6:04 PM, 09/08/2026] Queen ❤️: Que la vida puede cambiar en un segundo
+[6:04 PM, 09/08/2026] Queen : Si amor!! Que no todo se puede controlar, que hay cosas y situaciones que solo pasan y ya
+[6:04 PM, 09/08/2026] Queen : Que la vida puede cambiar en un segundo
 [6:05 PM, 09/08/2026] lau: ooo es verdad
 [6:05 PM, 09/08/2026] lau: siguiente
 [6:05 PM, 09/08/2026] lau: Cuéntame del último día que terminaste raro o mal sin tener claro por qué. ¿Cómo fue ese día?
-[6:07 PM, 09/08/2026] Queen ❤️: Un día que termine de hacer todas las cosas aquí en la casa de Kelly y Silvio se comportó muy grosero conmigo y yo decía !! Porque tengo que pasar por esto sin tener la necesidad , porque me someti a esto
+[6:07 PM, 09/08/2026] Queen : Un día que termine de hacer todas las cosas aquí en la casa de Kelly y Silvio se comportó muy grosero conmigo y yo decía !! Porque tengo que pasar por esto sin tener la necesidad , porque me someti a esto
 [6:10 PM, 09/08/2026] lau: pero si sabias la razon de porque te sentias mal ? o la descubirste despeus?
-[6:11 PM, 09/08/2026] Queen ❤️: pero si sabias la razon de porque te sentias mal ? o la descubirste despeus?
+[6:11 PM, 09/08/2026] Queen : pero si sabias la razon de porque te sentias mal ? o la descubirste despeus?
 Si sabía desde el momento que me senti mal
 [6:12 PM, 09/08/2026] lau: Cuentame entonces  ¿Cómo hiciste para saber qué teestaba pasando?
-[6:13 PM, 09/08/2026] Queen ❤️: Pues porque ahí mismo sentí  la molestia
+[6:13 PM, 09/08/2026] Queen : Pues porque ahí mismo sentí  la molestia
 [6:14 PM, 09/08/2026] lau: ¿Le contaste a alguien? ¿Cómo se dio esa conversación?
-[6:19 PM, 09/08/2026] Queen ❤️: Primero hablé con Dios , para que me diera mucha fortaleza 
+[6:19 PM, 09/08/2026] Queen  Primero hablé con Dios , para que me diera mucha fortaleza 
 Y después le conté a ti tía y me hizo caer en cuenta que yo estaba allí por mi propia desicion
-[6:19 PM, 09/08/2026] Queen ❤️: Y que tenía que trabajar en mi fortaleza
+[6:19 PM, 09/08/2026] Queen : Y que tenía que trabajar en mi fortaleza
 [6:20 PM, 09/08/2026] lau: umju
 [6:22 PM, 09/08/2026] lau: ¿Qué papel jugó el celular en ese rato?
-[6:24 PM, 09/08/2026] Queen ❤️: ¿Qué papel jugó el celular en ese rato?
+[6:24 PM, 09/08/2026] Queen : ¿Qué papel jugó el celular en ese rato?
 No entiendo la pregunta
 [6:24 PM, 09/08/2026] lau: si osea en el momento en el que te sentias mal que papel jugo el celular
-[6:25 PM, 09/08/2026] Queen ❤️: si osea en el momento en el que te sentias mal que papel jugo el celular
+[6:25 PM, 09/08/2026] Queen : si osea en el momento en el que te sentias mal que papel jugo el celular
 Ninguno
-[6:25 PM, 09/08/2026] Queen ❤️: Que podía hacer el celular por mi
+[6:25 PM, 09/08/2026] Queen : Que podía hacer el celular por mi
 [6:26 PM, 09/08/2026] lau: esta bien
 [6:26 PM, 09/08/2026] lau: ¿Alguna vez has intentado algo para entender mejor cómo te sientes o para sentirte mejor? Lo que sea: escribir, una app, hablar
 con alguien, salir a caminar.
-[6:28 PM, 09/08/2026] Queen ❤️: Si en el mismo instante que me ocurre lo medito lo pienso lo analizó y dijo que me está enseñando la situación 
+[6:28 PM, 09/08/2026] Queen : Si en el mismo instante que me ocurre lo medito lo pienso lo analizó y dijo que me está enseñando la situación 
 Y si no lo logro lo hablo con alguien
 [6:28 PM, 09/08/2026] lau: vale vale muy util
 [6:28 PM, 09/08/2026] lau: Cuéntame de la última vez que te guardaste algo que sentías y no lo dijiste. ¿Qué te hizo no decirlo?
-[6:30 PM, 09/08/2026] Queen ❤️: Cuéntame de la última vez que te guardaste algo que sentías y no lo dijiste. ¿Qué te hizo no decirlo?
+[6:30 PM, 09/08/2026] Queen : Cuéntame de la última vez que te guardaste algo que sentías y no lo dijiste. ¿Qué te hizo no decirlo?
 Uyyy esa me toca pensarla  mas
 [6:31 PM, 09/08/2026] lau: vale
 [6:40 PM, 09/08/2026] lau: te espero no hay problema
-[7:10 PM, 09/08/2026] Queen ❤️: Fui una vez que no estaba de acuerdo con tu papi sobre  algo que me dijo me hizo sentir triste y que mi opinión no contaba  y  no le dije nada en ese momento!! No le dije nada porque no quería seguir peleando
+[7:10 PM, 09/08/2026] Queen : Fui una vez que no estaba de acuerdo con tu papi sobre  algo que me dijo me hizo sentir triste y que mi opinión no contaba  y  no le dije nada en ese momento!! No le dije nada porque no quería seguir peleando
 [7:14 PM, 09/08/2026] lau: ay hola ma
 [7:14 PM, 09/08/2026] lau: jejeje
 [7:15 PM, 09/08/2026] lau: Si te preguntara cómo estuviste la semana pasada, ¿te acuerdas? ¿De dónde sacarías esa respuesta?
-[7:38 PM, 09/08/2026] Queen ❤️: Si me acuerdo porque estuve en New York jejejje estuve bien Pero a la vez con nostalgia porque quería vivir la experiencia con ustedes jejej
-[7:39 PM, 09/08/2026] Queen ❤️: De dónde sacaría la repuesta de mis recuerdos jejejje
+[7:38 PM, 09/08/2026] Queen : Si me acuerdo porque estuve en New York jejejje estuve bien Pero a la vez con nostalgia porque quería vivir la experiencia con ustedes jejej
+[7:39 PM, 09/08/2026] Queen : De dónde sacaría la repuesta de mis recuerdos jejejje
 [7:39 PM, 09/08/2026] lau: jejejje a meno ma
 
 
@@ -289,45 +289,45 @@ Melo caramelo por que disfrute mucho estar en el cole haciendo cosas divertidas 
 
 ARI
 
-[5:46 PM, 09/08/2026] Ari ♥️: Pues fue un día estaba en una fiesta celebrando el cumple de mi hermano con mi novia y mis primos tonces yo estaba bailando con mi novia un rato y nos perdimos del grupo pero cuando nos volvimos a encontrar mi hermano estaba molesto por algo
-[5:47 PM, 09/08/2026] Ari ♥️: Tonces en ese momento me empecé a sentir raro a lo cual mi novia me preguntó cómo me sentía
-[5:48 PM, 09/08/2026] Ari ♥️: Tonces no me supe explicar bien pues quería como seguir bailando con ella pero como que también quería estar con mi hermano y quería que ambos estuvieran bien pero no le supe explicar a mi novia bien lo que estaba pasando por mi mente y aparte como que la comunicación era difícil
-[5:48 PM, 09/08/2026] Ari ♥️: Y sentía que no podía organizar mis ideas
+[5:46 PM, 09/08/2026] Ari : Pues fue un día estaba en una fiesta celebrando el cumple de mi hermano con mi novia y mis primos tonces yo estaba bailando con mi novia un rato y nos perdimos del grupo pero cuando nos volvimos a encontrar mi hermano estaba molesto por algo
+[5:47 PM, 09/08/2026] Ari : Tonces en ese momento me empecé a sentir raro a lo cual mi novia me preguntó cómo me sentía
+[5:48 PM, 09/08/2026] Ari : Tonces no me supe explicar bien pues quería como seguir bailando con ella pero como que también quería estar con mi hermano y quería que ambos estuvieran bien pero no le supe explicar a mi novia bien lo que estaba pasando por mi mente y aparte como que la comunicación era difícil
+[5:48 PM, 09/08/2026] Ari : Y sentía que no podía organizar mis ideas
 [5:49 PM, 09/08/2026] lau: ¿Qué terminaste respondiendo? ¿Y qué hiciste después?
-[5:50 PM, 09/08/2026] Ari ♥️: Respondí como con un no me toques o algo así a mi novia y pues con mi hermano no me quería ni hablar
-[5:51 PM, 09/08/2026] Ari ♥️: Tonces si a entender mal aunque después hablé mejor de eso como que en el momento no reaccione bien
-[5:51 PM, 09/08/2026] Ari ♥️: Después pero mucho después de la fiesta hablé con los dos para entender que había sentido cada uno y que se podía hacer mejor en cada caso
+[5:50 PM, 09/08/2026] Ari : Respondí como con un no me toques o algo así a mi novia y pues con mi hermano no me quería ni hablar
+[5:51 PM, 09/08/2026] Ari : Tonces si a entender mal aunque después hablé mejor de eso como que en el momento no reaccione bien
+[5:51 PM, 09/08/2026] Ari : Después pero mucho después de la fiesta hablé con los dos para entender que había sentido cada uno y que se podía hacer mejor en cada caso
 [5:52 PM, 09/08/2026] lau: Cuéntame del último día que terminaste raro o mal sin tener claro por qué. ¿Cómo fue ese día?
-[5:54 PM, 09/08/2026] Ari ♥️: Pues por lo general aunque no lo sepa en el momento al final del día entiendo la razón de porque estoy bravo
+[5:54 PM, 09/08/2026] Ari : Pues por lo general aunque no lo sepa en el momento al final del día entiendo la razón de porque estoy bravo
 [5:54 PM, 09/08/2026] lau: Cuéntame entonces del último día que terminaste mal. ¿Cómo hiciste para saber qué te
 estaba pasando?
-[5:55 PM, 09/08/2026] Ari ♥️: Cuéntame entonces del último día que terminaste mal. ¿Cómo hiciste para saber qué te
+[5:55 PM, 09/08/2026] Ari : Cuéntame entonces del último día que terminaste mal. ¿Cómo hiciste para saber qué te
 estaba pasando?
 Pued fue como una discusión o malentendido con mi novia
-[5:56 PM, 09/08/2026] Ari ♥️: Y me senté a reflexionar que había pasado esos días y que me estaba afectando y que le estaba afectando a ellos
+[5:56 PM, 09/08/2026] Ari : Y me senté a reflexionar que había pasado esos días y que me estaba afectando y que le estaba afectando a ellos
 [5:57 PM, 09/08/2026] lau: ¿Le contaste a alguien? ¿Cómo se dio esa conversación?
-[5:58 PM, 09/08/2026] Ari ♥️: Pues le conté Masomenos a mi madre después a mi novia y vo diferentes puntos de vista según lo que pensaban, también aveces en esos caso le cuento a mi padre y hermano dependiendo la situación
-[5:59 PM, 09/08/2026] Ari ♥️: La conversación realmente es de reflexión de que mediante las experiencias de vida de cada responden algo nunca hay como conflicto dentro de ese tipo de conversación apesar de llevar ideas contrarias
+[5:58 PM, 09/08/2026] Ari : Pues le conté Masomenos a mi madre después a mi novia y vo diferentes puntos de vista según lo que pensaban, también aveces en esos caso le cuento a mi padre y hermano dependiendo la situación
+[5:59 PM, 09/08/2026] Ari : La conversación realmente es de reflexión de que mediante las experiencias de vida de cada responden algo nunca hay como conflicto dentro de ese tipo de conversación apesar de llevar ideas contrarias
 [6:00 PM, 09/08/2026] lau: ¿Qué hizo esa persona que te sirvió, o que no te sirvió?
-[6:01 PM, 09/08/2026] Ari ♥️: Pues me han dicho muchas cosas que me sirven en esos momentos como expresarse mejor suavizar las palabras con el mismo mensaje otras que no sirven a mi criterio como pagar con la misma moneda entre otros pero lo que más me sirve es ese poder desahogar mis ideas
+[6:01 PM, 09/08/2026] Ari : Pues me han dicho muchas cosas que me sirven en esos momentos como expresarse mejor suavizar las palabras con el mismo mensaje otras que no sirven a mi criterio como pagar con la misma moneda entre otros pero lo que más me sirve es ese poder desahogar mis ideas
 [6:03 PM, 09/08/2026] lau: ¿Qué papel jugó el celular en ese rato?
-[6:03 PM, 09/08/2026] Ari ♥️: La comunicación a distancia en ciertos casos o la busqueda de definiciones
-[6:05 PM, 09/08/2026] Ari ♥️: Definiciones para saber que está pasando si estoy siendo de alguna forma o si me quieren decir algo pero se está usando la palabra inadecuada en conclusión definiciones para un mejor entendimiento del mensaje que se quiere dar
+[6:03 PM, 09/08/2026] Ari : La comunicación a distancia en ciertos casos o la busqueda de definiciones
+[6:05 PM, 09/08/2026] Ari : Definiciones para saber que está pasando si estoy siendo de alguna forma o si me quieren decir algo pero se está usando la palabra inadecuada en conclusión definiciones para un mejor entendimiento del mensaje que se quiere dar
 [6:06 PM, 09/08/2026] lau: ¿Alguna vez has intentado algo para entender mejor cómo te sientes o para sentirte mejor? Lo que sea: escribir, una app, hablar con alguien, salir a caminar.
-[6:07 PM, 09/08/2026] Ari ♥️: ¿Alguna vez has intentado algo para entender mejor cómo te sientes o para sentirte mejor? Lo que sea: escribir, una app, hablar con alguien, salir a caminar.
+[6:07 PM, 09/08/2026] Ari : ¿Alguna vez has intentado algo para entender mejor cómo te sientes o para sentirte mejor? Lo que sea: escribir, una app, hablar con alguien, salir a caminar.
 Creo que en un momento me sirvió escribirlo
 [6:07 PM, 09/08/2026] lau: umjuuuu
-[6:07 PM, 09/08/2026] Ari ♥️: Pero creo que lo más importante fue como sentarme sentarme a ver qué realmente siento en cualquiera de los casos
-[6:08 PM, 09/08/2026] Ari ♥️: Darme el tiempo independiente si camino o me quedo acostado mirando el techo fue concentrarme e indagar en mi mismo que siento como reacciono y porque reacciono
+[6:07 PM, 09/08/2026] Ari : Pero creo que lo más importante fue como sentarme sentarme a ver qué realmente siento en cualquiera de los casos
+[6:08 PM, 09/08/2026] Ari : Darme el tiempo independiente si camino o me quedo acostado mirando el techo fue concentrarme e indagar en mi mismo que siento como reacciono y porque reacciono
 [6:08 PM, 09/08/2026] lau: muy util
 [6:09 PM, 09/08/2026] lau: a  mi parecer
 [6:09 PM, 09/08/2026] lau: Cuéntame de la última vez que te guardaste algo que sentías y no lo dijiste. ¿Qué te hizo no decirlo?
-[6:10 PM, 09/08/2026] Ari ♥️: Si yo creo que si supongo que en el momento no me pareció lo más adecuado contarlo por las emociones que estaba pasando en ese momento
-[6:11 PM, 09/08/2026] Ari ♥️: Y no quería como lastimar a alguien a la hora de decirlo
-[6:11 PM, 09/08/2026] Ari ♥️: Aunque al final siempre lo cuento
+[6:10 PM, 09/08/2026] Ari : Si yo creo que si supongo que en el momento no me pareció lo más adecuado contarlo por las emociones que estaba pasando en ese momento
+[6:11 PM, 09/08/2026] Ari : Y no quería como lastimar a alguien a la hora de decirlo
+[6:11 PM, 09/08/2026] Ari : Aunque al final siempre lo cuento
 [6:13 PM, 09/08/2026] lau: ¿Con quién sí lo dices y con quién no?
-[6:16 PM, 09/08/2026] Ari ♥️: ¿Con quién sí lo dices y con quién no?
+[6:16 PM, 09/08/2026] Ari : ¿Con quién sí lo dices y con quién no?
 No me guardo las cosas con gente de absoluta confianza como mi novia mis amigos más cercanos mis padres mi hermano aunque hay cosas que no quieren saber relacionadas a cosas sexuales u otras por lo general si les contará depende del nivel de confianza dónde hay cosas que no deben saber
 [6:16 PM, 09/08/2026] lau: Si te preguntara cómo estuviste la semana pasada, ¿te acuerdas? ¿De dónde sacarías esa respuesta?
-[6:17 PM, 09/08/2026] Ari ♥️: Si te preguntara cómo estuviste la semana pasada, ¿te acuerdas? ¿De dónde sacarías esa respuesta?
+[6:17 PM, 09/08/2026] Ari : Si te preguntara cómo estuviste la semana pasada, ¿te acuerdas? ¿De dónde sacarías esa respuesta?
 Precisamente la anterior si pero hay semanas donde no lo haría .De mis recuerdos o depronto preguntaría a mis amigos y familia y me acordaría de acontecimientos de esa seman
