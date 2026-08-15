@@ -1,14 +1,24 @@
 # MS2 – Design Thinking Process Practice
 
-
-
 ## 1. Selected Problems
 
-*List of the 4 problems selected from MS2-O1:*
-1.  Emotions
-2.  Side-quests: Breaking out the routine
-3.  Reading on a smartphone
-4.  Ludopathy Uniandes
+The following four problems were selected during MS2-O1:
+
+### 1. Emotional Awareness and Regulation
+
+Many people have difficulty identifying and understanding their emotions. This can prevent them from recognizing what they need and managing their feelings effectively. As a result, unresolved emotions may affect their daily routines, work, relationships, behavior, and ability to face challenging situations.
+
+### 2. Breaking Out of Everyday Routines
+
+People often want to try new activities and experiences but struggle to find the motivation to leave their comfort zones. Familiar routines may feel easier and safer, making it difficult to introduce variety and spontaneity into everyday life. A playful, game-like approach involving different types of side quests could encourage users to explore new experiences.
+
+### 3. The Smartphone Reading Experience
+
+Reading on a smartphone can be uncomfortable and distracting, especially for extended periods. Small screens, constant scrolling, notifications, and eye strain can reduce concentration and make content harder to understand. Users may also struggle to track their progress, highlight important information, or take notes, turning reading into a tiring and frustrating experience.
+
+### 4. Exchange of Academic Resources
+
+University students often purchase academic materials for specific courses and stop using them once the semester ends. These resources may be stored, forgotten, or discarded, while other students struggle to find or afford the same materials. Existing marketplaces and social media groups are often disorganized, unreliable, and not designed to address the specific needs of a university community.
 
 ---
 
