@@ -50,7 +50,12 @@ The following questions were structured to guide each interview, moving from ice
 
 * **Summary Podcast (Max 5 minutes):** [Link to audio file / Podcast embed]
 * **Full Audio Recordings & Transcripts:**
-  * **Interview 1 ([Member Name]):** [Link to Audio / Transcript]
+  * **In
+
+terview 1 (Felipe Gaitan):** [Transcripción](https://github.com/user-attachments/files/31090692/transcripcion-entrevista-felipegaitan.md)
+
+
+
   * **Interview 2 ([Member Name]):** [Link to Audio / Transcript]
   * **Interview 3 ([Member Name]):** [Link to Audio / Transcript]
 
