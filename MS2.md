@@ -549,7 +549,7 @@ Santiago experiences emotional discomfort but struggles to understand exactly wh
 * **First Solution Video Presentation:** [Link to Video](https://www.youtube.com/watch?v=5H1tpmu75AM)
 * **Prototype Description:** A therapeutic potato that reflects the user's emotions after a series of questions and mini-games. The potato serves as a companion that provides emotional empathy and support. Through these interactions, the app identifies the user's emotional state and adapts the potato's appearance accordingly. Users can then regulate their emotions by taking care of the potato, completing guided meditations, and engaging in emotional regulation activities. Based on the detected emotional state, the app also provides personalized recommendations to support self-awareness and emotional wellbeing.
 
-[Prototipo.pdf](https://github.com/user-attachments/files/31095323/Prototipo.pdf)
+* [**Prototipo**](https://github.com/user-attachments/files/31095323/Prototipo.pdf)
 
 * **Collaborative Work Evidence:** We did all the brainstorming and video preparation together, as you can see in the following recording:
 
