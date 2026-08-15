@@ -618,14 +618,29 @@ Santiago experiences emotional discomfort but struggles to understand exactly wh
 
 
 ## 6. Brainstorming Process & Solutions
+<img width="1119" height="1600" alt="image" src="https://github.com/user-attachments/assets/7398bcde-5f49-4f12-b368-9379f76b10c8" />
 
-* **Procedure Followed:** [Detailed description of the brainstorming process (MS2-C2) and how solutions were derived from interviews, situations, and journey maps]
-* **Resulting Solutions:**
-  1. **Solution 1:** [Description]
-  2. **Solution 2:** [Description]
-  3. **Solution 3:** [Description]
+**Technique used:** Round-robin brainwriting: silent individual ideation, followed by ordered group sharing and open discussion.
 
----
+## Procedure
+
+1. **Individual ideation (silent).** Each of the six team members reviewed the situations and journey maps compiled from all interviews, and independently wrote down as many solution ideas as they could on sticky notes, without discussing them with the rest of the group. Working alone first avoids anchoring the whole group on whichever idea gets said out loud earliest.
+2. **Round-robin sharing.** Going in order, each person presented their ideas to the group, one at a time. Every idea was pinned under that person's column on the shared board, color-coded by author.
+3. **Clarification pass, no evaluation yet.** For ideas that weren't immediately clear, the group only asked short clarifying questions. No idea was judged or discarded at this stage, to keep the round divergent.
+4. **Convergence discussion.** With all the ideas on the board, the team looked for the pain point that kept reappearing across the most interviews and across the most sticky notes, and discussed which ideas actually addressed it rather than just sounding original.
+5. **Selection.** The group converged on one winning direction through discussion.
+6. **Elaboration.** The team spent the rest of the session working out how the winning idea would actually function end to end what triggers it, what the user does with it, and how it ties back to the regulation strategies people described in the interviews.
+
+**Winning idea:** *A therapeutic potato that takes the form of the emotions of the user after a series of questions. The potato is a recipient for emotional empathy. The app would contain minigames to discover the emotions of the user to consequently take the corresponding shape. The user can regulate their emotions by taking care of the potato and following guided meditations, activities for emotional regulation also give you recomendations of the diferent activities .*
+
+This concept synthesizes differents ideas already on the board rather than introducing a new one:
+
+- **Indirect detection:** *minigames* and *body scan* avoid asking "how do you feel" outright all gave that exact question an automatic, unexamined answer.
+- **Reflection, not logging:** *"psychological dad"* and *digital twin* both mirror emotions back rather than just storing them, the potato's shape-shifting does the same.
+- **Always available:** *plush companion* and *daily message* need no one else present  matching 
+- **Personalized regulation:** *guided meditations* and *body scan exercises* match the strategy to the person, since interviewees regulate very differently (writing, music, walking, talking).
+
+These four elements are why this direction won over ideas that only solved one of them.
 
 ## 7. Low-Fidelity Prototype & Video
 
