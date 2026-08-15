@@ -40,7 +40,7 @@ The following questions were structured to guide each interview, moving from ice
 ### Participation Evidence per Team Member
 | Team Member | Interviewee (Role/Profile) | Participation Evidence (Photo / Screenshot) |
 | :--- | :--- | :--- |
-| **Felipe Gaitán** | Student | [Evidence 1](https://github.com/user-attachments/files/31090379/entrevista.1.mp3)|
+| **Felipe Gaitán** | Student | [Evidence 1](https://github.com/user-attachments/files/31090625/entrevista.1.mp3cut.net.mp3)|
 | **[Member 2 Name]** | [] | ![Evidence 2](image_url) |
 | **[Member 3 Name]** | [] | ![Evidence 3](image_url) |
 
