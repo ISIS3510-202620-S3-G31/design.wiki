@@ -61,41 +61,37 @@ This interview focused on understanding people's routines, their motivation to t
 
 The following recordings and transcripts document the interviews conducted by the team members.
 
-#### 2.2.1. Emotional Awareness and Regulation
-
-##### David Elías
+#### David Elías
 
 - Interview topic: Emotional Awareness and Regulation
 - Recording: [Add recording link]
 - Transcript: [Add transcript link]
 
-##### Laura Avelino
+#### Laura Avelino
 
 - Interview topic: Emotional Awareness and Regulation
 - Recording: [Add recording link]
 - Transcript: [Add transcript link]
 
-##### Laura Martinez
+#### Laura Martinez
 
 - Interview topic: Emotional Awareness and Regulation
 - Recording: [Add recording link]
 - Transcript: [Add transcript link]
 
-#### 2.2.2. Breaking Out of Everyday Routines
-
-##### Felipe Gaitán
+#### Felipe Gaitán
 
 - Interview topic: Breaking Out of Everyday Routines
 - Recording: https://github.com/user-attachments/files/31090625/entrevista.1.mp3cut.net.mp3
 - Transcript: [Add transcript link]
 
-##### Gabriel Guevara
+#### Gabriel Guevara
 
 - Interview topic: Breaking Out of Everyday Routines
 - Recording: [Add recording link]
 - Transcript: [Add transcript link]
 
-##### Yefran Cespedes
+#### Yefran Cespedes
 
 - Interview topic: Breaking Out of Everyday Routines
 - Recording: [Add recording link]
