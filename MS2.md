@@ -543,11 +543,11 @@ Santiago experiences emotional discomfort but struggles to understand exactly wh
 
 ---
 
-## 7. Low-Fidelity Prototype (Blueprint) & Video
+## 7. Low-Fidelity Prototype & Video
 
 * **First Solution Video Presentation:** [Link to Video](https://www.youtube.com/watch?v=5H1tpmu75AM)
-* **Prototype Description:** A therapeutic potato that takes the form of the emotions of the user after a series of questions. The potato is a recipient for emotional empathy. The app would contain minigames to discover the emotions of the user to consequently take the corresponding shape. The user can regulate their emotions by taking care of the potato and following guided meditations, activities for emotional regulation also give you recomendations of the diferent activities .
-* **Collaborative Work Evidence:**
-  * **Felipe Gaitán:** [Contribution detail & Photo / Screenshot]
-  * **[Member 2 Name]:** [Contribution detail & Photo / Screenshot]
-  * **[Member 3 Name]:** [Contribution detail & Photo / Screenshot]
+* **Prototype Description:** A therapeutic potato that reflects the user's emotions after a series of questions and mini-games. The potato serves as a companion that provides emotional empathy and support. Through these interactions, the app identifies the user's emotional state and adapts the potato's appearance accordingly. Users can then regulate their emotions by taking care of the potato, completing guided meditations, and engaging in emotional regulation activities. Based on the detected emotional state, the app also provides personalized recommendations to support self-awareness and emotional wellbeing.
+
+[Prototipo.pdf](https://github.com/user-attachments/files/31095323/Prototipo.pdf)
+
+* **Collaborative Work Evidence:** We did all the brainstorming and video preparation together, as you can see in the following recording:
