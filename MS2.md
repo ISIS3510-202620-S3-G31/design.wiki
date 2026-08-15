@@ -81,8 +81,7 @@ The following recordings and transcripts document the interviews conducted by th
 #### Laura Avelino
 
 - Interview topic: Emotional Awareness and Regulation
-- Recording: [Add recording link]
-- Transcript: [Add transcript link]
+- Transcript: [text](url)
 
 #### Laura Martinez
 
