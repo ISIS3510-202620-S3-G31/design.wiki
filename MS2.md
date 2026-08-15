@@ -5,10 +5,10 @@
 ## 1. Selected Problems
 
 *List of the 4 problems selected from MS2-O1:*
-1. **Problem 1:** Emotions
-2. **Problem 2:** Side-quests: Breaking out the routine
-3. **Problem 3:** Reading on a smartphone
-4. **Problem 4:** Ludopathy Uniandes
+1.  Emotions
+2.  Side-quests: Breaking out the routine
+3.  Reading on a smartphone
+4.  Ludopathy Uniandes
 
 ---
 
