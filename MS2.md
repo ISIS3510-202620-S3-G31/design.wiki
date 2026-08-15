@@ -551,12 +551,9 @@ Santiago experiences emotional discomfort but struggles to understand exactly wh
   alt="Santiago Journey Map"
   width="100%">
 
-### Journey Map 2: [User Persona / Problem]
-* **Flow Description:** [Brief summary of the experience]
-* **Visual Diagram:**
-  ![Journey Map 2](image_url)
+### Journey Map 2: Afia’s Journey Map
+<img width="1920" height="1080" alt="Orange and White Modern Customer Journey Map Brainstorm" src="https://github.com/user-attachments/assets/a9f13aea-d055-4865-a3ff-67e750368de1" />
 
----
 
 ## 6. Brainstorming Process & Solutions
 
