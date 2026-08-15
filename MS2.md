@@ -495,6 +495,18 @@ P4 (Billing manager, medical accounts — not a student)
 * **How:** Watches YouTube and entertains themselves for long periods, sometimes until they fall asleep.
 * **Why:** Entertainment allows them to temporarily escape from their emotions. They also mentioned that they think this avoidance may be one reason their interpersonal relationships are not as good.
 .
+
+### Interview Laura Martinez - Emotional Awareness and Regulation
+
+**Interviewee:** Joseph (Systems Engineering Student)
+
+| Situation | What? | How? | Why? (Assumption to validate) | Who? |
+|------------|--------|--------|--------|--------|
+| Sharing his emotional state with a trusted professor | Joseph is asked how he is doing and openly explains that he is currently going through psychological adjustments and therapy. | He responds honestly and directly instead of giving a generic answer such as "I'm fine". He appears comfortable sharing personal information in this context. | The professor is also a close friend, creating a safe environment where emotional honesty feels natural and low-risk. | A Systems Engineering student who is reflective, self-aware, and willing to discuss personal matters with people he trusts. |
+| Missing an important medical appointment due to transportation issues | Joseph misses an important medical appointment because of traffic congestion and delays in public transportation. | Although the situation frustrates him, he actively reframes it and avoids becoming overwhelmed. He reflects on alternative perspectives instead of dwelling on the negative outcome. | He uses rational thinking as a personal emotional regulation strategy. By considering that larger problems could have occurred, he reduces the emotional impact of the event and maintains emotional stability. | A Systems Engineering student who approaches challenging situations analytically and tends to regulate emotions through reasoning and perspective-taking. |
+| Seeking support from his aunt after feeling stressed | After the missed appointment, Joseph communicates with his aunt through WhatsApp and shares what happened. | He actively seeks support from someone he trusts and listens to her advice. He later follows her suggestion to move away from the stressful situation and relax. | Family members provide emotional reassurance and alternative viewpoints that help him reduce stress and process the situation more effectively. | A university student with a strong support network who feels comfortable discussing difficult experiences with trusted relatives. |
+| Monitoring and regulating emotions through internal dialogue | Joseph continuously analyzes his own thoughts using what he describes as multiple internal "voices" or lines of thinking. | One part of his thinking experiences concerns, questions, or emotional reactions, while another simultaneously evaluates those thoughts using evidence, previous knowledge, and logical reasoning. | He has developed a personal metacognitive strategy that allows him to monitor emotional reactions in real time, helping him distinguish between irrational worries and realistic concerns. | An analytical Systems Engineering student with strong self-reflection habits who relies on internal reasoning to understand and regulate emotions. |
+
 ---
 ## 5. User Journey Maps
 
