@@ -16,7 +16,7 @@
 
 ### Interview Structure - Felipe Gaitan
 
-The following questions were structured to guide each interview, moving from icebreakers to deep-diving into specific user pains and expectations[cite: 1]:
+The following questions were structured to guide each interview, moving from icebreakers to deep-diving into specific user pains and expectations:
 
 | Question | Purpose |
 | :--- | :--- |
