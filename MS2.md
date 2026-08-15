@@ -359,7 +359,7 @@ sleeping until late afternoon without engaging in any structured or demanding ac
 
 
 ### Interviews Laura Avelino 
-## Person 1
+#### Person 1
 
 What: Has moments where they do not understand what they are feeling.
 How: They talk to someone they completely trust, usually a close family member, to describe the situation and understand their emotions.
@@ -367,7 +367,7 @@ Why: Talking helps them organize their thoughts and identify what they are feeli
 
 Situation identified: Difficulty identifying emotions → seeking support from a trusted person.
 
-## Person 2
+#### Person 2
 
 What: Sometimes feels confused about their emotions and needs to release what they are feeling.
 How: They talk to someone close to them, and when they do not have someone available, they write in a notebook.
@@ -375,7 +375,7 @@ Why: The main purpose is to express their emotions and feel relieved, rather tha
 
 Situation identified: Emotional confusion or emotional overload → expressing feelings through conversation or writing.
 
-## Person 3
+#### Person 3
 
 What: Has situations where they need to understand what they are feeling before talking about it.
 How: They first take time alone to analyze the situation and their emotions, and then talk to someone they trust.
@@ -383,7 +383,7 @@ Why: They need to understand themselves first so they can explain the situation 
 
 Situation identified: Confusion → self-reflection → conversation with someone trusted.
 
-## Person 4
+#### Person 4
 
 What: Looks for a personal and spiritual way to deal with difficult emotions.
 How: They pray and talk to God when they do not understand or know how to manage what they are feeling.
@@ -391,7 +391,7 @@ Why: This gives them a private space to express themselves and process their emo
 
 Situation identified: Emotional difficulty → prayer/spiritual reflection → emotional processing.
 
-## Person 5
+#### Person 5
 
 What: Tends to avoid emotional conversations and does not like spending time analyzing their feelings.
 How: They keep themselves busy, especially with university activities, and use distractions such as their phone to avoid thinking about the situation.
