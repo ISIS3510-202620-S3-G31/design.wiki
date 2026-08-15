@@ -155,6 +155,42 @@ sleeping until late afternoon without engaging in any structured or demanding ac
 * **Why (Assumption to validate):** The healthy behavior is not yet automated as an intrinsic habit, relying critically on the water bottle as an external trigger. Without it, the action fails to execute due to the lack of conscious physiological thirst signals.
 * **Who:** A young university student in the early, unstable stages of building healthy personal habits (e.g., eating breakfast, drinking water), making her consistency vulnerable to daily oversight.
 
+---
+
+### Interview 1: Gabriel Guevara - Side Quests
+#### Situation 1: Started to learn how to do animations.
+* **What:** She already had some experience drawing, but she never tried how to do animations because of how imposing the process is. She decided to get out of her comfort zone.
+* **How:** She had enough free time and the encouragement to try get involved into something more complex. 
+* **Why (Assumption to validate):** She mentioned that social forces were the most important factor over every other factor. Getting out of her comfort zone was easier as she received the support to actually take the risk. She was still afraid of doing something not good enough, but according to her, the anxiety of failure was overrided by the support of those around.
+* **Who:** A young female university student with enough free time and with a small social circle. She has artist skills and performs them as a hobby.
+
+---
+
+#### Situation 2: Wanted to propose new plans with friends
+* **What:** She sometimes has impulses to take a proactive stance and propose some fun exterior plans with her friends. She finds it challenging.
+* **How:** Reports some social flow and emotional availability to ideate new plans, usually with her closest academic circle.
+* **Why (Assumption to validate):** She attributes the feeling to spontaneous burst of both loneliness and sociability. She thinks of it more as a natural response to social distress than an actual intrinsic desire to socialize
+* **Who:** A young university student living alone with a reduced social circle. She is the daughter of immigrant parents in Germany.
+
+---
+
+#### Situation 3: Spontaneous plans are usually more successful at bringing her out of her comfort zone.
+* **What:** The plans that come out of nowhere with no previous warnings are better at making her try new stuff.
+* **How:** She shows a neutral response to both events. However, she mentions that most of her plans are spontaneous both with friends and family.
+* **Why (Assumption to validate):** Because of the lack of time of reaction, she feels some level of pressure to give a response without giving it a major thought. Her objective remains having a good time no matter what the plan could be.
+* **Who:** A young German student living in a small city in the border with Switzerland. Often is bothered by the lack of activities around.
+
+
+---
+
+#### Situation 4: Sudden calls with family and friends
+* **What:** She often seems herself answering non planned calls from close relatives or friends even late during the night.
+* **How:** She usually texts her cousins and sisters through Whatsapp and suddenly they start calls to dive into deeper conversations or to add more details. The same happends with friends but through other methods. The calls can last for hours.
+* **Why (Assumption to validate):** She mentions satisfaction even if the calls were not expected at all. She also says that the level of satisfaction depends heavily on who is on the other side of the call, enjoying them mostly if it's with people they trust.
+* **Who:** A young German girl living in the City of Konstanz. A good chunk of her social circle is encompassed by people outside of the city or even country.
+
+---
+
 ### Interview 1: David Forero - Emotions - P1 (Industrial Engineering student, design minor)
 
 #### Situation 1: An unexpectedly free afternoon that still ended badly
@@ -359,7 +395,7 @@ sleeping until late afternoon without engaging in any structured or demanding ac
 
 
 ### Interviews Laura Avelino 
-#### Person 1
+## Person 1
 
 What: Has moments where they do not understand what they are feeling.
 How: They talk to someone they completely trust, usually a close family member, to describe the situation and understand their emotions.
@@ -367,7 +403,7 @@ Why: Talking helps them organize their thoughts and identify what they are feeli
 
 Situation identified: Difficulty identifying emotions → seeking support from a trusted person.
 
-#### Person 2
+## Person 2
 
 What: Sometimes feels confused about their emotions and needs to release what they are feeling.
 How: They talk to someone close to them, and when they do not have someone available, they write in a notebook.
@@ -375,7 +411,7 @@ Why: The main purpose is to express their emotions and feel relieved, rather tha
 
 Situation identified: Emotional confusion or emotional overload → expressing feelings through conversation or writing.
 
-#### Person 3
+## Person 3
 
 What: Has situations where they need to understand what they are feeling before talking about it.
 How: They first take time alone to analyze the situation and their emotions, and then talk to someone they trust.
@@ -383,7 +419,7 @@ Why: They need to understand themselves first so they can explain the situation 
 
 Situation identified: Confusion → self-reflection → conversation with someone trusted.
 
-#### Person 4
+## Person 4
 
 What: Looks for a personal and spiritual way to deal with difficult emotions.
 How: They pray and talk to God when they do not understand or know how to manage what they are feeling.
@@ -391,7 +427,7 @@ Why: This gives them a private space to express themselves and process their emo
 
 Situation identified: Emotional difficulty → prayer/spiritual reflection → emotional processing.
 
-#### Person 5
+## Person 5
 
 What: Tends to avoid emotional conversations and does not like spending time analyzing their feelings.
 How: They keep themselves busy, especially with university activities, and use distractions such as their phone to avoid thinking about the situation.
