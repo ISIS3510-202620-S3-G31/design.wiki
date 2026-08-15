@@ -86,9 +86,8 @@ The following recordings and transcripts document the interviews conducted by th
 #### Laura Martinez
 
 - Interview topic: Emotional Awareness and Regulation
-- Recording: https://github.com/user-attachments/assets/6f1077fc-ac9a-481f-832c-48efd404ab77
-- Transcript: https://github.com/user-attachments/files/31094198/Transcript.Entrevista.-.Laura.Martinez.pdf
-
+- Recording: [Recording](https://github.com/user-attachments/assets/6f1077fc-ac9a-481f-832c-48efd404ab77)
+- Transcript: [Transcript](https://github.com/user-attachments/files/31094198/Transcript.Entrevista.-.Laura.Martinez.pdf)
 
 #### Felipe Gaitán
 
