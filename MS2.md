@@ -354,28 +354,30 @@ P4 (Billing manager, medical accounts — not a student)
 * **Who:** A student who describes himself explicitly as someone who reflects while doing something else.
 
 
-### Interviews Laura Avelino 
-## Person 1
 
-### Situation 1 – Negative emotions
+
+### Interviews 7: Laura Avelino 
+
+
+#### Situation 1 – Negative emotions
 
 * **What:** Experiences negative emotions related to personal problems.
 * **How:** Talks to someone they trust to describe the situation and understand what they are feeling.
 * **Why:** They need help identifying and processing their emotions.
 
-### Situation 2 – Not knowing what they feel
+#### Situation 2 – Not knowing what they feel
 
 * **What:** Has difficulty understanding their emotions in certain personal situations.
 * **How:** Explains the situation to another person and answers questions that help them identify the emotion.
 * **Why:** Sometimes another person's perspective helps them understand themselves better.
 
-### Situation 3 – Needing emotional support
+#### Situation 3 – Needing emotional support
 
 * **What:** Feels that a personal situation is difficult to handle alone.
 * **How:** Looks for someone they completely trust, usually someone close to them.
 * **Why:** Having a safe person to talk to makes it easier to express what they are feeling.
 
-### Situation 4 – Dealing with emotions privately
+#### Situation 4 – Dealing with emotions privately
 
 * **What:** Does not always have someone available to talk to.
 * **How:** Keeps the emotions to themselves until they can find someone they trust.
@@ -383,27 +385,27 @@ P4 (Billing manager, medical accounts — not a student)
 
 ---
 
-## Person 2
+### Interviews 8: Laura Avelino 
 
-### Situation 1 – Emotions that have not been released
+#### Situation 1 – Emotions that have not been released
 
 * **What:** Sometimes feels that they have not completely let go of an emotion.
 * **How:** Writes in a notebook to express what they are still feeling.
 * **Why:** Writing gives them a way to release emotions when they are still processing them.
 
-### Situation 2 – Needing someone to listen
+#### Situation 2 – Needing someone to listen
 
 * **What:** Has emotions that they want to express.
 * **How:** Talks to someone they trust.
 * **Why:** The main purpose is to feel heard and release what they are carrying emotionally, rather than necessarily receiving advice.
 
-### Situation 3 – Not having someone available
+#### Situation 3 – Not having someone available
 
 * **What:** Needs to express their emotions but does not have someone to talk to.
 * **How:** Uses writing as an alternative.
 * **Why:** The notebook becomes a private space where they can express themselves.
 
-### Situation 4 – Processing emotions over time
+#### Situation 4 – Processing emotions over time
 
 * **What:** Does not always resolve an emotion immediately.
 * **How:** Gives themselves time and uses writing or conversation to process it.
@@ -411,27 +413,27 @@ P4 (Billing manager, medical accounts — not a student)
 
 ---
 
-## Person 3
+### Interviews 9: Laura Avelino 
 
-### Situation 1 – Feeling emotionally overwhelmed
+#### Situation 1 – Feeling emotionally overwhelmed
 
 * **What:** Experiences situations where their emotions are strong.
 * **How:** Takes some time to calm down before talking to someone.
 * **Why:** They do not want their emotions to control the conversation.
 
-### Situation 2 – Talking while still upset
+#### Situation 2 – Talking while still upset
 
 * **What:** Needs to discuss a situation with another person but is still emotional.
 * **How:** Waits until they feel calmer before starting the conversation.
 * **Why:** They are concerned that reacting while emotional could hurt the other person.
 
-### Situation 3 – Trying to understand their emotions
+#### Situation 3 – Trying to understand their emotions
 
 * **What:** Is not completely sure what they are feeling.
 * **How:** Reflects on the situation before talking to someone.
 * **Why:** Understanding their own emotions helps them explain themselves more clearly.
 
-### Situation 4 – Difficult conversations
+#### Situation 4 – Difficult conversations
 
 * **What:** Needs to talk about an emotionally difficult situation with someone else.
 * **How:** First processes the situation alone and then discusses it with the person they trust.
@@ -439,27 +441,27 @@ P4 (Billing manager, medical accounts — not a student)
 
 ---
 
-## Person 4
+### Interviews 10: Laura Avelino 
 
-### Situation 1 – Difficult emotions
+#### Situation 1 – Difficult emotions
 
 * **What:** Experiences difficult emotions in different situations.
 * **How:** Usually talks to someone they trust.
 * **Why:** Talking is their main way of processing and managing emotions.
 
-### Situation 2 – Not being able to talk to someone
+#### Situation 2 – Not being able to talk to someone
 
 * **What:** Sometimes cannot find someone available to talk to.
 * **How:** Writes about what they are feeling.
 * **Why:** Writing becomes an alternative when their preferred method, talking, is not possible.
 
-### Situation 3 – Needing to express emotions
+#### Situation 3 – Needing to express emotions
 
 * **What:** Feels the need to get their emotions out instead of keeping them inside.
 * **How:** Looks for a trusted person to talk to.
 * **Why:** They feel more comfortable processing emotions through communication.
 
-### Situation 4 – Looking for a trusted person
+#### Situation 4 – Looking for a trusted person
 
 * **What:** Wants to discuss personal emotional situations.
 * **How:** Chooses someone they completely trust, rather than just anyone.
@@ -467,34 +469,33 @@ P4 (Billing manager, medical accounts — not a student)
 
 ---
 
-## Person 5
+### Interviews 7: Laura Avelino 
 
-### Situation 1 – Negative emotions
+#### Situation 1 – Negative emotions
 
 * **What:** Experiences negative emotions and difficult feelings about themselves.
 * **How:** Tends to avoid thinking or talking about them.
 * **Why:** Confronting those emotions is uncomfortable, so avoidance feels easier.
 
-### Situation 2 – Feeling “too emotional”
+#### Situation 2 – Feeling “too emotional”
 
 * **What:** Sometimes feels that they are being too emotional.
 * **How:** Instead of analyzing those emotions, they look for something else to focus on.
 * **Why:** They prefer to move away from the emotional situation rather than confront it.
 
-### Situation 3 – Staying constantly busy
+#### Situation 3 – Staying constantly busy
 
 * **What:** Does not want to have free time to think about their emotions.
 * **How:** Takes on many university activities and keeps themselves busy.
 * **Why:** Being occupied prevents them from having time to reflect on what they are feeling.
 
-### Situation 4 – Using entertainment as distraction
+#### Situation 4 – Using entertainment as distraction
 
 * **What:** Wants to stop thinking about difficult emotions.
 * **How:** Watches YouTube and entertains themselves for long periods, sometimes until they fall asleep.
 * **Why:** Entertainment allows them to temporarily escape from their emotions. They also mentioned that they think this avoidance may be one reason their interpersonal relationships are not as good.
 .
 ---
-
 ## 5. User Journey Maps
 
 ### Journey Map 1: Emotions - Santiago's Journey Map
