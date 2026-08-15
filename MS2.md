@@ -518,7 +518,7 @@ Interviewee: Joseph (Systems Engineering Student)
 
 *Flow Description:* Understanding and coping with an emotion that is difficult to identify.
 
-Santiago experiences emotional discomfort but struggles to understand exactly what he is feeling. Throughout the day, he continues with his routine while trying to make sense of the emotion. To avoid the discomfort, he often turns to distractions such as social media, music, or entertainment. Although these activities provide temporary relief, they do not resolve the underlying emotion. Eventually, through reflection or conversation, he gains more clarity about what he is experiencing and why.
+Santiago experiences emotional discomfort but struggles to understand exactly what he is feeling. Throughout the day, he continues with his routine while trying to make sense of the emotion. To avoid the discomfort, he often turns to distractions such as social media, music, or entertainment. Although these activities provide temporary relief, they do not resolve the underlying emotion. 
 
 *Visual Diagram:*
 
