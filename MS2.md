@@ -60,7 +60,7 @@ The following questions were structured to guide each interview, moving from ice
 
 *Four complete situations identified per conducted interview:*
 
-### Interview 1: [Felipe Gaitan - Side Quests]
+### Interview 1: Felipe Gaitan - Side Quests
 #### Situation 1: Extended rest during class-free days
 * **Who:** A young female university student whose current schedule concentrates all her classes in the middle of the week, allowing her two fully free days.
 * **Situation:** Taking advantage of Mondays and Fridays (when she has no scheduled classes) to stay home resting and sleeping late.
