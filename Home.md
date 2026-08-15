@@ -1,33 +1,20 @@
-Welcome to the Design wiki!
+# 📱 Design Wiki
 
-Problems 
-- Emotion recognition
-- Side-quests: Breaking out the routine
-- Reading on a smartphone
-- Ludopathy Uniandes
+Welcome to our project wiki for **ISIS-3510: Mobile Applications Development**.
 
+---
 
+## 👥 Team Members
 
-Interviews format 
+* Felipe Gaitán
+* David Elías
+* Laura Martinez
+* Laura Avelino
 
+---
 
-Interviews evidences for each member
-- "What–How–Why" methodology
+## 📑 Deliverables
 
-Interview summary podcast
-
-
-Journey map one 
-
-
-
-Journey map two
-
-
-
-Brainstorm
-
-
-
-Prototing video
-
+* 🚀 **[MS2 – Design Thinking Process Practice](./MS2)**
+* ⚪ MS3 *(Coming soon)*
+* ⚪ MS4 *(Coming soon)*
