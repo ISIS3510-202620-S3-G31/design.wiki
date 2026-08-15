@@ -535,6 +535,67 @@ Interviewee: Joseph (Systems Engineering Student)
 * **Why (Assumption to validate):** He has developed a personal metacognitive strategy that allows him to monitor emotional reactions in real time, helping him distinguish between irrational worries and realistic concerns.
 * **Who:** An analytical Systems Engineering student with strong self-reflection habits who relies on internal reasoning to understand and regulate emotions.
 
+
+### Interview Yefran Cespedes 
+####Interviewee: Laurent (Nurse Student)
+#### Situation 1: Reaching Sunday night without any deviation from routine
+
+| Field | Description |
+|---|---|
+| **What** | She realizes on Sunday night that she did nothing different over the weekend, and cannot pinpoint what specifically stopped her from acting on her plans. |
+| **How** | She behaves passively throughout the weekend, letting the days pass without engaging in any of the alternative activities she had in mind, and only registers the lack of change in retrospect. |
+| **Why** *(assumption to validate)* | The absence of a single identifiable blocker suggests the failure is cumulative rather than caused by one event — no particular decision was consciously rejected, the weekend simply dissolved into inertia. This points to a default state (staying home) that requires no action, versus alternatives that all require some. |
+| **Who** | A nursing student with demanding hospital shifts during the week, whose free time falls exclusively on weekends. |
+
+#### Situation 2: Overthinking logistics after exhausting shifts
+
+| Field | Description |
+|---|---|
+| **What** | She wants to do something different — walk, try a new café — specifically to clear her mind after heavy hospital shifts, but stalls out on planning details: departure time, weather, transportation choice (Transmilenio vs. a car), and what to wear. |
+| **How** | She is deliberative at first but disengages as the number of small decisions accumulates, ultimately abandoning the plan before acting on it. |
+| **Why** *(assumption to validate)* | Her decision-making capacity is already spent from a week of clinical decisions involving patients; by the weekend, even low-stakes choices (a jacket, a transport method) feel costly enough to cancel a plan that would otherwise be desirable. The friction is not the activity itself but the number of prior decisions required to reach it. |
+| **Who** | A nursing student whose work requires constant decision-making under pressure, leaving little cognitive reserve for personal planning. |
+
+### Situation 3: Phone used to fill idle time, not to search for alternatives
+
+| Field | Description |
+|---|---|
+| **What** | On weekends when she cancels her plans and stays home, she spends the freed-up time watching videos on TikTok and Instagram. |
+| **How** | She defaults to passive scrolling rather than using the phone to look for lower-effort activities or alternative plans nearby. |
+| **Why** *(assumption to validate)* | The phone is functioning as a replacement for the abandoned plan rather than as a tool that could have prevented the abandonment — it absorbs the time without addressing the original intention to do something different. |
+| **Who** | A nursing student who has a smartphone but does not currently use it to plan or discover activities. |
+
+#### Interview: Yefran Cespedes
+####Interviewee: Nicolás (Siytems Engeneering Student)
+
+#### Situation 1: Abandoning a plan before leaving the house
+
+| Field | Description |
+|---|---|
+| **What** | He reports that when he tries to break his routine, he frequently abandons the plan while still in the organizing phase — he does not even get as far as leaving home. |
+| **How** | He behaves indecisively once he starts planning, and the process itself, rather than any external obstacle, ends the attempt. |
+| **Why** *(assumption to validate)* | The organizing phase itself functions as the point of failure, not a lack of desire to go out. This suggests the problem is structural (too many decisions required to start) rather than motivational. |
+| **Who** | A Systems Engineering student who describes this as a repeated pattern in his own behavior, not a single dated event. |
+
+#### Situation 2: The specific decisions that accumulate during planning
+
+| Field | Description |
+|---|---|
+| **What** | He lists the exact points where he gets stuck: where to go, how to get there, whether to request transportation, what to wear, and what time to leave. |
+| **How** | He works through each decision in sequence at first, but the accumulation itself becomes the reason he stops. |
+| **Why** *(assumption to validate)* | No single decision is difficult on its own; it is their number and sequence that exhausts him before he acts. This mirrors Laurent's pattern, where the "cost" of leaving is measured in decisions made, not effort spent once out. |
+| **Who** | Same participant, describing his internal planning process for weekend outings. |
+
+#### Situation 3: Phone as a refuge rather than a planning tool
+
+| Field | Description |
+|---|---|
+| **What** | When he cancels a plan he was organizing, he does not use his phone to search for an easier alternative; instead, he describes the phone itself as his "refuge" for passing time. |
+| **How** | He substitutes the abandoned plan with passive phone use rather than adapting the plan to something more feasible. |
+| **Why** *(assumption to validate)* | The phone currently absorbs the time freed up by an abandoned plan instead of helping resolve the friction that caused the abandonment in the first place — echoing the same phone role Laurent described. |
+| **Who** | Same participant, someone who has a smartphone available but does not use it as a discovery or planning tool. |
+
+
 ---
 ## 5. User Journey Maps
 
