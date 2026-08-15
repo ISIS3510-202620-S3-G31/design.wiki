@@ -498,7 +498,8 @@ P4 (Billing manager, medical accounts — not a student)
 * **What:** Wants to stop thinking about difficult emotions.
 * **How:** Watches YouTube and entertains themselves for long periods, sometimes until they fall asleep.
 * **Why:** Entertainment allows them to temporarily escape from their emotions. They also mentioned that they think this avoidance may be one reason their interpersonal relationships are not as good.
-.
+
+---
 
 ### Interview: Laura Martinez - Emotional Awareness and Regulation
 
