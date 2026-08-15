@@ -229,38 +229,40 @@ The following recordings and transcripts contain the interviews conducted by the
 
 ### Interview 1: Felipe Gaitan - Side Quests
 #### Situation 1: Extended rest during class-free days
-* **Who:** A young female university student whose current schedule concentrates all her classes in the middle of the week, allowing her two fully free days.
-* **Situation:** Taking advantage of Mondays and Fridays (when she has no scheduled classes) to stay home resting and sleeping late.
-* **What:** Having no mandatory academic responsibilities on these two days, she completely disconnects from her academic routine and remains in bed sleeping until late afternoon without engaging in any structured or demanding activities.
+* **What:** Having no mandatory academic responsibilities on these two days, she completely disconnects from her academic routine and remains in bed. 
 * **How:** She behaves in an extremely relaxed and passive manner, feeling comfortable without the pressure of alarms or the need to stick to a strict schedule like the rest of the week.
-* **Why (Assumption to validate):** She likely experiences physical or mental fatigue accumulated from her intense class schedule (Tuesday through Thursday), causing her to view completely free days exclusively as a space for biological recovery and full disconnection from obligations.
+* **Why (Assumption to validate):** She likely experiences physical or mental fatigue accumulated from her intense class schedule (Tuesday through Thursday), causing her to view completely free days exclusively as a space for biological recovery and full disconnection from obligations
+sleeping until late afternoon without engaging in any structured or demanding activities.
+* **Who:** A young female university student whose current schedule concentrates all her classes in the middle of the week, allowing her two fully free days.
+
 
 ---
 
 #### Situation 2: Planned dining outings to try new restaurants with her boyfriend
-* **Who:** A young university student in a stable romantic relationship who relies on her partner for both leisure activities and emotional support.
-* **Situation:** Planning and going out to eat with her boyfriend to discover and experiment with culinary options outside her daily routine.
 * **What:** She temporarily breaks her usual daily loop (commuting between home and university and eating on campus) to travel with her boyfriend to new dining spots.
 * **How:** She behaves actively and enthusiastically, showing openness to join a shared plan with someone she trusts completely.
 * **Why (Assumption to validate):** The motivation to explore new places likely stems from the value she places on quality time with her partner, where his presence provides the emotional security needed to step out of her rigid routine.
+* **Who:** A young university student in a stable romantic relationship who relies on her partner for both leisure activities and emotional support.
 
 ---
 
 #### Situation 3: Spontaneous lunch invitations with friends on campus
-* **Who:** A well-integrated university student whose consistent presence on campus enables accidental encounters and shared meal spaces with peers.
-* **Situation:** Spontaneously accepting a classmate's invitation to have lunch together on campus.
 * **What:** Upon accidentally running into friends in the university hallways and realizing they are free, she modifies her immediate plans to eat lunch and socialise with them.
 * **How:** She reacts flexibly and without prior planning, seamlessly integrating into the group in response to direct social cues from her environment.
 * **Why (Assumption to validate):** She prioritizes social interaction and strengthening friendships over rigid schedule adherence, adapting her meal times to her peers' availability due to the enjoyment of their company.
+* **Who:** A well-integrated university student whose consistent presence on campus enables accidental encounters and shared meal spaces with peers.
+
 
 ---
 
 #### Situation 4: Disruption of daily hydration after forgetting her water bottle
-* **Who:** A young university student in the early, unstable stages of building healthy personal habits (e.g., eating breakfast, drinking water), making her consistency vulnerable to daily oversight.
-* **Situation:** Forgetting her water bottle at home, resulting in spending the entire day at the university without drinking water.
 * **What:** She tries to build a healthy hydration habit by carrying a water bottle as a constant reminder; however, upon leaving it at home, she consumes no water all day due to the absence of this physical visual prompt.
 * **How:** She behaves passively and resignedly; without experiencing an internal physiological urge of thirst, she does not seek alternative ways to hydrate and simply forgets to drink water.
 * **Why (Assumption to validate):** The healthy behavior is not yet automated as an intrinsic habit, relying critically on the water bottle as an external trigger. Without it, the action fails to execute due to the lack of conscious physiological thirst signals.
+* **Who:** A young university student in the early, unstable stages of building healthy personal habits (e.g., eating breakfast, drinking water), making her consistency vulnerable to daily oversight.
+
+
+
 
 
 ---
