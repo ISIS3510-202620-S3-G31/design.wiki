@@ -510,14 +510,18 @@ Interviewee: Joseph (Systems Engineering Student)
 ---
 ## 5. User Journey Maps
 
-### Journey Map 1: Emotions - Santiago's Journey Map
-* **Flow Description:** Navigating an emotion he doesn’t know how to process
-* **Visual Diagram:**
+### Journey Map 1: Emotional Awareness and Regulation - Santiago's Journey Map
+
+*Flow Description:* Understanding and coping with an emotion that is difficult to identify.
+
+Santiago experiences emotional discomfort but struggles to understand exactly what he is feeling. Throughout the day, he continues with his routine while trying to make sense of the emotion. To avoid the discomfort, he often turns to distractions such as social media, music, or entertainment. Although these activities provide temporary relief, they do not resolve the underlying emotion. Eventually, through reflection or conversation, he gains more clarity about what he is experiencing and why.
+
+*Visual Diagram:*
 
 <img
   src="https://github.com/user-attachments/assets/95e17676-1393-47c8-8cb7-da43c8f36683"
-  alt="Screenshot"
-  style="max-width:100%; height:auto;">
+  alt="Santiago Journey Map"
+  width="100%">
 
 ### Journey Map 2: [User Persona / Problem]
 * **Flow Description:** [Brief summary of the experience]
