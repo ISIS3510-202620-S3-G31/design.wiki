@@ -32,7 +32,7 @@ The following questions were structured to guide each interview, moving from ice
 | :--- | :--- | :--- |
 | **Felipe Gaitán** | [Student] | ![Evidence 1](
 
-https://github.com/user-attachments/assets/b1624128-d8af-4f09-a4a3-026bc3dea3dd
+[entrevista (1).mp3](https://github.com/user-attachments/files/31090379/entrevista.1.mp3)
 
 ) |
 | **[Member 2 Name]** | [] | ![Evidence 2](image_url) |
