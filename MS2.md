@@ -112,7 +112,11 @@ The following recordings and transcripts document the interviews conducted by th
 
 ## 3. Interview Summary Podcast
 
-The following podcast summarizes the main findings from the interviews and includes short parts from each one. The complete transcripts and recordings (when authorized) are included in the individual evidence at the end of the previous section.
+In this podcast the six of us summarize the interviews we did, with short excerpts from each one.
+
+We looked at two problems and found something similar in both. On emotions, many people cannot say what they feel, and even the ones who have someone they trust stay quiet so they don't worry them. On routine, the problem is not motivation but the small decisions before a plan: spontaneous plans work better, and what helps is another person, not games or challenges.
+
+Complete transcripts and recordings, when the participant authorized them, are linked in the individual evidence at the end of the previous section.
 
 - Podcast: [Podcast Group 31.mp3](https://github.com/user-attachments/files/31095133/Podcast.Group.31.mp3)
 
