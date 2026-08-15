@@ -100,7 +100,8 @@ The following recordings and transcripts document the interviews conducted by th
 
 - Interview topic: Breaking Out of Everyday Routines
 - Recording: [Video](https://drive.google.com/file/d/1lLAk56J68YMp0uca6r3_yIC83oX9vHDi/view?usp=sharing) (there were problems with the audio in the recording but the live transcription recorded everything)
-- Transcript: [Add transcript link]
+- Transcript: [transcription.txt](https://github.com/user-attachments/files/31095402/transcription.txt)
+
 
 #### Yefran Cespedes
 
