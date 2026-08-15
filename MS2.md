@@ -398,43 +398,142 @@ sleeping until late afternoon without engaging in any structured or demanding ac
 ### Interviews Laura Avelino 
 ## Person 1
 
-What: Has moments where they do not understand what they are feeling.
-How: They talk to someone they completely trust, usually a close family member, to describe the situation and understand their emotions.
-Why: Talking helps them organize their thoughts and identify what they are feeling, especially when the other person asks questions.
+### Situation 1 – Negative emotions
 
-Situation identified: Difficulty identifying emotions → seeking support from a trusted person.
+* **What:** Experiences negative emotions related to personal problems.
+* **How:** Talks to someone they trust to describe the situation and understand what they are feeling.
+* **Why:** They need help identifying and processing their emotions.
+
+### Situation 2 – Not knowing what they feel
+
+* **What:** Has difficulty understanding their emotions in certain personal situations.
+* **How:** Explains the situation to another person and answers questions that help them identify the emotion.
+* **Why:** Sometimes another person's perspective helps them understand themselves better.
+
+### Situation 3 – Needing emotional support
+
+* **What:** Feels that a personal situation is difficult to handle alone.
+* **How:** Looks for someone they completely trust, usually someone close to them.
+* **Why:** Having a safe person to talk to makes it easier to express what they are feeling.
+
+### Situation 4 – Dealing with emotions privately
+
+* **What:** Does not always have someone available to talk to.
+* **How:** Keeps the emotions to themselves until they can find someone they trust.
+* **Why:** They do not feel comfortable discussing personal emotions with people they do not completely trust.
+
+---
 
 ## Person 2
 
-What: Sometimes feels confused about their emotions and needs to release what they are feeling.
-How: They talk to someone close to them, and when they do not have someone available, they write in a notebook.
-Why: The main purpose is to express their emotions and feel relieved, rather than necessarily receiving advice.
+### Situation 1 – Emotions that have not been released
 
-Situation identified: Emotional confusion or emotional overload → expressing feelings through conversation or writing.
+* **What:** Sometimes feels that they have not completely let go of an emotion.
+* **How:** Writes in a notebook to express what they are still feeling.
+* **Why:** Writing gives them a way to release emotions when they are still processing them.
+
+### Situation 2 – Needing someone to listen
+
+* **What:** Has emotions that they want to express.
+* **How:** Talks to someone they trust.
+* **Why:** The main purpose is to feel heard and release what they are carrying emotionally, rather than necessarily receiving advice.
+
+### Situation 3 – Not having someone available
+
+* **What:** Needs to express their emotions but does not have someone to talk to.
+* **How:** Uses writing as an alternative.
+* **Why:** The notebook becomes a private space where they can express themselves.
+
+### Situation 4 – Processing emotions over time
+
+* **What:** Does not always resolve an emotion immediately.
+* **How:** Gives themselves time and uses writing or conversation to process it.
+* **Why:** They need a way to gradually let go of the emotion instead of simply ignoring it.
+
+---
 
 ## Person 3
 
-What: Has situations where they need to understand what they are feeling before talking about it.
-How: They first take time alone to analyze the situation and their emotions, and then talk to someone they trust.
-Why: They need to understand themselves first so they can explain the situation better and later receive support or simply release their emotions.
+### Situation 1 – Feeling emotionally overwhelmed
 
-Situation identified: Confusion → self-reflection → conversation with someone trusted.
+* **What:** Experiences situations where their emotions are strong.
+* **How:** Takes some time to calm down before talking to someone.
+* **Why:** They do not want their emotions to control the conversation.
+
+### Situation 2 – Talking while still upset
+
+* **What:** Needs to discuss a situation with another person but is still emotional.
+* **How:** Waits until they feel calmer before starting the conversation.
+* **Why:** They are concerned that reacting while emotional could hurt the other person.
+
+### Situation 3 – Trying to understand their emotions
+
+* **What:** Is not completely sure what they are feeling.
+* **How:** Reflects on the situation before talking to someone.
+* **Why:** Understanding their own emotions helps them explain themselves more clearly.
+
+### Situation 4 – Difficult conversations
+
+* **What:** Needs to talk about an emotionally difficult situation with someone else.
+* **How:** First processes the situation alone and then discusses it with the person they trust.
+* **Why:** They want to have a more controlled and constructive conversation instead of reacting impulsively.
+
+---
 
 ## Person 4
 
-What: Looks for a personal and spiritual way to deal with difficult emotions.
-How: They pray and talk to God when they do not understand or know how to manage what they are feeling.
-Why: This gives them a private space to express themselves and process their emotions.
+### Situation 1 – Difficult emotions
 
-Situation identified: Emotional difficulty → prayer/spiritual reflection → emotional processing.
+* **What:** Experiences difficult emotions in different situations.
+* **How:** Usually talks to someone they trust.
+* **Why:** Talking is their main way of processing and managing emotions.
+
+### Situation 2 – Not being able to talk to someone
+
+* **What:** Sometimes cannot find someone available to talk to.
+* **How:** Writes about what they are feeling.
+* **Why:** Writing becomes an alternative when their preferred method, talking, is not possible.
+
+### Situation 3 – Needing to express emotions
+
+* **What:** Feels the need to get their emotions out instead of keeping them inside.
+* **How:** Looks for a trusted person to talk to.
+* **Why:** They feel more comfortable processing emotions through communication.
+
+### Situation 4 – Looking for a trusted person
+
+* **What:** Wants to discuss personal emotional situations.
+* **How:** Chooses someone they completely trust, rather than just anyone.
+* **Why:** Emotional vulnerability requires a sense of safety and trust for them.
+
+---
 
 ## Person 5
 
-What: Tends to avoid emotional conversations and does not like spending time analyzing their feelings.
-How: They keep themselves busy, especially with university activities, and use distractions such as their phone to avoid thinking about the situation.
-Why: Avoiding the emotions feels easier than confronting or discussing them. However, they recognized that this may have affected their relationships, saying: “I think that's why I have problems with relationships, because I didn't talk and I avoided talking about it.”
+### Situation 1 – Negative emotions
 
-Situation identified: Emotional discomfort → avoidance and distraction → possible long-term consequences in relationships.
+* **What:** Experiences negative emotions and difficult feelings about themselves.
+* **How:** Tends to avoid thinking or talking about them.
+* **Why:** Confronting those emotions is uncomfortable, so avoidance feels easier.
+
+### Situation 2 – Feeling “too emotional”
+
+* **What:** Sometimes feels that they are being too emotional.
+* **How:** Instead of analyzing those emotions, they look for something else to focus on.
+* **Why:** They prefer to move away from the emotional situation rather than confront it.
+
+### Situation 3 – Staying constantly busy
+
+* **What:** Does not want to have free time to think about their emotions.
+* **How:** Takes on many university activities and keeps themselves busy.
+* **Why:** Being occupied prevents them from having time to reflect on what they are feeling.
+
+### Situation 4 – Using entertainment as distraction
+
+* **What:** Wants to stop thinking about difficult emotions.
+* **How:** Watches YouTube and entertains themselves for long periods, sometimes until they fall asleep.
+* **Why:** Entertainment allows them to temporarily escape from their emotions. They also mentioned that they think this avoidance may be one reason their interpersonal relationships are not as good.
+.
 ---
 
 ## 5. User Journey Maps
