@@ -552,4 +552,4 @@ Santiago experiences emotional discomfort but struggles to understand exactly wh
 
 * **Collaborative Work Evidence:** We did all the brainstorming and video preparation together, as you can see in the following recording:
 
-* https://youtu.be/yEP0Eok86QY
+* [Recording 1](https://youtu.be/yEP0Eok86QY)
