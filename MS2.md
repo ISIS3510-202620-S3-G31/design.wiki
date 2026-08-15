@@ -156,9 +156,207 @@ sleeping until late afternoon without engaging in any structured or demanding ac
 * **Why (Assumption to validate):** The healthy behavior is not yet automated as an intrinsic habit, relying critically on the water bottle as an external trigger. Without it, the action fails to execute due to the lack of conscious physiological thirst signals.
 * **Who:** A young university student in the early, unstable stages of building healthy personal habits (e.g., eating breakfast, drinking water), making her consistency vulnerable to daily oversight.
 
+### Interview 1: David Forero - Emotions - P1 (Industrial Engineering student, design minor)
 
+#### Situation 1: An unexpectedly free afternoon that still ended badly
+* **What:** A class was cancelled and she gained a six-hour gap in the middle of her day; despite this being objectively good news, she arrived home bored and with no energy.
+* **How:** She behaves passively during the gap, spending it on her phone rather than on the work she could have advanced, and only notices the mood once the day is already over.
+* **Why (Assumption to validate):** She cannot attribute the feeling to any single event, and says so herself: the cause is "a mix of many things" she is unable to pin down. A day with a good cause and a bad outcome leaves her without anything to point at, so the feeling is never resolved.
+* **Who:** A third-semester student who came straight out of an intersemestral course with no holidays, is starting her major subjects, and jokes that she is permanently tired.
 
+---
 
+#### Situation 2: Reading an assigned text on her phone minutes before a quiz
+* **What:** Having run out of time before an evaluation, she attempted for the only time to read an academic text directly on her phone.
+* **How:** She behaves hurriedly and under pressure; the reading files do not open correctly and the reduced screen makes the text too difficult to follow, so she abandons the attempt.
+* **Why (Assumption to validate):** The phone was the only device available in that moment. Under time pressure the friction of the format stops being an annoyance and becomes disqualifying, which is why she describes it as "not efficient at all".
+* **Who:** A student who normally reads on her laptop; this happened in her first semester and she has never repeated it.
+
+---
+
+#### Situation 3: Using highlighter colours as her only bookmark
+* **What:** She marks up her readings with several highlighter colours organised by category, and uses the point where the colours stop to find where she left off.
+* **How:** She behaves methodically, sometimes transferring the highlights into a paper notebook, and returns to them before exams to locate concepts quickly.
+* **Why (Assumption to validate):** Past the last highlight the document looks exactly as it did originally, which tells her she has not been there yet. The colour frontier is doing the work a bookmark would do, because nothing else in her setup keeps her position.
+* **Who:** A methodical reader who reviews her own annotations before evaluations and works across two formats, digital document and physical notebook.
+
+---
+
+#### Situation 4: Downloading every file to her laptop in advance
+* **What:** She downloads all of her academic material onto her laptop ahead of time, without thinking twice about it.
+* **How:** She behaves deliberately and habitually, treating the laptop as the only device that handles her files properly, since in her experience a phone or a tablet does not.
+* **Why (Assumption to validate):** She has no backup connection: when the signal fails, her only recourse is to hope the available internet is good enough. Downloading everything beforehand removes that dependency entirely.
+* **Who:** A student who is always on mobile data with no Wi-Fi fallback, and who has built a preventive habit around that constraint.
+
+---
+
+### Interview 2: David Forero - Emotions - P2 (Law student)
+
+#### Situation 1: Answering "fine" without considering the question
+* **What:** Asked how he was, he answered that he was fine and moved on.
+* **How:** He responds immediately and without elaborating, and reports that he did not think about it much afterwards.
+* **Why (Assumption to validate):** The question does not register as a genuine one, so it does not receive a genuine answer; the exchange functions as a social formula rather than an invitation to talk.
+* **Who:** A law student with a heavy weekly reading load, accustomed to keeping conversations moving.
+
+---
+
+#### Situation 2: An overthinking day kept entirely to himself
+* **What:** He had a day like any other in which he overthought more than usual, and told nobody about it.
+* **How:** He behaves silently and without seeking anyone out, carrying the day on his own.
+* **Why (Assumption to validate):** He states the reason plainly: he does not feel close enough to anyone to tell them. Unlike the rest of the sample, his silence comes from an absence of confidants rather than from a decision to protect them.
+* **Who:** The only participant of the six who reports having no one he trusts enough to talk to.
+
+---
+
+#### Situation 3: Reading in a shared ride to catch up on a missed text
+* **What:** Having skipped an assigned reading, he read it on his phone inside a shared ride on his way to class.
+* **How:** He behaves improvisationally, reading in a moving vehicle and getting through only part of the text.
+* **Why (Assumption to validate):** The ride was the last available slot before class. He describes the outcome himself: he advanced what he could, but very little of the reading stayed with him.
+* **Who:** A student who normally reads on a laptop and treats the phone as a last resort under time pressure.
+
+---
+
+#### Situation 4: Starting to take notes, outside the device where he reads
+* **What:** He has recently begun taking notes while reading, writing them by hand in his semester notebook, and does go back to them.
+* **How:** He behaves deliberately, as someone in the middle of changing a study habit rather than someone with an established system.
+* **Why (Assumption to validate):** He is trying to fix his own retention problem. The entire effort lives outside the device where the reading happens, which means nothing connects the note back to the text that produced it.
+* **Who:** A student with around five long readings per week who is actively building a habit that is not yet stable.
+
+---
+
+### Interview 3: David Forero - Emotions - P3 (Social Communication student)
+
+#### Situation 1: Saying he was fine while carrying family problems
+* **What:** Weighed down by family matters and with his head full, he was asked how he was and answered that he was fine, "with life's usual things".
+* **How:** He responds in a cheerful, closing tone — "y pa lante" — that shuts the topic rather than opening it.
+* **Why (Assumption to validate):** Answering honestly would have opened a conversation he had already decided not to have, and the upbeat closing formula prevents a follow-up question.
+* **Who:** A student close to graduating, dealing with family matters that he considers his own to carry.
+
+---
+
+#### Situation 2: Telling his family over coffee in the kitchen
+* **What:** He did tell his family what was going on, and the conversation happened while they were having coffee together in the kitchen.
+* **How:** He behaves openly and spontaneously; nobody asked and nothing was scheduled, the conversation simply came up while sharing an ordinary moment.
+* **Why (Assumption to validate):** The setting did the work that a direct question could not: because the moment was not framed as a conversation about feelings, it cost him nothing to start one. This is one of only two cases in the sample where communication actually happened.
+* **Who:** A student who lives with his family and shares everyday domestic moments with them.
+
+---
+
+#### Situation 3: Twenty attempts at reading on the phone, most of them abandoned
+* **What:** He estimates he has tried to read on his phone around twenty times, and says most attempts ended the same way.
+* **How:** On the last one he grew overwhelmed by the additional content the page kept suggesting, closed the article, and returned to it later.
+* **Why (Assumption to validate):** He attributes the failure to the medium rather than to himself, saying there are too many factors pulling attention away. The interface is competing with the text it is supposed to deliver.
+* **Who:** A reader with good retention who now deliberately looks for physical formats when the reading matters.
+
+---
+
+#### Situation 4: Notes taken for a review that never comes
+* **What:** He takes notes only when a reading contains important names or key data, and confirms he has never gone back to look at them.
+* **How:** He behaves selectively and minimally, trusting his memory for everything else.
+* **Why (Assumption to validate):** The notes are written for a future review that does not happen, which suggests their real function is to help him concentrate while reading rather than to be consulted later.
+* **Who:** A student assigned roughly one long reading per week, confident in his own retention.
+
+---
+
+### Interview 4: David Forero - Emotions - P4 (Billing manager, medical accounts — not a student)
+
+#### Situation 1: Saying she was fine, then being harsher with the same person
+* **What:** Asked how she was in the middle of a conflict, she answered that she was fine, and afterwards behaved more rudely towards that same person.
+* **How:** She gives a neutral answer in the moment, and the irritation surfaces later, redirected at the person who asked.
+* **Why (Assumption to validate):** Hiding the feeling did not make it go away; it changed shape and came out through her behaviour instead of her words.
+* **Who:** A working professional, the only non-student in the sample, with a full daily work routine.
+
+---
+
+#### Situation 2: Telling the person directly after an argument in public
+* **What:** After a political discussion in a public place that made her uncomfortable, she told the person involved how she felt.
+* **How:** She acts directly and towards the person concerned rather than towards a third party, and he responds by acknowledging that he understood her concern.
+* **Why (Assumption to validate):** She does not keep things in, and says so explicitly. Naming the feeling to the right person is what resolved the situation, and she reports the acknowledgement as the part that helped.
+* **Who:** The counter-case of the sample: she tells her best friend and sometimes her partner, though not her mother or her sisters.
+
+---
+
+#### Situation 3: Reading on her phone every day, with an app that remembers for her
+* **What:** She reads on her phone daily inside a reading app, and highlights more there than she does on paper.
+* **How:** She behaves comfortably and habitually; the app stores every highlight in a folder called "reseñas" and marks the point where she stopped, and she revisits those highlights from time to time.
+* **Why (Assumption to validate):** Mobile reading works for her because the app removes the two frictions that the other participants describe as reasons to abandon it: losing your annotations and losing your place.
+* **Who:** The only participant who reads on the phone by preference rather than by necessity, and who uses a laptop only for work material.
+
+---
+
+#### Situation 4: No recollection at all of the previous week
+* **What:** Asked how her previous week had been, she could not answer, and added that she would have nowhere to get the answer from.
+* **How:** She responds with a blank rather than a partial recollection, without attempting to reconstruct the week.
+* **Why (Assumption to validate):** Nothing recorded the week as it happened, so there is no material left to rebuild it from. The answer is unavailable rather than withheld, which reframes "I'm fine" as the only response actually within reach.
+* **Who:** An adult with a demanding work routine and no habit of keeping any record of her days.
+
+---
+
+### Interview 5: David Forero - Emotions - P5 (Systems Engineering student, iPhone)
+
+#### Situation 1: The automatic "todo bien, y tú?"
+* **What:** Asked how he is, he answers "all good, and you?" and immediately looks for another topic of conversation.
+* **How:** He describes the response as automatic, given without stopping to consider the real answer, whether that answer would be good or bad.
+* **Why (Assumption to validate):** The exchange functions as a social protocol rather than a question, and he states that he does not go deeper into it.
+* **Who:** A Systems Engineering student currently running a personal project he describes as frustrating.
+
+---
+
+#### Situation 2: Telling his mother in the car, sometimes
+* **What:** Worried about whether he should be further along with his projects, he sometimes tells his mother about it.
+* **How:** The conversation is always casual — in the car, over a meal, while sharing a moment — and she responds by proposing alternative ways to proceed.
+* **Why (Assumption to validate):** The conversation works precisely because it is unplanned and attached to another activity, which keeps the stakes low enough to start it. He notes that he tells her "sometimes yes, sometimes no", suggesting the opportunity has to appear rather than be created.
+* **Who:** A student with a stable channel of communication available to him, which he uses irregularly.
+
+---
+
+#### Situation 3: One to four hours of playing music
+* **What:** When something is weighing on him he plays music, in sessions lasting from one hour up to three or four.
+* **How:** The length is bounded only by whatever other plans he has; previously he used writing fiction for the same purpose.
+* **Why (Assumption to validate):** He does not describe this as processing the feeling directly, but as connecting with abstract things that are difficult to understand and dissipating them. The relief is real, which is what makes the activity repeat.
+* **Who:** A musician and former fiction writer, comfortable approaching emotion indirectly rather than naming it.
+
+---
+
+#### Situation 4: Reading a full PDF for a final, capturing nothing
+* **What:** He read a complete PDF to study for his Enterprise Architecture final exam, taking no notes and extracting no ideas.
+* **How:** He read straight through, either at home or in a university library, and ended the session worried about the exam.
+* **Why (Assumption to validate):** Reading without capturing anything left him with no evidence of what he had covered, so the session produced no sense of progress to offset the worry.
+* **Who:** A student who reads study material on an iPad or a laptop and reserves the phone for chats, and who relies on remembering where things are rather than annotating them.
+
+---
+
+### Interview 6: David Forero - Emotions - P6 (Civil Engineering student)
+
+#### Situation 1: Answering honestly and regretting it
+* **What:** Asked how he was, he answered "más o menos", and the other person became worried.
+* **How:** He gives an honest answer once, and describes feeling vulnerable immediately afterwards.
+* **Why (Assumption to validate):** Honesty produced an unwanted consequence — concern in someone else — and he notes that this is not a question people usually answer for real. The cost of the truthful answer is paid instantly, while the benefit is not.
+* **Who:** A student for whom answering the question genuinely is an exception rather than a habit.
+
+---
+
+#### Situation 2: A day on autopilot, told to nobody
+* **What:** He spent a day going through the motions, doing things because they had to be done and drifting through the whole day, and told nobody.
+* **How:** He behaves functionally and silently, completing his obligations without addressing the state he is in.
+* **Why (Assumption to validate):** He gives two reasons himself: the habit of keeping his thoughts to himself, and not wanting to worry anyone. His silence is a long-standing pattern rather than a reaction to this particular day.
+* **Who:** The most closed participant of the six; his silence comes from habit, not from a lack of people around him.
+
+---
+
+#### Situation 3: Falling asleep over an ethics reading on his phone
+* **What:** Three semesters ago he tried to read material for an ethics course on his phone and fell asleep before finishing it.
+* **How:** He made the attempt and lost to drowsiness; he stopped reading on his phone altogether more than a year ago.
+* **Why (Assumption to validate):** He describes the phone as uncomfortable to read on. After enough failed attempts the behaviour was abandoned entirely rather than adjusted, which is the strongest form of rejection in the sample.
+* **Who:** A student with no assigned readings, who reads on paper on the rare occasions he reads at all.
+
+---
+
+#### Situation 4: Reflecting only while doing something else
+* **What:** He processes how he feels while riding his bicycle or his motorbike, or while walking his dog.
+* **How:** He never sits down to think; the reflection is always attached to another physical activity.
+* **Why (Assumption to validate):** Reflection appears to need a vehicle to happen at all — an empty moment is not enough to trigger it, which is consistent with the rest of the sample, where the conversations that worked were also attached to another activity.
+* **Who:** A student who describes himself explicitly as someone who reflects while doing something else.
 
 ---
 
