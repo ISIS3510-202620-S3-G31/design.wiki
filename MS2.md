@@ -1,93 +1,96 @@
 # MS2 – Design Thinking Process Practice
 
-> **Instrucciones para el equipo:** Completen cada sección asegurándose de adjuntar las evidencias e imágenes requeridas antes del deadline.
+> **Team Note:** Fill out each section before the deadline. Make sure all images and visual evidence are clear and legible.
 
 ---
 
 ## 1. Selected Problems
-*Lista de los 4 problemas seleccionados (provenientes de MS2-O1):*
-1. **Problema 1:** [Nombre y breve descripción]
-2. **Problema 2:** [Nombre y breve descripción]
-3. **Problema 3:** [Nombre y breve descripción]
-4. **Problema 4:** [Nombre y breve descripción]
+
+*List of the 4 problems selected from MS2-O1:*
+1. **Problem 1:** [Title and brief description]
+2. **Problem 2:** [Title and brief description]
+3. **Problem 3:** [Title and brief description]
+4. **Problem 4:** [Title and brief description]
 
 ---
 
 ## 2. Interview Structure & Member Evidence
 
-### Estructura de la Entrevista
-* **Objetivo de las preguntas:** [Ej: Conocer al entrevistado, entender sus dolores, etc.]
-* **Preguntas realizadas:**
-  1. *[Pregunta 1]* — **Propósito:** [Razón de ser de la pregunta]
-  2. *[Pregunta 2]* — **Propósito:** [Razón de ser de la pregunta]
-  3. *[Pregunta 3]* — **Propósito:** [Razón de ser de la pregunta]
+### Interview Structure
+* **Purpose of Questions:** [e.g., Get to know the interviewee, understand their pains, or clarify specific experiences]
+* **Questions Asked:**
+  1. *[Question 1]* — **Purpose:** [Reason for asking]
+  2. *[Question 2]* — **Purpose:** [Reason for asking]
+  3. *[Question 3]* — **Purpose:** [Reason for asking]
 
-### Evidencia de Entrevistas por Integrante
-| Integrante del Equipo | Entrevistado (Rol/Perfil) | Evidencia de Participación (Foto/Captura) |
+### Participation Evidence per Team Member
+| Team Member | Interviewee (Role/Profile) | Participation Evidence (Photo / Screenshot) |
 | :--- | :--- | :--- |
-| **[Nombre 1]** | [Ej: Estudiante] | ![Evidencia1](url_imagen_o_archivo) |
-| **[Nombre 2]** | [Ej: Profesor] | ![Evidencia2](url_imagen_o_archivo) |
-| **[Nombre 3]** | [Ej: Usuario app] | ![Evidencia3](url_imagen_o_archivo) |
+| **Felipe Gaitán** | [e.g., Student] | ![Evidence 1](image_url) |
+| **[Member 2 Name]** | [e.g., Professor] | ![Evidence 2](image_url) |
+| **[Member 3 Name]** | [e.g., App User] | ![Evidence 3](image_url) |
 
 ---
 
 ## 3. Interview Summary Podcast & Transcripts
 
-* **Podcast Resumen (Máximo 5 minutos):** [Enlace al audio del Podcast / Embed]
-* **Audios completos y Transcripciones individuales:**
-  * **Entrevista 1 ([Nombre Integrante]):** [Enlace a Audio/Transcripción]
-  * **Entrevista 2 ([Nombre Integrante]):** [Enlace a Audio/Transcripción]
-  * **Entrevista 3 ([Nombre Integrante]):** [Enlace a Audio/Transcripción]
+* **Summary Podcast (Max 5 minutes):** [Link to audio file / Podcast embed]
+* **Full Audio Recordings & Transcripts:**
+  * **Interview 1 ([Member Name]):** [Link to Audio / Transcript]
+  * **Interview 2 ([Member Name]):** [Link to Audio / Transcript]
+  * **Interview 3 ([Member Name]):** [Link to Audio / Transcript]
 
 ---
 
 ## 4. "What–How–Why" Situations
 
-Por cada entrevista realizada, se presentan 4 situaciones completas identificadas:
+*Four complete situations identified per conducted interview:*
 
-### Entrevista 1: [Nombre / Perfil]
-1. **Situación 1:**
-   * **What (Qué):** [Descripción observacional]
-   * **How (Cómo):** [Modo en que lo hace]
-   * **Why (Por qué):** [Inferencia/Necesidad subyacente]
-2. **Situación 2:** ...
-3. **Situación 3:** ...
-4. **Situación 4:** ...
+### Interview 1: [Name / Profile]
+1. **Situation 1:**
+   * **What:** [Observational description]
+   * **How:** [How they do it]
+   * **Why:** [Inference / Underlying need]
+2. **Situation 2:**
+   * **What:** ...
+   * **How:** ...
+   * **Why:** ...
+3. **Situation 3:** ...
+4. **Situation 4:** ...
 
-*(Repetir estructura para las demás entrevistas)*
+*(Repeat structure for remaining interviews)*
 
 ---
 
 ## 5. User Journey Maps
 
-Presentamos al menos 2 Journey Maps basados en los datos recolectados:
+### Journey Map 1: [User Persona / Problem]
+* **Flow Description:** [Brief summary of the experience]
+* **Visual Diagram:**
+  ![Journey Map 1](image_url)
 
-### Journey Map 1: [Nombre de la Persona / Problema]
-* **Descripción del flujo/escenario:** [Detalle breve]
-* **Visual del Journey Map:**
-  ![Journey Map 1](url_de_la_imagen_legible)
-
-### Journey Map 2: [Nombre de la Persona / Problema]
-* **Descripción del flujo/escenario:** [Detalle breve]
-* **Visual del Journey Map:**
-  ![Journey Map 2](url_de_la_imagen_legible)
+### Journey Map 2: [User Persona / Problem]
+* **Flow Description:** [Brief summary of the experience]
+* **Visual Diagram:**
+  ![Journey Map 2](image_url)
 
 ---
 
 ## 6. Brainstorming Process & Solutions
 
-* **Procedimiento seguido:** [Explicación del método de lluvia de ideas utilizado (MS2-C2) y cómo se derivaron las soluciones a partir de las entrevistas y journey maps]
-* **Soluciones generadas:**
-  1. **Solución 1:** [Descripción]
-  2. **Solución 2:** [Descripción]
-  3. **Solución 3:** [Descripción]
+* **Procedure Followed:** [Detailed description of the brainstorming process (MS2-C2) and how solutions were derived from interviews, situations, and journey maps]
+* **Resulting Solutions:**
+  1. **Solution 1:** [Description]
+  2. **Solution 2:** [Description]
+  3. **Solution 3:** [Description]
 
 ---
 
 ## 7. Low-Fidelity Prototype (Blueprint) & Video
 
-* **Video Explicativo de la Solución 1:** [Enlace al video en YouTube / Drive]
-* **Descripción del Protótipo:** [Breve explicación de cómo emergió de la lluvia de ideas]
-* **Evidencias del trabajo colaborativo en el prototipo/video:**
-  * **[Nombre Integrante 1]:** [Aporte / Evidencia foto o captura]
-  * **[Nombre Integrante 2]:** [Aporte / Evidencia foto o captura]
+* **First Solution Video Presentation:** [Link to Video]
+* **Prototype Description:** [Explanation of the proposed solution and how it emerged from the brainstorming process]
+* **Collaborative Work Evidence:**
+  * **Felipe Gaitán:** [Contribution detail & Photo / Screenshot]
+  * **[Member 2 Name]:** [Contribution detail & Photo / Screenshot]
+  * **[Member 3 Name]:** [Contribution detail & Photo / Screenshot]
