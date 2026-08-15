@@ -22,6 +22,7 @@ University students often purchase academic materials for specific courses and s
 
 ---
 
+
 ## 2. Interviews
 
 We conducted interviews about two of the selected problems: Emotional Awareness and Regulation, and Breaking Out of Everyday Routines. The interviews focused on the participants' experiences, behaviors, difficulties, and current strategies.
@@ -32,184 +33,73 @@ We conducted interviews about two of the selected problems: Emotional Awareness 
 
 This interview focused on understanding how people recognize, communicate, and manage their emotions in everyday situations.
 
-##### Question 1
-
-**Tell me about the last time someone asked how you were doing and you were not sure what to say.**
-
-**Purpose:** To understand whether the interviewee has difficulty identifying or communicating their emotional state.
-
-**Possible follow-up:**
-
-- What did you answer?
-- Did your answer accurately represent how you felt?
-
-##### Question 2
-
-**What did you end up saying, and what did you do afterward?**
-
-**Purpose:** To explore how the interviewee responds when they cannot clearly explain what they are feeling.
-
-##### Question 3
-
-**Tell me about the last day when you felt upset or different but were not immediately sure why. What happened that day?**
-
-**Purpose:** To understand how the interviewee notices emotional changes and identifies their possible causes.
-
-**Possible follow-up:**
-
-- If you knew why you felt that way, how did you identify what was happening?
-
-##### Question 4
-
-**Did you talk to anyone about how you were feeling? How did that conversation happen?**
-
-**Purpose:** To explore whether the interviewee seeks emotional support and what makes these conversations helpful or unhelpful.
-
-**Possible follow-ups:**
-
-- If the interviewee did not talk to anyone: What made you decide not to talk about it?
-- If the interviewee talked to someone: What did that person do that helped or did not help you?
-
-##### Question 5
-
-**What role did your phone play during that situation?**
-
-**Purpose:** To identify whether the interviewee uses their phone to seek support, communicate with others, record their thoughts, find information, or distract themselves.
-
-##### Question 6
-
-**Have you ever tried something to better understand how you feel or to help yourself feel better? For example, writing, using an app, talking to someone, or going for a walk.**
-
-**Purpose:** To identify the strategies and tools the interviewee uses to understand or manage their emotions.
-
-**Possible follow-ups:**
-
-- If the interviewee has tried something: What did you try? For how long did you continue doing it? Why did you stop?
-- If the interviewee has not tried anything: Have you ever felt that you needed support but did not know what to do?
-
-##### Question 7
-
-**Tell me about the last time you decided not to express something you were feeling. What influenced that decision?**
-
-**Purpose:** To understand the personal or social factors that may prevent the interviewee from expressing their emotions.
-
-**Possible follow-up:**
-
-- Are there people with whom you feel more comfortable talking about your emotions? What makes those conversations different?
-
-##### Question 8
-
-**If I asked how you felt throughout last week, would you remember? What would you use to answer?**
-
-**Purpose:** To understand how the interviewee remembers emotional experiences and whether they use any method to track changes in their mood.
-
----
+| # | Question | Purpose | Possible follow-up |
+| :---: | :--- | :--- | :--- |
+| 1 | Tell me about the last time someone asked how you were doing and you were not sure what to say. | Understand whether the interviewee has difficulty identifying or communicating their emotional state. | What did you answer?<br><br>Did your answer accurately represent how you felt? |
+| 2 | What did you end up saying, and what did you do afterward? | Explore how the interviewee responds when they cannot clearly explain what they are feeling. | Not applicable. |
+| 3 | Tell me about the last day when you felt upset or different but were not immediately sure why. What happened that day? | Understand how the interviewee notices emotional changes and identifies their possible causes. | If you knew why you felt that way, how did you identify what was happening? |
+| 4 | Did you talk to anyone about how you were feeling? How did that conversation happen? | Explore whether the interviewee seeks emotional support and what makes these conversations helpful or unhelpful. | If not: What made you decide not to talk about it?<br><br>If yes: What did that person do that helped or did not help you? |
+| 5 | What role did your phone play during that situation? | Identify whether the interviewee uses their phone to seek support, communicate, record their thoughts, find information, or distract themselves. | Not applicable. |
+| 6 | Have you ever tried something to better understand how you feel or to help yourself feel better? For example, writing, using an app, talking to someone, or going for a walk. | Identify the strategies and tools the interviewee uses to understand or manage their emotions. | If yes: What did you try? For how long did you continue doing it? Why did you stop?<br><br>If not: Have you ever felt that you needed support but did not know what to do? |
+| 7 | Tell me about the last time you decided not to express something you were feeling. What influenced that decision? | Understand the personal or social factors that may prevent the interviewee from expressing their emotions. | Are there people with whom you feel more comfortable talking about your emotions? What makes those conversations different? |
+| 8 | If I asked how you felt throughout last week, would you remember? What would you use to answer? | Understand how the interviewee remembers emotional experiences and whether they use any method to track changes in their mood. | Not applicable. |
 
 #### 2.1.2. Breaking Out of Everyday Routines
 
 This interview focused on understanding people's routines, their motivation to try new activities, and the barriers that may prevent them from doing something different.
 
-##### Question 1
-
-**What is a typical week like for you?**
-
-**Purpose:** To get to know the interviewee and understand their usual activities, responsibilities, and routines.
-
-##### Question 2
-
-**Tell me about the last time you did something outside your usual routine.**
-
-**Purpose:** To understand what breaking out of the routine looks like for the interviewee through a recent experience.
-
-##### Question 3
-
-**Tell me about a time when you wanted to do something different but did not end up doing it.**
-
-**Purpose:** To identify the barriers that may prevent the interviewee from trying new activities or experiences.
-
-**Possible follow-up:**
-
-- What made you decide not to do it?
-
-##### Question 4
-
-**Have you ever used an app with challenges, missions, goals, or streaks? Tell me about that experience.**
-
-**Purpose:** To understand whether game-like elements have influenced the interviewee's motivation.
-
-**Possible follow-ups:**
-
-- What motivated you to continue?
-- What made you stop using it?
-
-##### Question 5
-
-**When you try something new, do you usually prefer to do it alone or with other people? Why?**
-
-**Purpose:** To understand how the social context influences the interviewee's willingness to participate in new activities.
-
-##### Question 6
-
-**If you received small optional challenges to help you do something different, what would make those challenges useful or interesting to you?**
-
-**Purpose:** To explore the interviewee's expectations regarding the difficulty, flexibility, variety, and relevance of these activities.
-
-**Possible follow-up:**
-
-- What would make you ignore or stop completing those challenges?
-
----
+| # | Question | Purpose | Possible follow-up |
+| :---: | :--- | :--- | :--- |
+| 1 | What is a typical week like for you? | Get to know the interviewee and understand their usual activities, responsibilities, and routines. | Not applicable. |
+| 2 | Tell me about the last time you did something outside your usual routine. | Understand what breaking out of the routine looks like for the interviewee through a recent experience. | What motivated you to do it? |
+| 3 | Tell me about a time when you wanted to do something different but did not end up doing it. | Identify the barriers that may prevent the interviewee from trying new activities or experiences. | What prevented you from doing it? |
+| 4 | Have you ever used an app with challenges, missions, goals, or streaks? Tell me about that experience. | Understand whether game-like elements have influenced the interviewee's motivation. | What motivated you to continue?<br><br>What made you stop using it? |
+| 5 | When you try something new, do you usually prefer to do it alone or with other people? Why? | Understand how the social context influences the interviewee's willingness to participate in new activities. | Does the type of activity affect your preference? |
+| 6 | If you received small optional challenges to help you do something different, what would make those challenges useful or interesting to you? | Explore the interviewee's expectations regarding the difficulty, flexibility, variety, and relevance of these activities. | What would make you ignore or stop completing those challenges? |
 
 ### 2.2. Interview Evidence
 
-The following recordings and transcripts contain the interviews conducted by the team members.
+The following recordings and transcripts document the interviews conducted by the team members.
 
 #### 2.2.1. Emotional Awareness and Regulation
 
 ##### David Elías
 
-- **Interview topic:** Emotional Awareness and Regulation
-- **Recording:** [Add recording link]
-- **Transcript:** [Add transcript link]
+- Interview topic: Emotional Awareness and Regulation
+- Recording: [Add recording link]
+- Transcript: [Add transcript link]
 
 ##### Laura Avelino
 
-- **Interview topic:** Emotional Awareness and Regulation
-- **Recording:** [Add recording link]
-- **Transcript:** [Add transcript link]
+- Interview topic: Emotional Awareness and Regulation
+- Recording: [Add recording link]
+- Transcript: [Add transcript link]
 
 ##### Laura Martinez
 
-- **Interview topic:** Emotional Awareness and Regulation
-- **Recording:** [Add recording link]
-- **Transcript:** [Add transcript link]
-
----
+- Interview topic: Emotional Awareness and Regulation
+- Recording: [Add recording link]
+- Transcript: [Add transcript link]
 
 #### 2.2.2. Breaking Out of Everyday Routines
 
 ##### Felipe Gaitán
 
-- **Interview topic:** Breaking Out of Everyday Routines
-- **Recording:** https://github.com/user-attachments/files/31090625/entrevista.1.mp3cut.net.mp3
-- **Transcript:** [Add transcript link]
+- Interview topic: Breaking Out of Everyday Routines
+- Recording: https://github.com/user-attachments/files/31090625/entrevista.1.mp3cut.net.mp3
+- Transcript: [Add transcript link]
 
-##### Gabriel
+##### Gabriel Guevara
 
-- **Interview topic:** Breaking Out of Everyday Routines
-- **Recording:** [Add recording link]
-- **Transcript:** [Add transcript link]
+- Interview topic: Breaking Out of Everyday Routines
+- Recording: [Add recording link]
+- Transcript: [Add transcript link]
 
-##### Yefran
+##### Yefran Cespedes
 
-- **Interview topic:** Breaking Out of Everyday Routines
-- **Recording:** [Add recording link]
-- **Transcript:** [Add transcript link]### Participation Evidence per Team Member
-| Team Member | Interviewee (Role/Profile) | Participation Evidence (Photo / Screenshot) |
-| :--- | :--- | :--- |
-| **Felipe Gaitán** | Student | [Evidence 1](https://github.com/user-attachments/files/31090668/Entrevista-FelipeGaitan-SideQuests.mp3)|
-| **[Member 2 Name]** | [] | ![Evidence 2](image_url) |
-| **[Member 3 Name]** | [] | ![Evidence 3](image_url) |
+- Interview topic: Breaking Out of Everyday Routines
+- Recording: [Add recording link]
+- Transcript: [Add transcript link]
 
 ---
 
