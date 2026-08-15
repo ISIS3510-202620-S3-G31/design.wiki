@@ -95,7 +95,8 @@ The following recordings and transcripts document the interviews conducted by th
 
 - Interview topic: Breaking Out of Everyday Routines
 - Recording: [Entrevista](https://github.com/user-attachments/files/31090625/entrevista.1.mp3cut.net.mp3)
-- Transcript: [Add transcript link]
+- Transcript: [Transcripcion](https://github.com/user-attachments/files/31094214/transcripcion-entrevista-felipegaitan.md)
+
 
 #### Gabriel Guevara
 
