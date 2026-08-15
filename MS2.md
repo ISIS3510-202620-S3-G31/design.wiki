@@ -64,8 +64,13 @@ The following recordings and transcripts document the interviews conducted by th
 #### David Elías
 
 - Interview topic: Emotional Awareness and Regulation
-- Recording: [Add recording link]
-- Transcript: [Add transcript link]
+- Transcript:
+[2026-08-09-p1-sofia-gonzalez.md](https://github.com/user-attachments/files/31091267/2026-08-09-p1-sofia-gonzalez.md)
+[2026-08-09-p2-miguel-martines.md](https://github.com/user-attachments/files/31091268/2026-08-09-p2-miguel-martines.md)
+[2026-08-09-p3-juan-robayo.md](https://github.com/user-attachments/files/31091269/2026-08-09-p3-juan-robayo.md)
+[2026-08-09-p4-claudia-linares.md](https://github.com/user-attachments/files/31091270/2026-08-09-p4-claudia-linares.md)
+[2026-08-09-p5-pablo-parra.md](https://github.com/user-attachments/files/31091271/2026-08-09-p5-pablo-parra.md)
+[2026-08-09-p6-santiago-bernal.md](https://github.com/user-attachments/files/31091272/2026-08-09-p6-santiago-bernal.md)
 
 #### Laura Avelino
 
