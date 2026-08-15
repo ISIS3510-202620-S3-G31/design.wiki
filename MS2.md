@@ -122,7 +122,7 @@ The following podcast summarizes the main findings from the interviews and inclu
 
 *Four complete situations identified per conducted interview:*
 
-### Interview 1: Felipe Gaitan - Side Quests
+### Interview Felipe Gaitan - Breaking out of Everyday Routines
 #### Situation 1: Extended rest during class-free days
 * **What:** Having no mandatory academic responsibilities on these two days, she completely disconnects from her academic routine and remains in bed. 
 * **How:** She behaves in an extremely relaxed and passive manner, feeling comfortable without the pressure of alarms or the need to stick to a strict schedule like the rest of the week.
@@ -130,16 +130,11 @@ The following podcast summarizes the main findings from the interviews and inclu
 sleeping until late afternoon without engaging in any structured or demanding activities.
 * **Who:** A young female university student whose current schedule concentrates all her classes in the middle of the week, allowing her two fully free days.
 
-
----
-
 #### Situation 2: Planned dining outings to try new restaurants with her boyfriend
 * **What:** She temporarily breaks her usual daily loop (commuting between home and university and eating on campus) to travel with her boyfriend to new dining spots.
 * **How:** She behaves actively and enthusiastically, showing openness to join a shared plan with someone she trusts completely.
 * **Why (Assumption to validate):** The motivation to explore new places likely stems from the value she places on quality time with her partner, where his presence provides the emotional security needed to step out of her rigid routine.
 * **Who:** A young university student in a stable romantic relationship who relies on her partner for both leisure activities and emotional support.
-
----
 
 #### Situation 3: Spontaneous lunch invitations with friends on campus
 * **What:** Upon accidentally running into friends in the university hallways and realizing they are free, she modifies her immediate plans to eat lunch and socialise with them.
@@ -147,25 +142,18 @@ sleeping until late afternoon without engaging in any structured or demanding ac
 * **Why (Assumption to validate):** She prioritizes social interaction and strengthening friendships over rigid schedule adherence, adapting her meal times to her peers' availability due to the enjoyment of their company.
 * **Who:** A well-integrated university student whose consistent presence on campus enables accidental encounters and shared meal spaces with peers.
 
-
----
-
 #### Situation 4: Disruption of daily hydration after forgetting her water bottle
 * **What:** She tries to build a healthy hydration habit by carrying a water bottle as a constant reminder; however, upon leaving it at home, she consumes no water all day due to the absence of this physical visual prompt.
 * **How:** She behaves passively and resignedly; without experiencing an internal physiological urge of thirst, she does not seek alternative ways to hydrate and simply forgets to drink water.
 * **Why (Assumption to validate):** The healthy behavior is not yet automated as an intrinsic habit, relying critically on the water bottle as an external trigger. Without it, the action fails to execute due to the lack of conscious physiological thirst signals.
 * **Who:** A young university student in the early, unstable stages of building healthy personal habits (e.g., eating breakfast, drinking water), making her consistency vulnerable to daily oversight.
 
----
-
-### Interview 1: Gabriel Guevara - Side Quests
+### Interview Gabriel Guevara - Breaking out of Everyday Routines
 #### Situation 1: Started to learn how to do animations.
 * **What:** She already had some experience drawing, but she never tried how to do animations because of how imposing the process is. She decided to get out of her comfort zone.
 * **How:** She had enough free time and the encouragement to try get involved into something more complex. 
 * **Why (Assumption to validate):** She mentioned that social forces were the most important factor over every other factor. Getting out of her comfort zone was easier as she received the support to actually take the risk. She was still afraid of doing something not good enough, but according to her, the anxiety of failure was overrided by the support of those around.
 * **Who:** A young female university student with enough free time and with a small social circle. She has artist skills and performs them as a hobby.
-
----
 
 #### Situation 2: Wanted to propose new plans with friends, which causes some level of anxiety.
 * **What:** She sometimes has impulses to take a proactive stance and propose some fun exterior plans with her friends. She finds it challenging.
@@ -173,16 +161,11 @@ sleeping until late afternoon without engaging in any structured or demanding ac
 * **Why (Assumption to validate):** She attributes the feeling to spontaneous burst of both loneliness and sociability. She thinks of it more as a natural response to social distress than an actual intrinsic desire to socialize
 * **Who:** A young university student living alone with a reduced social circle. She is the daughter of immigrant parents in Germany.
 
----
-
 #### Situation 3: Spontaneous plans are usually more successful at bringing her out of her comfort zone.
 * **What:** The plans that come out of nowhere with no previous warnings are better at making her try new stuff.
 * **How:** She shows a neutral response to both events. However, she mentions that most of her plans are spontaneous both with friends and family.
 * **Why (Assumption to validate):** Because of the lack of time of reaction, she feels some level of pressure to give a response without giving it a major thought. Her objective remains having a good time no matter what the plan could be.
 * **Who:** A young German student living in a small city in the border with Switzerland. Often is bothered by the lack of activities around.
-
-
----
 
 #### Situation 4: Sudden calls with family and friends. Something she considers unusual.
 * **What:** She often seems herself answering non planned calls from close relatives or friends even late during the night.
@@ -190,9 +173,9 @@ sleeping until late afternoon without engaging in any structured or demanding ac
 * **Why (Assumption to validate):** She mentions satisfaction even if the calls were not expected at all. She also says that the level of satisfaction depends heavily on who is on the other side of the call, enjoying them mostly if it's with people they trust.
 * **Who:** A young German girl living in the City of Konstanz. A good chunk of her social circle is encompassed by people outside of the city or even country.
 
----
+### Interviews David Forero - Emotional Awareness and Regulation
 
-### Interview 1: David Forero - Emotions - P1 (Industrial Engineering student, design minor)
+#### P1 (Industrial Engineering student, design minor)
 
 #### Situation 1: An unexpectedly free afternoon that still ended badly
 * **What:** A class was cancelled and she gained a six-hour gap in the middle of her day; despite this being objectively good news, she arrived home bored and with no energy.
@@ -200,23 +183,17 @@ sleeping until late afternoon without engaging in any structured or demanding ac
 * **Why (Assumption to validate):** She cannot attribute the feeling to any single event, and says so herself: the cause is "a mix of many things" she is unable to pin down. A day with a good cause and a bad outcome leaves her without anything to point at, so the feeling is never resolved.
 * **Who:** A third-semester student who came straight out of an intersemestral course with no holidays, is starting her major subjects, and jokes that she is permanently tired.
 
----
-
 #### Situation 2: Reading an assigned text on her phone minutes before a quiz
 * **What:** Having run out of time before an evaluation, she attempted for the only time to read an academic text directly on her phone.
 * **How:** She behaves hurriedly and under pressure; the reading files do not open correctly and the reduced screen makes the text too difficult to follow, so she abandons the attempt.
 * **Why (Assumption to validate):** The phone was the only device available in that moment. Under time pressure the friction of the format stops being an annoyance and becomes disqualifying, which is why she describes it as "not efficient at all".
 * **Who:** A student who normally reads on her laptop; this happened in her first semester and she has never repeated it.
 
----
-
 #### Situation 3: Using highlighter colours as her only bookmark
 * **What:** She marks up her readings with several highlighter colours organised by category, and uses the point where the colours stop to find where she left off.
 * **How:** She behaves methodically, sometimes transferring the highlights into a paper notebook, and returns to them before exams to locate concepts quickly.
 * **Why (Assumption to validate):** Past the last highlight the document looks exactly as it did originally, which tells her she has not been there yet. The colour frontier is doing the work a bookmark would do, because nothing else in her setup keeps her position.
 * **Who:** A methodical reader who reviews her own annotations before evaluations and works across two formats, digital document and physical notebook.
-
----
 
 #### Situation 4: Downloading every file to her laptop in advance
 * **What:** She downloads all of her academic material onto her laptop ahead of time, without thinking twice about it.
