@@ -514,7 +514,10 @@ Interviewee: Joseph (Systems Engineering Student)
 * **Flow Description:** Navigating an emotion he doesn’t know how to process
 * **Visual Diagram:**
 
-<img width="1260" height="653" alt="Screenshot 2026-08-14 at 9 05 41 PM" src="https://github.com/user-attachments/assets/95e17676-1393-47c8-8cb7-da43c8f36683" />
+<img
+  src="https://github.com/user-attachments/assets/95e17676-1393-47c8-8cb7-da43c8f36683"
+  alt="Screenshot"
+  style="max-width:100%; height:auto;">
 
 ### Journey Map 2: [User Persona / Problem]
 * **Flow Description:** [Brief summary of the experience]
