@@ -1,1 +1,3 @@
-Poner aquí las apps que elegimos para el app report
+APPs for the apps reports
+
+## Android : AnkiDrid
