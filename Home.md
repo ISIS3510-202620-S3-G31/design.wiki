@@ -1,6 +1,6 @@
-# 📱 Design Wiki
+# Design Wiki
 
-Welcome to our project wiki for **ISIS-3510: Mobile Applications Development**.
+Welcome to our project wiki for ISIS-3510: Mobile Applications Development.
 
 ---
 
