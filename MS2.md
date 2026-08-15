@@ -357,6 +357,47 @@ sleeping until late afternoon without engaging in any structured or demanding ac
 * **Why (Assumption to validate):** Reflection appears to need a vehicle to happen at all — an empty moment is not enough to trigger it, which is consistent with the rest of the sample, where the conversations that worked were also attached to another activity.
 * **Who:** A student who describes himself explicitly as someone who reflects while doing something else.
 
+
+### Interviews Laura Avelino 
+## Person 1
+
+What: Has moments where they do not understand what they are feeling.
+How: They talk to someone they completely trust, usually a close family member, to describe the situation and understand their emotions.
+Why: Talking helps them organize their thoughts and identify what they are feeling, especially when the other person asks questions.
+
+Situation identified: Difficulty identifying emotions → seeking support from a trusted person.
+
+## Person 2
+
+What: Sometimes feels confused about their emotions and needs to release what they are feeling.
+How: They talk to someone close to them, and when they do not have someone available, they write in a notebook.
+Why: The main purpose is to express their emotions and feel relieved, rather than necessarily receiving advice.
+
+Situation identified: Emotional confusion or emotional overload → expressing feelings through conversation or writing.
+
+## Person 3
+
+What: Has situations where they need to understand what they are feeling before talking about it.
+How: They first take time alone to analyze the situation and their emotions, and then talk to someone they trust.
+Why: They need to understand themselves first so they can explain the situation better and later receive support or simply release their emotions.
+
+Situation identified: Confusion → self-reflection → conversation with someone trusted.
+
+## Person 4
+
+What: Looks for a personal and spiritual way to deal with difficult emotions.
+How: They pray and talk to God when they do not understand or know how to manage what they are feeling.
+Why: This gives them a private space to express themselves and process their emotions.
+
+Situation identified: Emotional difficulty → prayer/spiritual reflection → emotional processing.
+
+## Person 5
+
+What: Tends to avoid emotional conversations and does not like spending time analyzing their feelings.
+How: They keep themselves busy, especially with university activities, and use distractions such as their phone to avoid thinking about the situation.
+Why: Avoiding the emotions feels easier than confronting or discussing them. However, they recognized that this may have affected their relationships, saying: “I think that's why I have problems with relationships, because I didn't talk and I avoided talking about it.”
+
+Situation identified: Emotional discomfort → avoidance and distraction → possible long-term consequences in relationships.
 ---
 
 ## 5. User Journey Maps
