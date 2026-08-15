@@ -1,12 +1,10 @@
 <h1 align="center">Design Wiki</h1>
 
 <p align="center">
-  Felipe Gaitán · David Elías · Laura Martinez · Laura Avelino · Gabriel
+  Laura Avelino · Felipe Gaitán · David Elías · Gabriel Guevara · Yefran Cespedes · Laura Martinez
 </p>
 
-<p align="center">
-  Welcome to our project wiki for ISIS-3510: Mobile Applications Development.
-</p>
+Welcome to our project wiki for ISIS-3510: Mobile Applications Development.
 
 ---
 
