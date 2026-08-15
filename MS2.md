@@ -167,7 +167,7 @@ sleeping until late afternoon without engaging in any structured or demanding ac
 
 ---
 
-#### Situation 2: Wanted to propose new plans with friends
+#### Situation 2: Wanted to propose new plans with friends, which causes some level of anxiety.
 * **What:** She sometimes has impulses to take a proactive stance and propose some fun exterior plans with her friends. She finds it challenging.
 * **How:** Reports some social flow and emotional availability to ideate new plans, usually with her closest academic circle.
 * **Why (Assumption to validate):** She attributes the feeling to spontaneous burst of both loneliness and sociability. She thinks of it more as a natural response to social distress than an actual intrinsic desire to socialize
@@ -184,7 +184,7 @@ sleeping until late afternoon without engaging in any structured or demanding ac
 
 ---
 
-#### Situation 4: Sudden calls with family and friends
+#### Situation 4: Sudden calls with family and friends. Something she considers unusual.
 * **What:** She often seems herself answering non planned calls from close relatives or friends even late during the night.
 * **How:** She usually texts her cousins and sisters through Whatsapp and suddenly they start calls to dive into deeper conversations or to add more details. The same happends with friends but through other methods. The calls can last for hours.
 * **Why (Assumption to validate):** She mentions satisfaction even if the calls were not expected at all. She also says that the level of satisfaction depends heavily on who is on the other side of the call, enjoying them mostly if it's with people they trust.
