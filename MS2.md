@@ -14,12 +14,18 @@
 
 ## 2. Interview Structure & Member Evidence
 
-### Interview Structure
-* **Purpose of Questions:** [e.g., Get to know the interviewee, understand their pains, or clarify specific experiences]
-* **Questions Asked:**
-  1. *[Question 1]* — **Purpose:** [Reason for asking]
-  2. *[Question 2]* — **Purpose:** [Reason for asking]
-  3. *[Question 3]* — **Purpose:** [Reason for asking]
+### Interview Structure - Felipe Gaitan
+
+The following questions were structured to guide each interview, moving from icebreakers to deep-diving into specific user pains and expectations[cite: 1]:
+
+| Question | Purpose |
+| :--- | :--- |
+| **What is a typical week like for you?** | Icebreaker / Get to know the interviewee and their general context. |
+| **Tell me about the last time you did something out of the ordinary.** | Understand the problem: identify what a real "breaking out of the routine" looks like. |
+| **Tell me about a time you wanted to do something different, but didn't.** | Understand the problem: identify specific frictions or barriers. |
+| **Has a challenge or a streak-based app ever motivated you?** | Clarify specific aspects: validate if gamification works as a motivator. |
+| **Do you usually try new things alone or accompanied?** | Clarify relevant social context for the proposed solution. |
+| **What would a "side-quest/mission" app need to have for you to use it?** | Clarify concrete expectations regarding the potential solution. |
 
 ### Participation Evidence per Team Member
 | Team Member | Interviewee (Role/Profile) | Participation Evidence (Photo / Screenshot) |
