@@ -464,7 +464,7 @@ Situation identified: Emotional discomfort → avoidance and distraction → pos
 
 ## 7. Low-Fidelity Prototype (Blueprint) & Video
 
-* **First Solution Video Presentation:** [Link to Video]
+* **First Solution Video Presentation:** [Link to Video](https://www.youtube.com/watch?v=5H1tpmu75AM)
 * **Prototype Description:** A therapeutic potato that takes the form of the emotions of the user after a series of questions. The potato is a recipient for emotional empathy. The app would contain minigames to discover the emotions of the user to consequently take the corresponding shape. The user can regulate their emotions by taking care of the potato and following guided meditations, activities for emotional regulation also give you recomendations of the diferent activities .
 * **Collaborative Work Evidence:**
   * **Felipe Gaitán:** [Contribution detail & Photo / Screenshot]
