@@ -30,9 +30,13 @@ The following questions were structured to guide each interview, moving from ice
 ### Participation Evidence per Team Member
 | Team Member | Interviewee (Role/Profile) | Participation Evidence (Photo / Screenshot) |
 | :--- | :--- | :--- |
-| **Felipe Gaitán** | [e.g., Student] | ![Evidence 1](image_url) |
-| **[Member 2 Name]** | [e.g., Professor] | ![Evidence 2](image_url) |
-| **[Member 3 Name]** | [e.g., App User] | ![Evidence 3](image_url) |
+| **Felipe Gaitán** | [Student] | ![Evidence 1](
+
+https://github.com/user-attachments/assets/b1624128-d8af-4f09-a4a3-026bc3dea3dd
+
+) |
+| **[Member 2 Name]** | [] | ![Evidence 2](image_url) |
+| **[Member 3 Name]** | [] | ![Evidence 3](image_url) |
 
 ---
 
