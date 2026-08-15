@@ -2,7 +2,7 @@
 
 Welcome to our project wiki for ISIS-3510: Mobile Applications Development.
 
----
+
 
 ## Team Members
 
@@ -11,7 +11,6 @@ Welcome to our project wiki for ISIS-3510: Mobile Applications Development.
 * Laura Martinez
 * Laura Avelino
 
----
 
 ## Deliverables
 
