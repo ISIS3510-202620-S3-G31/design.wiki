@@ -201,9 +201,7 @@ sleeping until late afternoon without engaging in any structured or demanding ac
 * **Why (Assumption to validate):** She has no backup connection: when the signal fails, her only recourse is to hope the available internet is good enough. Downloading everything beforehand removes that dependency entirely.
 * **Who:** A student who is always on mobile data with no Wi-Fi fallback, and who has built a preventive habit around that constraint.
 
----
-
-### Interview 2: David Forero - Emotions - P2 (Law student)
+#### P2 (Law student)
 
 #### Situation 1: Answering "fine" without considering the question
 * **What:** Asked how he was, he answered that he was fine and moved on.
@@ -211,15 +209,11 @@ sleeping until late afternoon without engaging in any structured or demanding ac
 * **Why (Assumption to validate):** The question does not register as a genuine one, so it does not receive a genuine answer; the exchange functions as a social formula rather than an invitation to talk.
 * **Who:** A law student with a heavy weekly reading load, accustomed to keeping conversations moving.
 
----
-
 #### Situation 2: An overthinking day kept entirely to himself
 * **What:** He had a day like any other in which he overthought more than usual, and told nobody about it.
 * **How:** He behaves silently and without seeking anyone out, carrying the day on his own.
 * **Why (Assumption to validate):** He states the reason plainly: he does not feel close enough to anyone to tell them. Unlike the rest of the sample, his silence comes from an absence of confidants rather than from a decision to protect them.
 * **Who:** The only participant of the six who reports having no one he trusts enough to talk to.
-
----
 
 #### Situation 3: Reading in a shared ride to catch up on a missed text
 * **What:** Having skipped an assigned reading, he read it on his phone inside a shared ride on his way to class.
@@ -227,17 +221,13 @@ sleeping until late afternoon without engaging in any structured or demanding ac
 * **Why (Assumption to validate):** The ride was the last available slot before class. He describes the outcome himself: he advanced what he could, but very little of the reading stayed with him.
 * **Who:** A student who normally reads on a laptop and treats the phone as a last resort under time pressure.
 
----
-
 #### Situation 4: Starting to take notes, outside the device where he reads
 * **What:** He has recently begun taking notes while reading, writing them by hand in his semester notebook, and does go back to them.
 * **How:** He behaves deliberately, as someone in the middle of changing a study habit rather than someone with an established system.
 * **Why (Assumption to validate):** He is trying to fix his own retention problem. The entire effort lives outside the device where the reading happens, which means nothing connects the note back to the text that produced it.
 * **Who:** A student with around five long readings per week who is actively building a habit that is not yet stable.
 
----
-
-### Interview 3: David Forero - Emotions - P3 (Social Communication student)
+P3 (Social Communication student)
 
 #### Situation 1: Saying he was fine while carrying family problems
 * **What:** Weighed down by family matters and with his head full, he was asked how he was and answered that he was fine, "with life's usual things".
@@ -245,15 +235,11 @@ sleeping until late afternoon without engaging in any structured or demanding ac
 * **Why (Assumption to validate):** Answering honestly would have opened a conversation he had already decided not to have, and the upbeat closing formula prevents a follow-up question.
 * **Who:** A student close to graduating, dealing with family matters that he considers his own to carry.
 
----
-
 #### Situation 2: Telling his family over coffee in the kitchen
 * **What:** He did tell his family what was going on, and the conversation happened while they were having coffee together in the kitchen.
 * **How:** He behaves openly and spontaneously; nobody asked and nothing was scheduled, the conversation simply came up while sharing an ordinary moment.
 * **Why (Assumption to validate):** The setting did the work that a direct question could not: because the moment was not framed as a conversation about feelings, it cost him nothing to start one. This is one of only two cases in the sample where communication actually happened.
 * **Who:** A student who lives with his family and shares everyday domestic moments with them.
-
----
 
 #### Situation 3: Twenty attempts at reading on the phone, most of them abandoned
 * **What:** He estimates he has tried to read on his phone around twenty times, and says most attempts ended the same way.
@@ -261,17 +247,13 @@ sleeping until late afternoon without engaging in any structured or demanding ac
 * **Why (Assumption to validate):** He attributes the failure to the medium rather than to himself, saying there are too many factors pulling attention away. The interface is competing with the text it is supposed to deliver.
 * **Who:** A reader with good retention who now deliberately looks for physical formats when the reading matters.
 
----
-
 #### Situation 4: Notes taken for a review that never comes
 * **What:** He takes notes only when a reading contains important names or key data, and confirms he has never gone back to look at them.
 * **How:** He behaves selectively and minimally, trusting his memory for everything else.
 * **Why (Assumption to validate):** The notes are written for a future review that does not happen, which suggests their real function is to help him concentrate while reading rather than to be consulted later.
 * **Who:** A student assigned roughly one long reading per week, confident in his own retention.
 
----
-
-### Interview 4: David Forero - Emotions - P4 (Billing manager, medical accounts — not a student)
+P4 (Billing manager, medical accounts — not a student)
 
 #### Situation 1: Saying she was fine, then being harsher with the same person
 * **What:** Asked how she was in the middle of a conflict, she answered that she was fine, and afterwards behaved more rudely towards that same person.
