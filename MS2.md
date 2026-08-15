@@ -1,8 +1,6 @@
 # MS2 – Design Thinking Process Practice
 
-> **Team Note:** Fill out each section before the deadline. Make sure all images and visual evidence are clear and legible.
 
----
 
 ## 1. Selected Problems
 
