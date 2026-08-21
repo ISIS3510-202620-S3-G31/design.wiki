@@ -54,7 +54,7 @@ She is a working professional who keeps her emotions out of the workplace. She t
 
 [Enlace directo](https://app.mural.co/t/a96390/m/a96390/1787288321160/761c1f9ae8689319265421931571efb0a181c736)
 
-She is emotionally open with people she trusts, but drained by everyone else. She thinks the emotional burden is too much sometimes, that seeing a psychologist is complicated and expensive, and wonders whether she should just swallow her feelings — she wishes she weren't alone in critical moments. She sees people arriving drained after work, others struggling with emotional intelligence, and no time or money for appointments; her best friend is going through a breakup. She feels anxious disclosing her feelings, but safe and content after a good venting session with people she trusts, and bad about the time she spends doomscrolling. She does what follows: writes down her feelings to regulate herself, gives mediocre answers to people outside her trusted circle, laughs to cover things up, and spends whole days in bed when there are no plans.
+She is emotionally open with people she trusts, but drained by everyone else. She thinks the emotional burden is too much sometimes, that seeing a psychologist is complicated and expensive, and wonders whether she should just swallow her feelings,  she wishes she weren't alone in critical moments. She sees people arriving drained after work, others struggling with emotional intelligence, and no time or money for appointments; her best friend is going through a breakup. She feels anxious disclosing her feelings, but safe and content after a good venting session with people she trusts, and bad about the time she spends doomscrolling. She does what follows: writes down her feelings to regulate herself, gives mediocre answers to people outside her trusted circle, laughs to cover things up, and spends whole days in bed when there are no plans.
 
 ## Personas
 
@@ -63,16 +63,22 @@ She is emotionally open with people she trusts, but drained by everyone else. Sh
 
 [Archivo MarianaPersona.drawio](https://github.com/user-attachments/files/31323488/PersonaMariana.drawio)
 
+Mariana is a 20-year old engineering student in Bogotá, living with family with a full course load. Her defining quote  "I can't pin down the cause, and that's why I don't know what to do about it"  sums her up. Her goals are to understand why a situation affected her and to react calmly instead of letting anger arrive first, she needs to narrow several causes down to one and notice what she feels while it happens, not hours later. Her pain points: no single label fits her day, situations keep affecting her mood days later, she answers "I'm tired" automatically, and she holds back so as not to burden others, then ends up on her phone, feeling relief for thirty minutes and guilt afterward. Her environment is mobile-first: Android as default device, laptop for coursework, long written reflections after a conflict.
+
 ### 2. Sebastian
 
 <img width="1522" height="1637" alt="PersonaSebastian drawio" src="https://github.com/user-attachments/assets/4c16f7c7-03a1-4ee5-abef-a5e2d57c2ddc" />
 
 [Archivo SebastianPersona.drawio](https://github.com/user-attachments/files/31323506/PersonaSebastian.drawio)
 
+Sebastián is a 20 years old engineering student who moved to Bogotá to study and is living away from his family for the first time. His defining quote"I just have to get used to it and move forward" captures his whole approach. His goals are to keep functioning and stay productive when something is emotionally off, and to get closer to people at university, he needs to move forward without being asked to explain himself, and a reason to be around people that isn't about talking about feelings. Wanting to belong is the only door he leaves open. His pain points: his one attempt at university counseling left him feeling unsupported, a semester gets significantly heavier when something affects him emotionally, he finds it hard to talk about emotions even with himself, and when something hurts he starts a task instead of stopping to look at what happened  so nothing ever gets resolved. His environment is a smartphone for tasks, not self-reflection, and a laptop for coursework.
+
 ### 3. Valentina
 
 <img width="1522" height="1636" alt="ValentinaPersona drawio" src="https://github.com/user-attachments/assets/9eda7d91-7278-4880-a9b9-9b5542c4ff6b" />
 
 [Archivo ValentinaPersona.drawio](https://github.com/user-attachments/files/31323522/ValentinaPersona.drawio)
+
+Valentina is 22, in her final semesters of civil engineering while working a part-time internship in Bogotá, living with a partner. Her defining quote — "I answer 'good' and move on. Then I feel lonely." names the trade-off she makes daily. Her goals are to have somewhere to unload what she feels at the moment she feels it, and to keep being the person her friends lean on without running out of battery; she needs an outlet that costs her nothing socially  no one worrying, no one labeling her and a way to recognize her own limit before she goes silent on everyone. Professional help is blocked for her by stigma on one side and cost plus a three-month wait on the other. Her pain points: she almost never finds someone available when it actually matters, fears that speaking up often will make people see her as always struggling, ignores calls from people close to her when she feels drained, and cancels every social activity once her battery is empty  then watches videos in bed most nights, aware it doesn't help. Her environment is an Android phone.
 
 
