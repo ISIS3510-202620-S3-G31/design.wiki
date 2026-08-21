@@ -17,10 +17,11 @@ As a team we selected the Toolbox (Caja de herramientas) directly for its functi
 ## Solution description
 ## Empathy maps
 ---
-
+### Laura
 <img width="932" height="882" alt="image" src="https://github.com/user-attachments/assets/28c0a99a-bf60-46e7-894a-59d653353641" />
 
 [Enlace directo](https://app.mural.co/t/uniandes2256/m/uniandes2256/1787327028963/9b1e29d38dcd4b5cf5bd87be2bf6aaeec1e29bf5)
+Laura is a university student who is aware of her emotions but keeps them private. She thinks it's easier to avoid emotions than confront them, that others have it worse, and that no one would understand her anyway. She sees superficial conversations, people always rushing, and a general lack of empathy and views therapy as too expensive to be an option. She feels sad, lonely, and afraid that others don't really care what she thinks and scrolls TikTok until she falls asleep. Her only regulation strategy is picking music that matches her mood.
 
 <img width="1094" height="895" alt="image" src="https://github.com/user-attachments/assets/e01f8662-beea-4adf-bfcc-2c3d3032a152" />
 
