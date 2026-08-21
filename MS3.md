@@ -25,3 +25,6 @@
 [Enlace directo](https://app.mural.co/t/a96390/m/a96390/1787288321160/761c1f9ae8689319265421931571efb0a181c736)
 
 ## Personas
+
+<img width="1525" height="1636" alt="PersonaMariana drawio" src="https://github.com/user-attachments/assets/cdd70d80-06f3-45c2-93c7-656a2d9c36f5" />
+[PersonaMariana.drawio](https://github.com/user-attachments/files/31323488/PersonaMariana.drawio)
