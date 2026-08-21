@@ -5,7 +5,7 @@
 ---
 
 <img width="932" height="882" alt="image" src="https://github.com/user-attachments/assets/28c0a99a-bf60-46e7-894a-59d653353641" />
-[Enlace directo](https://app.mural.co/t/uniandes2256/m/uniandes2256/1787327028963/9b1e29d38dcd4b5cf5bd87be2bf6aaeec1e29bf5)
+[Enlace directo] (https://app.mural.co/t/uniandes2256/m/uniandes2256/1787327028963/9b1e29d38dcd4b5cf5bd87be2bf6aaeec1e29bf5)
 
 <img width="1094" height="895" alt="image" src="https://github.com/user-attachments/assets/e01f8662-beea-4adf-bfcc-2c3d3032a152" />
 [Enlace directo](https://app.mural.co/t/laura2727/m/laura2727/1787278176744/4fcc285ea53553d86308b7c7b765dfa1d7eaeeb1?sender=u92fad56fae579dbc8d355805)
