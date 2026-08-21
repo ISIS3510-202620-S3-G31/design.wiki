@@ -27,4 +27,15 @@
 ## Personas
 
 <img width="1525" height="1636" alt="PersonaMariana drawio" src="https://github.com/user-attachments/assets/cdd70d80-06f3-45c2-93c7-656a2d9c36f5" />
+
 [PersonaMariana.drawio](https://github.com/user-attachments/files/31323488/PersonaMariana.drawio)
+
+<img width="1522" height="1637" alt="PersonaSebastian drawio" src="https://github.com/user-attachments/assets/4c16f7c7-03a1-4ee5-abef-a5e2d57c2ddc" />
+
+[PersonaSebastian.drawio](https://github.com/user-attachments/files/31323506/PersonaSebastian.drawio)
+
+<img width="1522" height="1636" alt="ValentinaPersona drawio" src="https://github.com/user-attachments/assets/9eda7d91-7278-4880-a9b9-9b5542c4ff6b" />
+
+[ValentinaPersona.drawio](https://github.com/user-attachments/files/31323522/ValentinaPersona.drawio)
+
+
