@@ -1,0 +1,5 @@
+- Brainstorming process
+- Problem descriptions and the decision
+- Solution description
+- Empathy maps
+- Personas
