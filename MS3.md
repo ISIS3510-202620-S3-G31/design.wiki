@@ -14,7 +14,6 @@ The breadth of the output is the clearest evidence that divergence worked. Propo
 
 As a team we selected the Toolbox (Caja de herramientas) directly for its functional versatility. The interviews showed that people regulate their emotions in fundamentally different ways like plays music for hours, writes in a notebook, reflects while cycling, and prefers speaking directly to the person involved, etc. So, it absorbs the ideas from the board instead of replacing them.
 
-## Solution description
 ## Empathy maps
 ---
 ### Laura
@@ -81,4 +80,6 @@ Sebastián is a 20 years old engineering student who moved to Bogotá to study a
 
 Valentina is 22, in her final semesters of civil engineering while working a part-time internship in Bogotá, living with a partner. Her defining quote — "I answer 'good' and move on. Then I feel lonely." names the trade-off she makes daily. Her goals are to have somewhere to unload what she feels at the moment she feels it, and to keep being the person her friends lean on without running out of battery; she needs an outlet that costs her nothing socially  no one worrying, no one labeling her and a way to recognize her own limit before she goes silent on everyone. Professional help is blocked for her by stigma on one side and cost plus a three-month wait on the other. Her pain points: she almost never finds someone available when it actually matters, fears that speaking up often will make people see her as always struggling, ignores calls from people close to her when she feels drained, and cancels every social activity once her battery is empty  then watches videos in bed most nights, aware it doesn't help. Her environment is an Android phone.
 
+
+## Solution description
 
