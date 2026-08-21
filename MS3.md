@@ -1,5 +1,19 @@
 ## Brainstorming process
 ## Problem descriptions and the decission
+
+### Divergence 
+
+The problem choose was emotional awareness and regulation, what was left open was the solution. So, divergence was applied to how to solve the problem.
+To generate alternatives. First, each of the six members reviewed the situations, journey maps, and interviews, and wrote ideas individually and in silence, this kept the group from anchoring on whichever idea was spoken first. The ideas were then shared in a fixed order (Felipe → Laura Martínez → Yefran → Gabriel → Laura Avelino → David Forero → Felipe), with the virtual board organized into one color-coded column per author. Finally came a clarification round in which only short questions were allowed, nothing was evaluated and nothing was discarded. The "Yes, and..." rule was applied explicitly, because replacing "but" with "and" kept members from cutting each other's ideas off and kept the round divergent. The result was more than 20 ideas across the six authors.
+<img width="920" height="1316" alt="image" src="https://github.com/user-attachments/assets/0a84f96e-28f4-4205-9a58-bfb019cc6604" />
+Documentation of the divergent virtual brainwriting phase.
+The breadth of the output is the clearest evidence that divergence worked. Proposals ranged from neural-sensor headbands and non-verbal-language cameras to acupuncture, meetings with philosophers, an emotional GPS, and a therapeutic potato, all aimed at the same problem from completely different angles.
+<img width="1269" height="952" alt="image" src="https://github.com/user-attachments/assets/856d192f-2366-46ad-b974-e51fb46adc43" />
+
+<img width="1600" height="1200" alt="WhatsApp Image 2026-08-21 at 12 40 34 PM" src="https://github.com/user-attachments/assets/914d1f6b-57bb-4268-b265-2d34d907da7d" />
+
+As a team we selected the Toolbox (Caja de herramientas) directly for its functional versatility. The interviews showed that people regulate their emotions in fundamentally different ways like plays music for hours, writes in a notebook, reflects while cycling, and prefers speaking directly to the person involved, etc. So, it absorbs the ideas from the board instead of replacing them.
+
 ## Solution description
 ## Empathy maps
 ---
