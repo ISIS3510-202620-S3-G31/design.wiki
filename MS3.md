@@ -12,7 +12,7 @@ The breadth of the output is the clearest evidence that divergence worked. Propo
 
 <img width="1600" height="1200" alt="WhatsApp Image 2026-08-21 at 12 40 34 PM" src="https://github.com/user-attachments/assets/914d1f6b-57bb-4268-b265-2d34d907da7d" />
 
-<img width="4284" height="5712" alt="IMG_2389" src="https://github.com/user-attachments/assets/0123aec1-8524-4720-ac85-79409d2e36c6" />
+<img width="1300" height="1500" alt="IMG_2389" src="https://github.com/user-attachments/assets/0123aec1-8524-4720-ac85-79409d2e36c6" />
 
 As a team we selected the Toolbox (Caja de herramientas) directly for its functional versatility. The interviews showed that people regulate their emotions in fundamentally different ways like plays music for hours, writes in a notebook, reflects while cycling, and prefers speaking directly to the person involved, etc. So, it absorbs the ideas from the board instead of replacing them.
 
@@ -192,17 +192,6 @@ own purpose.
 ---
 
 ## Participation
-
-### Contributions to MS3
-
-| Member | Contribution to MS3 | Evidence |
-|---|---|---|
-| Felipe Gaitán | Empathy map (Juliana) · brainwriting session 1 and 2 | [Mural](#) · `[FILL]` |
-| Laura Martínez | Empathy map (Laura) · brainwriting session 1 and 2 | [Mural](#) · `[FILL]` |
-| Yefran `[FILL]` | `[FILL]` · brainwriting session 1 and 2 | `[FILL]` |
-| Gabriel Guevara | Empathy map (Sabrina) · brainwriting session 1 and 2 | [Mural](#) · `[FILL]` |
-| Laura Avelino | Empathy map (Sebastian) · brainwriting session 1 and 2 · proposed the problem | [Mural](#) · `[FILL]` |
-| David Forero | Empathy map (Mariana) · persona drawings (Mariana, Sebastián, Valentina) · grouping analysis from empathy maps to personas | [Mural](#) · `[FILL]` |
 
 ### Brainstorming sessions
 
