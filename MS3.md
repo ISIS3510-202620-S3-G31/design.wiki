@@ -200,6 +200,6 @@ process* section; the audio recordings are the evidence that every member took p
 
 | Session | Format | Recording |
 |---|---|---|
-| Session 1 | Virtual brainwriting, one colour-coded column per author | `[(https://youtu.be/CMT9LtgwTuM)]` |
+| Session 1 | Virtual brainwriting, one colour-coded column per author | `[Recording](https://youtu.be/CMT9LtgwTuM)` |
 | Session 2 | In-person whiteboard, free association with clustering | `[FILL]` |
 
