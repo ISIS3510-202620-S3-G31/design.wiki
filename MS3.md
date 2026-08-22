@@ -83,3 +83,132 @@ Valentina is 22, in her final semesters of civil engineering while working a par
 
 ## Solution description
 
+**Emotional Toolbox — a set of tools to challenge yourself, experiment, feel, and simply
+flow with the process.**
+
+### The problem
+
+People notice that something is emotionally off, but they cannot name it; and when they
+can name it, they do not have a way to act on it that fits how they already behave. The
+consequence is not dramatic, which is exactly why it persists: an automatic "I'm fine",
+thirty minutes on the phone, short relief, and guilt afterwards.
+
+### Why a toolbox and not a single feature
+
+The interviews showed that emotional regulation is not one behaviour, it is many, and
+they are not interchangeable. One participant plays music for hours, another writes in a
+notebook, another reflects while cycling, another prefers speaking directly to the person
+involved, and one of them does nothing at all because he does not believe talking helps.
+
+A single-feature app — one journal, one chatbot, one mood tracker — works for whoever
+happens to match that feature and is uninstalled by everyone else. A toolbox does not ask
+users to change their strategy: it gives the strategy they already have a place to live,
+and keeps the other tools one tap away for the day their own stops working.
+
+This is also why the Toolbox **absorbed** the brainstorming board instead of replacing it.
+Most of the ideas produced during divergence are not competitors of the Toolbox, they are
+candidate tools inside it.
+
+### What is in the toolbox (first version)
+
+| Tool | What it does | Idea on the board | Persona it serves |
+|---|---|---|---|
+| Emotion journal | Free writing after something happens, with optional prompts when the user does not know where to start | *Journal para escribir las emociones* · *Narrativa propia* | Mariana, Valentina |
+| Emotion tracker | Very short logging of state, repeated over days, so patterns become visible without the user having to diagnose anything | *Tracker de emociones* | Mariana |
+| Ambient sound and music | Brown noise and ambient music, selectable by the state the user is in | *Brown noise* · *Música ambiental* | All three |
+| Breathing and grounding | Short guided exercises that need no words and no typing | *Métodos para respirar* · *Meditación* · *Yoga* | Sebastián |
+| Anonymous vents | Post a short vent anonymously and receive reactions, with no identity attached and no thread to maintain | *Secretos* · *Vents anónimos* · *Reacciones* | Valentina |
+| Bounded distraction | Light content with an explicit exit, so the pause ends on purpose instead of turning into two hours | *Videos de perritos* · *Emotional puzzles* | Mariana, Valentina |
+| Challenges | Small self-directed challenges with progress, for users who engage with doing rather than with reflecting | *Habit tracker* · *Final bosses* · *Control workout* | Sebastián |
+| Night guardrails | Optional limits on the apps the user reaches for in bed, set by the user, never imposed | *Bloqueos de apps* | All three |
+
+The toolbox is open by design: adding a tool must not require redesigning the app. That
+constraint is what makes the concept survive the fact that we do not yet know which tools
+actually work for our users.
+
+### What we deliberately left out
+
+Convergence also meant discarding, and some of the discarded ideas were discarded for
+reasons that matter beyond feasibility:
+
+- **Emotional prediction with an ML model, emotional recognition filters, voice analysis**
+  (*Modelo ML* · *Predicción emocional* · *Filtro de reconocimiento emocional* · *Voz*).
+  Telling users what they feel before they have said it inverts the goal: our users need
+  to build their own capacity to name emotions, not to outsource it. It also requires
+  continuous sensitive data we have no ethical way to justify collecting.
+- **Surveillance-style monitoring** (*Palantir* · *Vigilancia*). Same reason, plus it
+  breaks the only thing that makes disclosure possible for Valentina: no social cost.
+- **Hypnosis, manipulation** (*Hipnosis* · *Manipulación*). We are not clinicians and the
+  app must never present itself as therapy.
+- **Betting and points-as-money mechanics** (*Apuestas* · *Gambling*). Attaching
+  compulsive mechanics to an emotional-regulation product works against the outcome we
+  want.
+
+### How it serves each persona
+
+**Mariana** needs to narrow several causes down to one. The journal plus the tracker do
+the narrowing for her over time: she does not have to diagnose her day, she only has to
+record it, and the pattern emerges across days instead of being demanded in the moment.
+
+**Sebastián** will not talk and does not want to name anything. Every tool he is offered
+works without words: breathing, sound, challenges, progress. Nothing in his path asks him
+to explain himself, which is the condition his empathy map sets. The only door he leaves
+open is belonging, so his entry point is the doing, not the disclosing.
+
+**Valentina** needs an outlet at the moment she feels it, at no social cost. Anonymous
+vents give her that without anyone worrying, labelling her, or following up. The tracker
+gives her the second thing she needs: recognising her own limit before she goes silent on
+everyone.
+
+### Value proposition
+
+For people who cannot name what they feel or cannot say it out loud, the Emotional
+Toolbox is a mobile companion that meets them with the regulation strategy they already
+use, and lends them a different one when it stops working — with no diagnosis, no
+audience, and no obligation to talk.
+
+### Quality attributes
+
+The two course quality attributes are not decorations here, they are conditions for the
+app to work at all:
+
+- **Performance.** The user opens this app while already in a bad state. A tool that takes
+  several seconds to become usable will not be used a second time.
+- **Eventual connectivity.** The moments our users described — the bus home, bed at night,
+  a hallway between classes — are exactly the moments with the worst connection. Two of
+  six interviewees abandon a task permanently when the network drops rather than retrying.
+  Writing a vent or logging a state must be saved locally and synchronised later.
+
+### Revenue model (preliminary)
+
+Freemium: the core tools are free and permanently usable offline; a paid tier adds
+extended history and additional tool packs. Two constraints we set on ourselves and want
+on the record: **no advertising** and **no selling or sharing of user data**. An app whose
+revenue depends on keeping an emotionally vulnerable user on screen would contradict its
+own purpose.
+
+---
+
+## Participation
+
+### Contributions to MS3
+
+| Member | Contribution to MS3 | Evidence |
+|---|---|---|
+| Felipe Gaitán | Empathy map (Juliana) · brainwriting session 1 and 2 | [Mural](#) · `[FILL]` |
+| Laura Martínez | Empathy map (Laura) · brainwriting session 1 and 2 | [Mural](#) · `[FILL]` |
+| Yefran `[FILL]` | `[FILL]` · brainwriting session 1 and 2 | `[FILL]` |
+| Gabriel Guevara | Empathy map (Sabrina) · brainwriting session 1 and 2 | [Mural](#) · `[FILL]` |
+| Laura Avelino | Empathy map (Sebastian) · brainwriting session 1 and 2 · proposed the problem | [Mural](#) · `[FILL]` |
+| David Forero | Empathy map (Mariana) · persona drawings (Mariana, Sebastián, Valentina) · grouping analysis from empathy maps to personas | [Mural](#) · `[FILL]` |
+
+### Brainstorming sessions
+
+Two brainstorming sessions were held. Both are documented above in the *Brainstorming
+process* section; the audio recordings are the evidence that every member took part.
+
+| Session | Format | Recording |
+|---|---|---|
+| Session 1 | Virtual brainwriting, one colour-coded column per author | `[FILL]` |
+| Session 2 | In-person whiteboard, free association with clustering | `[FILL]` |
+
