@@ -527,6 +527,7 @@ We prefer to state these rather than let them pass as findings:
 |---|---|---|
 | [#12 — Explicación del brainstorm y subir evidencias](https://github.com/ISIS3510-202620-S3-G31/design/issues/12) | Documenting how divergence and convergence were run, and uploading the evidence (sections 2.1 and 2.2) | All six members |
 | [#13 — Explicación de la solución elegida](https://github.com/ISIS3510-202620-S3-G31/design/issues/13) | Explaining what the Toolbox is, what it contains and why it was chosen (section 7) | All six members |
+| [#14 — Corrección de las situaciones What–How–Why (MS2)](https://github.com/ISIS3510-202620-S3-G31/design/issues/11) | Completing the fourth situation in every interview and unifying the section into a single table format including the "Who" dimension | All six members |
 
 ### 9.3 Brainstorming sessions
 
