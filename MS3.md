@@ -514,14 +514,21 @@ We prefer to state these rather than let them pass as findings:
 
 | Member | Contribution to MS3 | Evidence |
 |---|---|---|
-| Felipe Gaitán | Empathy map (Juliana) · brainstorming sessions 1 and 2 | [Mural](https://app.mural.co/t/felipeg1794/m/felipeg1794/1787288089775/b031c46340767dfc37dff52fe57b4793920f3749) · [issue #](#) |
-| Laura Martínez | Empathy map (Yolanda) · brainstorming sessions 1 and 2 | [Mural](https://app.mural.co/t/moviles2848/m/moviles2848/1787283421729/17ef063eac21c4462dc6b2d2cb5275180b492fcc) · [issue #](#) |
-| Yefran Céspedes | Empathy map (Laura) · brainstorming sessions 1 and 2 | [Mural](https://app.mural.co/t/uniandes2256/m/uniandes2256/1787327028963/9b1e29d38dcd4b5cf5bd87be2bf6aaeec1e29bf5) · [issue #](#) |
-| Gabriel Guevara | Empathy map (Sabrina) · brainstorming sessions 1 and 2 | [Mural](https://app.mural.co/t/a96390/m/a96390/1787288321160/761c1f9ae8689319265421931571efb0a181c736) · [issue #](#) |
-| Laura Avelino | Empathy map (Sebastián) · proposed the problem · brainstorming sessions 1 and 2 | [Mural](https://app.mural.co/t/laura2727/m/laura2727/1787278176744/4fcc285ea53553d86308b7c7b765dfa1d7eaeeb1) · [issue #](#) |
-| David Forero | Empathy map (Mariana) · grouping analysis from empathy maps to personas · the three persona diagrams · brainstorming sessions 1 and 2 | [Mural](https://app.mural.co/t/davideliasforerocobos4062/m/davideliasforerocobos4062/1787283529889/72dd7c110b79c0883761215b6a5baf06911c5a70) · [issue #](#) |
+| Felipe Gaitán | Empathy map (Juliana) · brainstorming sessions 1 and 2 | [Mural](https://app.mural.co/t/felipeg1794/m/felipeg1794/1787288089775/b031c46340767dfc37dff52fe57b4793920f3749) |
+| Laura Martínez | Empathy map (Yolanda) · brainstorming sessions 1 and 2 | [Mural](https://app.mural.co/t/moviles2848/m/moviles2848/1787283421729/17ef063eac21c4462dc6b2d2cb5275180b492fcc) |
+| Yefran Céspedes | Empathy map (Laura) · brainstorming sessions 1 and 2 | [Mural](https://app.mural.co/t/uniandes2256/m/uniandes2256/1787327028963/9b1e29d38dcd4b5cf5bd87be2bf6aaeec1e29bf5) |
+| Gabriel Guevara | Empathy map (Sabrina) · brainstorming sessions 1 and 2 | [Mural](https://app.mural.co/t/a96390/m/a96390/1787288321160/761c1f9ae8689319265421931571efb0a181c736) |
+| Laura Avelino | Empathy map (Sebastián) · proposed the problem · brainstorming sessions 1 and 2 | [Mural](https://app.mural.co/t/laura2727/m/laura2727/1787278176744/4fcc285ea53553d86308b7c7b765dfa1d7eaeeb1) |
+| David Forero | Empathy map (Mariana) · grouping analysis from empathy maps to personas · the three persona diagrams · brainstorming sessions 1 and 2 | [Mural](https://app.mural.co/t/davideliasforerocobos4062/m/davideliasforerocobos4062/1787283529889/72dd7c110b79c0883761215b6a5baf06911c5a70) |
 
-### 9.2 Brainstorming sessions
+### 9.2 Issues tracking this deliverable
+
+| Issue | What it tracks | Assigned to |
+|---|---|---|
+| [#12 — Explicación del brainstorm y subir evidencias](https://github.com/ISIS3510-202620-S3-G31/design/issues/12) | Documenting how divergence and convergence were run, and uploading the evidence (sections 2.1 and 2.2) | All six members |
+| [#13 — Explicación de la solución elegida](https://github.com/ISIS3510-202620-S3-G31/design/issues/13) | Explaining what the Toolbox is, what it contains and why it was chosen (section 7) | All six members |
+
+### 9.3 Brainstorming sessions
 
 Both sessions are documented in section 2.1. The recordings are the evidence of how each
 one was run and who took part.
