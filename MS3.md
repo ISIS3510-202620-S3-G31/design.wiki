@@ -10,7 +10,7 @@ Documentation of the divergent virtual brainwriting phase.
 The breadth of the output is the clearest evidence that divergence worked. Proposals ranged from neural-sensor headbands and non-verbal-language cameras to acupuncture, meetings with philosophers, an emotional GPS, and a therapeutic potato, all aimed at the same problem from completely different angles.
 <img width="1269" height="952" alt="image" src="https://github.com/user-attachments/assets/856d192f-2366-46ad-b974-e51fb46adc43" />
 
-<img width="1600" height="1200" alt="WhatsApp Image 2026-08-21 at 12 40 34 PM" src="https://github.com/user-attachments/assets/914d1f6b-57bb-4268-b265-2d34d907da7d" />
+<img width="1600" height="700" alt="WhatsApp Image 2026-08-21 at 12 40 34 PM" src="https://github.com/user-attachments/assets/914d1f6b-57bb-4268-b265-2d34d907da7d" />
 
 <img width="1300" height="1500" alt="IMG_2389" src="https://github.com/user-attachments/assets/0123aec1-8524-4720-ac85-79409d2e36c6" />
 
@@ -200,6 +200,6 @@ process* section; the audio recordings are the evidence that every member took p
 
 | Session | Format | Recording |
 |---|---|---|
-| Session 1 | Virtual brainwriting, one colour-coded column per author | `[FILL]` |
+| Session 1 | Virtual brainwriting, one colour-coded column per author | `[(https://youtu.be/CMT9LtgwTuM)]` |
 | Session 2 | In-person whiteboard, free association with clustering | `[FILL]` |
 
