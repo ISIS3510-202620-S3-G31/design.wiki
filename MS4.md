@@ -5,9 +5,9 @@
 ### Felipe
 
 PSA #1
-Problem: Laura believes therapy could help her, but social stigma and fear of judgment stop her from seeking it.
-Alternatives: She doesn't seek any formal help; instead she watches videos in bed until she falls asleep as her main way of coping and disconnecting.
-Solution: A low-visibility way to access professional support that doesn't require telling coworkers, family, or friends.
+- Problem: Laura believes therapy could help her, but social stigma and fear of judgment stop her from seeking it.
+- Alternatives: She doesn't seek any formal help; instead she watches videos in bed until she falls asleep as her main way of coping and disconnecting.
+- Solution: A low-visibility way to access professional support that doesn't require telling coworkers, family, or friends.
 
 
 PSA #2
