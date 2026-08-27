@@ -15,6 +15,7 @@
 ## Context Canvas
 ## Business questions
 | # | Proposed by | Type | Question | 
+|---|---|---|---|
 | 1 | Laura | 2 |Which additional tools could be helpful based on the tools I've already used and I like? |
 
 ##  VD Map
