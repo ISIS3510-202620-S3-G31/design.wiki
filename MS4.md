@@ -2,18 +2,14 @@
 ##  Personas
 
 ##  PAS
-### Felipe
+## PAS
 
-PSA #1
-- Problem: Laura believes therapy could help her, but social stigma and fear of judgment stop her from seeking it.
-- Alternatives: She doesn't seek any formal help; instead she watches videos in bed until she falls asleep as her main way of coping and disconnecting.
-- Solution: A low-visibility way to access professional support that doesn't require telling coworkers, family, or friends.
-
-
-PSA #2
-- Problem: Laura avoids talking about how she feels because she's afraid of being seen as "the one who's always struggling."
-- Alternatives: She handles it by staying quiet, answering "normal" when asked, and continuing with her shift, she only opens up occasionally.
-- Solution: A private space where she can express what she feels without it affecting how the people around her see her day-to-day.
+| # | Proposed by | Problem | Alternatives | Solutions |
+|---|---|---|---|---|
+| 1 | Felipe | Laura believes therapy could help her, but social stigma and fear of judgment stop her from seeking it. | - She does not seek any formal help.<br>- Watches videos in bed until she falls asleep as her main way of coping and disconnecting. | - A low-visibility way to access professional support that does not require telling coworkers, family, or friends. |
+| 2 | Felipe | Laura avoids talking about how she feels because she is afraid of being seen as "the one who's always struggling." | - Stays quiet.<br>- Answers "normal" when asked how she is doing.<br>- Continues with her daily routine without discussing how she feels.<br>- Only opens up occasionally. | - A private space where she can express what she feels without it affecting how the people around her perceive her. |
+| 3 | Laura | Some users keep difficult emotions to themselves because they do not want to worry, burden, or emotionally affect the people around them. | - Keep their emotions private.<br>- Wait for the emotion to pass on its own.<br>- Distract themselves with music, videos, work, or social media.<br>- Write private notes that nobody else sees. | - A guided reflection activity that asks structured questions to help users externalize what they are feeling, organize their thoughts, and decide whether and how they want to communicate them to someone else.<br>- A private reflection space where users can write, record voice notes, or organize thoughts without an audience, social expectations, or the pressure to receive a response.<br>- A conversation simulator that helps users explore different ways of expressing what they feel and visualize possible reactions before deciding whether to open up to another person. |
+| 4 | Laura | Some users struggle to identify recurring emotional patterns and understand what has been affecting them over time. | - Rely on memory.<br>- Reconstruct past emotional experiences after they have already passed.<br>- Use recent events, responsibilities, or stressful situations to guess what may have affected them.<br>- Continue without a clear understanding of the factors influencing their emotional state. | - An emotion tracker that allows users to quickly register experiences, situations, thoughts, and emotional states without requiring them to immediately identify or label a single emotion.<br>- Weekly emotional summaries that highlight recurring situations, behaviors, and emotional tendencies that may otherwise go unnoticed.<br>- A visual emotion map that reveals connections between recurring situations, activities, thoughts, and emotional states, helping users discover patterns and potential emotional triggers over time. |
 
 
 ## Context Canvas
