@@ -11,9 +11,9 @@ PSA #1
 
 
 PSA #2
-Problem: Laura avoids talking about how she feels because she's afraid of being seen as "the one who's always struggling."
-Alternatives: She handles it by staying quiet, answering "normal" when asked, and continuing with her shift, she only opens up occasionally.
-Solution: A private space where she can express what she feels without it affecting how the people around her see her day-to-day.
+- Problem: Laura avoids talking about how she feels because she's afraid of being seen as "the one who's always struggling."
+- Alternatives: She handles it by staying quiet, answering "normal" when asked, and continuing with her shift, she only opens up occasionally.
+- Solution: A private space where she can express what she feels without it affecting how the people around her see her day-to-day.
 
 
 ## Context Canvas
