@@ -24,13 +24,21 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 <img src="https://github.com/user-attachments/assets/8b4822ea-8946-43a4-88ae-fa273e90d077" width="100%">
 
 ## 6. Business Questions
-| # | Proposed by | Type | Question | 
+
+| # | Proposed by | Type | Question |
 |---|---|---|---|
-|1||1||
-| 2 | Laura  A| 2 |Which tools of the app are most useful for users to understand their emotions? |
-| 3 | Laura  A| 2 |Do users prefer short, frequent exercises or deeper, occasional exercises? |
-|4||2||
-|5||2||
-| 6 | Laura  A| 3 |Would users value a section to review the evolution of their emotions over time? |
+| 1 | Felipe | 1 | |
+| 2 | Yefran | 1 | |
+| 3 | Laura A | 2 | Which tools of the app are most useful for users to understand their emotions? |
+| 4 | Laura A | 2 | Do users prefer short, frequent exercises or deeper, occasional exercises? |
+| 5 | Felipe | 2 | |
+| 6 | David | 2 | |
+| 7 | Gabriel | 2 | |
+| 8 | Laura M | 2 | |
+| 9 | David | 3 | |
+| 10 | Laura A | 3 | Would users value a section to review the evolution of their emotions over time? |
+| 11 | Laura M | 3 | |
+| 12 | Gabriel | 4 | |
+| 13 | Yefran | * | |
 
 ## 7. VD Map
