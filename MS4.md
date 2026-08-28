@@ -28,20 +28,20 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 
 ## 6. Business Questions
 
-| # | Proposed by | Type | Question |
-|---|---|---|---|
-| 1 | Felipe | 1 | What percentage of users who start logging a journal entry or vent while offline actually complete and sync it, versus abandon it before finishing? |
-| 2 | Yefran | 1 | On which screens of the app do crashes occur most frequently? |
-| 3 | Laura A | 2 | Which tools of the app are most useful for users to understand their emotions? |
-| 4 | Laura A | 2 | Do users prefer short, frequent exercises or deeper, occasional exercises? |
-| 5 | Felipe | 2 | Based on a user's own history of logged entries and tool usage, which regulation tool is the app most likely to see them actually use next, so it can be surfaced first instead of buried in the toolbox |
-| 6 | David | 2 | When a user is offline, which entry format do they complete most often — voice note, text, or quick tap so the app can open that one by default? |
-| 7 | Gabriel | 2 | |
-| 8 | Laura M | 2 | Which emotional tools are most effective for each user when dealing with difficult emotions? |
-| 9 | David | 3 | Among users who complete a structured tool at least once, what percentage re-uses that same tool 3 or more times within the following 30 days, and what percentage never opens it again? |
-| 10 | Laura A | 3 | Would users value a section to review the evolution of their emotions over time? |
-| 11 | Laura M | 3 | Which toolbox activities have the highest abandonment rates before completion? |
-| 12 | Gabriel | 4 | |
-| 13 | Yefran | * | At what times of the day and on which days of the week does each user register their emotional entries? |
+| # | Proposed by | Type | Question | Justification |
+|---|---|---|---|---|
+| 1 | Felipe | 1 | What percentage of users who start logging a journal entry or vent while offline actually complete and sync it, versus abandon it before finishing? | Measures the reliability of the offline-to-sync flow. Internal data, reported to the development team only; the user never sees this output. |
+| 2 | Yefran | 1 | On which screens of the app do crashes occur most frequently? | Stability monitoring. Internal data used by the team to prioritize which part of the code to fix first. |
+| 3 | Laura A | 2 | Which tools of the app are most useful for users to understand their emotions? | The answer changes what the app offers the user in daily interaction: the most helpful tools get surfaced first. |
+| 4 | Laura A | 2 | Do users prefer short, frequent exercises or deeper, occasional exercises? | Validates a hypothesis about session format; the result is delivered to the user as the length and frequency of the exercises they are offered. |
+| 5 | Felipe | 2 | Based on a user's own history of logged entries and tool usage, which regulation tool is the app most likely to see them actually use next, so it can be surfaced first instead of buried in the toolbox | Per-user prediction from that user's own context; the output is presented directly in the toolbox ordering they see. |
+| 6 | David | 2 | When a user is offline, which entry format do they complete most often — voice note, text, or quick tap — so the app can open that one by default? | The answer changes what the user sees at the moment of logging: the app opens the format that user actually finishes in that context. It uses the user's own history and their current context (offline, on the move), and the result is delivered directly in daily interaction — no new feature is added or removed. |
+| 7 | Gabriel | 2 | | |
+| 8 | Laura M | 2 | Which emotional tools are most effective for each user when dealing with difficult emotions? | Per-user answer that feeds the recommendations shown to that user while they are dealing with a difficult emotion. |
+| 9 | David | 3 | Among users who complete a structured tool at least once, what percentage re-uses that same tool 3 or more times within the following 30 days, and what percentage never opens it again? | Decides the fate of an existing feature: tools with high re-use are promoted, tools nobody returns to are merged or removed. The answer is aggregated across the user base, not per user, and reaches users only as a change in what the toolbox contains. |
+| 10 | Laura A | 3 | Would users value a section to review the evolution of their emotions over time? | Decides whether to implement a new section; the answer is a basis for adding functionality, not for changing a single user's daily interaction. |
+| 11 | Laura M | 3 | Which toolbox activities have the highest abandonment rates before completion? | Identifies which existing activities need to be redesigned, shortened, or removed from the toolbox. |
+| 12 | Gabriel | 4 | | |
+| 13 | Yefran | * | At what times of the day and on which days of the week does each user register their emotional entries? | Mixed: the same temporal patterns drive reminders shown to the user (Type 2) and aggregated engagement windows that can be offered to third parties (Type 4). |
 
 ## 7. The Visualization-Data (VD) Map
