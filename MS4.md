@@ -16,6 +16,6 @@
 ## Business questions
 | # | Proposed by | Type | Question | 
 |---|---|---|---|
-| 1 | Laura  A| 2 |Which additional tools could be helpful based on the tools I've already used and I like? |
+| 1 | Laura  A| 2 |Which tool of the app are most useful for users to understand their emotions? |
 
 ##  VD Map
