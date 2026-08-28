@@ -36,7 +36,7 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 | 6 | David | 2 | |
 | 7 | Gabriel | 2 | |
 | 8 | Laura M | 2 | Which emotional tools are most effective for each user when dealing with difficult emotions? |
-| 9 | David | 3 | |
+| 9 | David | 3 | Among users who complete a structured tool at least once, what percentage re-uses that same tool 3 or more times within the following 30 days, and what percentage never opens it again? |
 | 10 | Laura A | 3 | Would users value a section to review the evolution of their emotions over time? |
 | 11 | Laura M | 3 | Which toolbox activities have the highest abandonment rates before completion? |
 | 12 | Gabriel | 4 | |
