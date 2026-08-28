@@ -16,6 +16,7 @@
 ## Business questions
 | # | Proposed by | Type | Question | 
 |---|---|---|---|
-| 1 | Laura  A| 2 |Which tool of the app are most useful for users to understand their emotions? |
+| 1 | Laura  A| 2 |Which tools of the app are most useful for users to understand their emotions? |
+| 2 | Laura  A| 2 |Do users prefer short, frequent exercises or deeper, occasional exercises? |
 
 ##  VD Map
