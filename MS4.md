@@ -30,7 +30,7 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 
 | # | Proposed by | Type | Question |
 |---|---|---|---|
-| 1 | Felipe | 1 | What percentage of users who start logging a journal entry or vent while offline (e.g. on the bus, at night) actually complete and sync it, versus abandon it before finishing? |
+| 1 | Felipe | 1 | What percentage of users who start logging a journal entry or vent while offline actually complete and sync it, versus abandon it before finishing? |
 | 2 | Yefran | 1 | On which screens of the app do crashes occur most frequently? |
 | 3 | Laura A | 2 | Which tools of the app are most useful for users to understand their emotions? |
 | 4 | Laura A | 2 | Do users prefer short, frequent exercises or deeper, occasional exercises? |
