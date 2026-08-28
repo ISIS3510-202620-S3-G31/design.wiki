@@ -42,4 +42,4 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 | 12 | Gabriel | 4 | |
 | 13 | Yefran | * | |
 
-## 7. VD Map
+## 7. The Visualization-Data (VD) Map
