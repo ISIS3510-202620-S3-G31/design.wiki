@@ -18,5 +18,6 @@
 |---|---|---|---|
 | 1 | Laura  A| 2 |Which tools of the app are most useful for users to understand their emotions? |
 | 2 | Laura  A| 2 |Do users prefer short, frequent exercises or deeper, occasional exercises? |
+| 3 | Laura  A| 3 |Would users value a section to review the evolution of their emotions over time? |
 
 ##  VD Map
