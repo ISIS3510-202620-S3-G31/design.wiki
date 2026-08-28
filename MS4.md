@@ -35,10 +35,10 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 | 5 | Felipe | 2 | |
 | 6 | David | 2 | |
 | 7 | Gabriel | 2 | |
-| 8 | Laura M | 2 | |
+| 8 | Laura M | 2 | Which emotional tools are most effective for each user when dealing with difficult emotions? |
 | 9 | David | 3 | |
 | 10 | Laura A | 3 | Would users value a section to review the evolution of their emotions over time? |
-| 11 | Laura M | 3 | |
+| 11 | Laura M | 3 | Which toolbox activities have the highest abandonment rates before completion? |
 | 12 | Gabriel | 4 | |
 | 13 | Yefran | * | |
 
