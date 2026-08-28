@@ -34,7 +34,7 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 |---|---|---|---|---|
 | 1 | Felipe | 1 | What percentage of users who start logging a journal entry or vent while offline actually complete and sync it, versus abandon it before finishing? | |
 | 2 | Yefran | 1 | On which screens of the app do crashes occur most frequently? | |
-| 3 | Laura A | 2 | Which tools of the app are most useful for users to understand their emotions? | |
+| 3 | Laura A | 2 | Which tools of the app are most useful for users to understand their emotions? |Is Type 2 beacause our priority to recommed  tools so the usser can have a more perzonalized experience |
 | 4 | Laura A | 2 | Do users prefer short, frequent exercises or deeper, occasional exercises? | |
 | 5 | Felipe | 2 | Based on a user's own history of logged entries and tool usage, which regulation tool is the app most likely to see them actually use next, so it can be surfaced first instead of buried in the toolbox | |
 | 6 | David | 2 | When a user is offline, which entry format do they complete most often — voice note, text, or quick tap so the app can open that one by default? | The answer defines what the user sees after logging: the app opens the tool that user actually uses and completes. It relies on the user's own history, and the result is delivered directly in daily interaction. |
@@ -44,6 +44,6 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 | 10 | Laura A | 3 | Would users value a section to review the evolution of their emotions over time? | |
 | 11 | Laura M | 3 | Which toolbox activities have the highest abandonment rates before completion? | |
 | 12 | Gabriel | 4 | What is the geographical location of the users when using the app? What city or country? | This helps third party ad services know the profile of the users so they can serve related ads. The location only concerns these ad services. |
-| 13 | Yefran | * | At what times of the day and on which days of the week does each user register their emotional entries? | |
+| 13 | Laura A | * | Which tools of the app are most useful for users to understand their emotions? | I  |
 
 ## 7. The Visualization-Data (VD) Map
