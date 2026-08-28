@@ -33,7 +33,7 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 | 3 | Laura A | 2 | Which tools of the app are most useful for users to understand their emotions? |
 | 4 | Laura A | 2 | Do users prefer short, frequent exercises or deeper, occasional exercises? |
 | 5 | Felipe | 2 | Based on a user's own history of logged entries and tool usage, which regulation tool (journal, breathing exercise, anonymous vent, ambient sound) is the app most likely to see them actually use next, so it can be surfaced first instead of buried in the toolbox |
-| 6 | David | 2 | When this user is on the move or offline, which entry format do they complete most often — voice note, text, or quick tap — so the app can open that one by default? |
+| 6 | David | 2 | When a user is on the move or offline, which entry format do they complete most often — voice note, text, or quick tap so the app can open that one by default? |
 | 7 | Gabriel | 2 | |
 | 8 | Laura M | 2 | Which emotional tools are most effective for each user when dealing with difficult emotions? |
 | 9 | David | 3 | Among users who complete a structured tool at least once, what percentage re-uses that same tool 3 or more times within the following 30 days, and what percentage never opens it again? |
