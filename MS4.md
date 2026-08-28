@@ -4,11 +4,11 @@ Many people struggle to recognize, understand, and regulate their emotions. When
 ## 2. Proposed Solution
 An emotional toolbox that brings together multiple tools for emotional awareness, expression, reflection, and regulation. By combining emotional tracking, reflection activities, self-expression spaces, challenges, and personalized recommendations, it helps users better understand their emotions and access different coping strategies according to their needs and context.
 
-##  3. Analytic Persona
+## 3. Analytic Persona
 
 <img alt="Diagrama sin título" src="https://github.com/user-attachments/assets/df8da425-5dfc-485f-bdec-fead7e51bf78" width="100%">
 
-##  4. Problems-Alternative-Solutions (PAS)
+## 4. Problems-Alternative-Solutions (PAS)
 | # | Proposed by | Problem | Alternatives | Solutions |
 |---|---|---|---|---|
 | 1 | Felipe | Laura believes therapy could help her, but social stigma and fear of judgment stop her from seeking it | - She does not seek any formal help<br> - She watches videos in bed until she falls asleep as her main way of coping and disconnecting | A low-visibility way to access professional support that does not require telling coworkers, family, or friends |
@@ -19,11 +19,11 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 | 6 | Laura A | His emotions affect his academic life in a negative way | - Tries to ignore his emotions - Drop a class | - Understand the cause of his feelings/emotions so he can either solve them or regulate them |
 
 
-## Context Canvas
+## 5. Context Canvas
 
 <img src="https://github.com/user-attachments/assets/8b4822ea-8946-43a4-88ae-fa273e90d077" width="100%">
 
-## Business questions
+## 6. Business Questions
 | # | Proposed by | Type | Question | 
 |---|---|---|---|
 |1||1||
@@ -33,4 +33,4 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 |5||2||
 | 6 | Laura  A| 3 |Would users value a section to review the evolution of their emotions over time? |
 
-##  VD Map
+## 7. VD Map
