@@ -1,7 +1,12 @@
-##  Description of the problems and the proposed solution (MUST)
-##  Personas
+##  1. Problem Description
+Many people notice that something feels emotionally off, but struggle to identify, understand, or act on what they are experiencing. As a result, they often rely on distraction, avoidance, or trial-and-error coping strategies that provide temporary relief but do not help them understand their emotions or develop healthier ways of managing them.
 
-##  PAS
+## 2. Proposed Solution
+We are Ark, an emotional toolbox designed to help people understand, process, express, and regulate their emotions. By bringing together different tools such as emotional tracking, reflection activities, self-expression spaces, challenges, and personalized recommendations, Ark helps users discover strategies that fit their needs, context, and emotional state.
+
+##  3. Analytic Persona
+
+##  4. PAS
 | # | Proposed by | Problem | Alternatives | Solutions |
 |---|---|---|---|---|
 | 1 | Felipe | Laura believes therapy could help her, but social stigma and fear of judgment stop her from seeking it | - She does not seek any formal help<br> - She watches videos in bed until she falls asleep as her main way of coping and disconnecting | A low-visibility way to access professional support that does not require telling coworkers, family, or friends |
