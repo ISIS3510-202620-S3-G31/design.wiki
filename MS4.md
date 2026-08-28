@@ -1,8 +1,8 @@
 ##  1. Problem Description
-Many people notice that something feels emotionally off, but struggle to identify, understand, or act on what they are experiencing. As a result, they often rely on distraction, avoidance, or trial-and-error coping strategies that provide temporary relief but do not help them understand their emotions or develop healthier ways of managing them.
+Many people struggle to recognize, understand, and regulate their emotions. When facing emotional discomfort, they often rely on distraction, avoidance, or trial-and-error coping strategies that provide temporary relief but do not help them understand what they are feeling or manage those emotions effectively.
 
 ## 2. Proposed Solution
-We are Ark, an emotional toolbox designed to help people understand, process, express, and regulate their emotions. By bringing together different tools such as emotional tracking, reflection activities, self-expression spaces, challenges, and personalized recommendations, Ark helps users discover strategies that fit their needs, context, and emotional state.
+An emotional toolbox that brings together multiple tools for emotional awareness, expression, reflection, and regulation. By combining emotional tracking, reflection activities, self-expression spaces, challenges, and personalized recommendations, it helps users better understand their emotions and access different coping strategies according to their needs and context.
 
 ##  3. Analytic Persona
 
