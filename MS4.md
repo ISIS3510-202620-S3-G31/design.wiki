@@ -43,7 +43,7 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 | 9 | David | 3 | Among users who complete a structured tool at least once, what percentage re-uses that same tool 3 or more times within the following 30 days, and what percentage never opens it again? | The answer decides if a features continues existing or if it is removed: highly used tools are promoted, tools nobody returns to are merged or removed. The analysis is aggregated across the user base, not per user, and reaches users only as a change in what the toolbox contains. |
 | 10 | Laura A | 3 | Would users value a section to review the evolution of their emotions over time? | |
 | 11 | Laura M | 3 | Which toolbox activities have the highest abandonment rates before completion? | |
-| 12 | Gabriel | 4 | | |
+| 12 | Gabriel | 4 | What is the geographical location of the users when using the app? What city or country? | This helps third party ad services know the profile of the users so they can serve related ads. The location only concerns these ad services. |
 | 13 | Yefran | * | At what times of the day and on which days of the week does each user register their emotional entries? | |
 
 ## 7. The Visualization-Data (VD) Map
