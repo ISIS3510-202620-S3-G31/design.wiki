@@ -6,6 +6,9 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 
 ##  3. Analytic Persona
 
+<img width="1522" height="1637" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/df8da425-5dfc-485f-bdec-fead7e51bf78" />
+
+
 ##  4. PAS
 | # | Proposed by | Problem | Alternatives | Solutions |
 |---|---|---|---|---|
