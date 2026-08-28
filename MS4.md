@@ -8,7 +8,7 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 
 <img alt="Context Canvas" src="https://github.com/user-attachments/assets/8b4822ea-8946-43a4-88ae-fa273e90d077" width="100%">
 
-##  4. PAS
+##  4. Problems-Alternative-Solutions (PAS)
 | # | Proposed by | Problem | Alternatives | Solutions |
 |---|---|---|---|---|
 | 1 | Felipe | Laura believes therapy could help her, but social stigma and fear of judgment stop her from seeking it | - She does not seek any formal help<br> - She watches videos in bed until she falls asleep as her main way of coping and disconnecting | A low-visibility way to access professional support that does not require telling coworkers, family, or friends |
