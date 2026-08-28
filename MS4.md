@@ -29,10 +29,10 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 | # | Proposed by | Type | Question |
 |---|---|---|---|
 | 1 | Felipe | 1 | |
-| 2 | Yefran | 1 | |
+| 2 | Yefran | 1 | What percentage of users who start logging a journal entry or vent while offline (e.g. on the bus, at night) actually complete and sync it, versus abandon it before finishing? |
 | 3 | Laura A | 2 | Which tools of the app are most useful for users to understand their emotions? |
 | 4 | Laura A | 2 | Do users prefer short, frequent exercises or deeper, occasional exercises? |
-| 5 | Felipe | 2 | |
+| 5 | Felipe | 2 | Based on a user's own history of logged entries and tool usage, which regulation tool (journal, breathing exercise, anonymous vent, ambient sound) is the app most likely to see them actually use next, so it can be surfaced first instead of buried in the toolbox |
 | 6 | David | 2 | |
 | 7 | Gabriel | 2 | |
 | 8 | Laura M | 2 | Which emotional tools are most effective for each user when dealing with difficult emotions? |
