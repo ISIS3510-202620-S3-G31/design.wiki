@@ -33,7 +33,7 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 | # | Proposed by | Type | Question | Justification |
 |---|---|---|---|---|
 | 1 | Felipe | 1 | What percentage of users who start logging a journal entry or vent while offline actually complete and sync it, versus abandon it before finishing? | |
-| 2 | Yefran | 1 | On which screens of the app do crashes occur most frequently? | |
+| 2 | Yefran | 1 | On which screens of the app do crashes occur most frequently? | It is Type 1 because it relies strictly on internal technical data used exclusively by developers to fix bugs. It monitors app stability, meaning it does not affect the user experience, dictate feature decisions, or involve third parties. |
 | 3 | Laura A | 2 | Which tools of the app are most useful for users to understand their emotions? |Is Type 2 beacause our priority to recommed  tools so the usser can have a more perzonalized experience |
 | 4 | Laura A | 2 | Do users prefer short, frequent exercises or deeper, occasional exercises? | |
 | 5 | Felipe | 2 | Based on a user's own history of logged entries and tool usage, which regulation tool is the app most likely to see them actually use next, so it can be surfaced first instead of buried in the toolbox | |
