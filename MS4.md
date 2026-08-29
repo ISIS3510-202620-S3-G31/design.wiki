@@ -29,7 +29,6 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 <img src="https://github.com/user-attachments/assets/c6a571f1-1e38-4f96-af33-efc2088a6514" width="100%">
 
 ## 6. Business Questions
-## 6. Business Questions
 
 | # | Proposed by | Type | Question | Justification |
 |---|---|---|---|---|
@@ -49,7 +48,7 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 
 ## 7. The Visualization-Data (VD) Map
 
-<img width="1800" height="1183" alt="ARK" src="https://github.com/user-attachments/assets/f49d25c6-6dd2-4cdd-ab12-9e65be566225" />
+<img alt="VD map" src="https://github.com/user-attachments/assets/f49d25c6-6dd2-4cdd-ab12-9e65be56622" width="100%">
 
 
 [Para ver mejor aquí](https://drive.google.com/file/d/1abpO_lPyVnR1D7Mfj2-ViRyg55BC1FOo/view?usp=sharing)
