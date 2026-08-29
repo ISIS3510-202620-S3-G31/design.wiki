@@ -50,4 +50,6 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 
 <img alt="ARK" src="https://github.com/user-attachments/assets/f49d25c6-6dd2-4cdd-ab12-9e65be566225" width="100%">
 
+For an enlarged and easier-to-read version of the VD Map, please go to the following link:
+
 [View the full-size VD Map](https://drive.google.com/file/d/1abpO_lPyVnR1D7Mfj2-ViRyg55BC1FOo/view?usp=sharing)
