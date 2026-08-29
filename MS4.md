@@ -46,8 +46,7 @@ An emotional toolbox that brings together multiple tools for emotional awareness
  |
 
 ## 7. The Visualization-Data (VD) Map
-
-<img alt="ARK" src="https://github.com/user-attachments/assets/f49d25c6-6dd2-4cdd-ab12-9e65be566225" width="100%">
+<img alt="VDmap" src="https://github.com/user-attachments/assets/08b8cec0-8a04-4921-bc74-c228b7512d4b" width="100%"/>
 
 For an enlarged and easier-to-read version of the VD Map, please go to the following link:
 
