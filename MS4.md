@@ -31,22 +31,23 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 <img src="https://github.com/user-attachments/assets/8b4822ea-8946-43a4-88ae-fa273e90d077" width="100%">
 
 ## 6. Business Questions
+## 6. Business Questions
 
 | # | Proposed by | Type | Question | Justification |
 |---|---|---|---|---|
 | 1 | Felipe | 1 | What percentage of users who start logging a journal entry or vent while offline actually complete and sync it, versus abandon it before finishing? | |
 | 2 | Yefran | 1 | On which screens of the app do crashes occur most frequently? | It is Type 1 because it relies strictly on internal technical data used exclusively by developers to fix bugs. It monitors app stability, meaning it does not affect the user experience, dictate feature decisions, or involve third parties. |
-| 3 | Laura A | 2 | Which tools of the app are most useful for users to understand their emotions? |Is Type 2 beacause our priority to recommed  tools so the usser can have a more perzonalized experience |
+| 3 | Laura A | 2 | Which tools of the app are most useful for users to understand their emotions? | Is Type 2 beacause our priority to recommed tools so the usser can have a more perzonalized experience |
 | 4 | Laura A | 2 | Do users prefer short, frequent exercises or deeper, occasional exercises? | |
 | 5 | Felipe | 2 | Based on a user's own history of logged entries and tool usage, which regulation tool is the app most likely to see them actually use next, so it can be surfaced first instead of buried in the toolbox | |
 | 6 | David | 2 | When a user is offline, which entry format do they complete most often — voice note, text, or quick tap so the app can open that one by default? | The answer defines what the user sees after logging: the app opens the tool that user actually uses and completes. It relies on the user's own history, and the result is delivered directly in daily interaction. |
 | 7 | Gabriel | 2 | What specific exercises/tools are recommended at a specific time of the day? | Different tools might be useful for the user once they wake up, after a meal, or before going to sleep. This is information that would only benefit the user. |
-| 8 | Laura M | 2 | Which emotional tools are most effective for each user when dealing with difficult emotions? | |
+| 8 | Laura M | 2 | Which emotional tool should I try based on my current emotional situation? | This is a Type 2 question because the answer is presented directly to the user inside the emotional toolbox. The recommendation helps users decide which tool to use in a specific emotional situation, improving their daily experience and supporting emotional self-regulation. For example, a user reporting stress may receive a breathing exercise recommendation, while a user reporting frustration may receive a guided reflection activity. |
 | 9 | David | 3 | Among users who complete a structured tool at least once, what percentage re-uses that same tool 3 or more times within the following 30 days, and what percentage never opens it again? | The answer decides if a features continues existing or if it is removed: highly used tools are promoted, tools nobody returns to are merged or removed. The analysis is aggregated across the user base, not per user, and reaches users only as a change in what the toolbox contains. |
 | 10 | Laura A | 3 | Would users value a section to review the evolution of their emotions over time? | |
-| 11 | Laura M | 3 | Which toolbox activities have the highest abandonment rates before completion? | |
+| 11 | Laura M | 3 | Which toolbox activities have the highest abandonment rates before completion? | This is a Type 3 question because the answer supports decisions about redesigning, improving, or removing existing features. Activities with consistently high abandonment rates may indicate usability, engagement, or relevance issues. For example, if a reflection activity shows a 75% abandonment rate while a breathing exercise shows only 15%, the team may decide to redesign or replace the reflection activity. |
 | 12 | Gabriel | 4 | What is the geographical location of the users when using the app? What city or country? | This helps third party ad services know the profile of the users so they can serve related ads. The location only concerns these ad services. |
-| 13 | Laura A | * | Which tools of the app are most useful for users to understand their emotions? | I  |
+| 13 | Laura A | * | Which tools of the app are most useful for users to understand their emotions? | I |
 
 ## 7. The Visualization-Data (VD) Map
 
