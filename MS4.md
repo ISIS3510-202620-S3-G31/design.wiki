@@ -26,7 +26,7 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 
 ## 5. Context Canvas
 
-<img src="https://github.com/user-attachments/assets/c6a571f1-1e38-4f96-af33-efc2088a6514" width="100%">
+<img src="https://github.com/user-attachments/assets/b35bdb7e-aff4-4ab9-8985-3b26461e9b51" width="100%">
 
 ## 6. Business Questions
 
