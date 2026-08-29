@@ -46,7 +46,8 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 | 11 | Laura A | * | Which tools of the app are most useful for users to understand their emotions? | This question is important to several groups. First, it is important to us as developers (Type 3), because it helps us determine which functionalities and features we should improve or implement in our application. It is also relevant to users (type 2), since we want to provide them with a personalized activity recommendation service. Therefore, knowing which tools have been most useful to users with a similar profile is important for providing better recommendations. Finally, people and organizations outside the company (Type 4) may also be interested in this information, such as psychologists or medical institutions that want to understand which tools users with a certain profile find most useful. |
 
 ## 7. The Visualization-Data (VD) Map
-<img alt="VDmap" src="https://github.com/user-attachments/assets/08b8cec0-8a04-4921-bc74-c228b7512d4b" width="100%"/>
+<img width="1543" height="800" alt="VDMap" src="https://github.com/user-attachments/assets/c28fb2fd-6ca6-4f57-8084-343b5ffa686a" />
+
 
 For an enlarged and easier-to-read version of the VD Map, please go to the following link:
 
