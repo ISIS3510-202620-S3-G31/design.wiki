@@ -28,8 +28,6 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 
 <img src="https://github.com/user-attachments/assets/c6a571f1-1e38-4f96-af33-efc2088a6514" width="100%">
 
-<img src="https://github.com/user-attachments/assets/8b4822ea-8946-43a4-88ae-fa273e90d077" width="100%">
-
 ## 6. Business Questions
 ## 6. Business Questions
 
