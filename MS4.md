@@ -47,6 +47,7 @@ An emotional toolbox that brings together multiple tools for emotional awareness
 | 13 | Laura A | * | Which tools of the app are most useful for users to understand their emotions? | I  |
 
 ## 7. The Visualization-Data (VD) Map
-<img width="1552" height="1183" alt="ARK drawio" src="https://github.com/user-attachments/assets/56ee4943-6777-4770-b0cb-e867b2203596" />
+
+<img width="1552" height="1183" alt="ARK" src="https://github.com/user-attachments/assets/f49d25c6-6dd2-4cdd-ab12-9e65be566225" />
 
 [Para ver mejor aquí](https://drive.google.com/file/d/1abpO_lPyVnR1D7Mfj2-ViRyg55BC1FOo/view?usp=sharing)
