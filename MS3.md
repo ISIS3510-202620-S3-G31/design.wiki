@@ -290,6 +290,11 @@ belonging, not introspection.
 
 [Download PersonaMariana.drawio](https://github.com/user-attachments/files/31323488/PersonaMariana.drawio)
 
+> **Where the motivations come from.** The *Desires and motivations* and *Why?* fields
+> below are traced back to the two maps this persona is built from: **Mariana**, drawn from
+> the P1 interview written up in [MS2](./MS2) § 4, and **Yolanda**, in § 4 of this page. No
+> motivation was kept that neither source supports.
+
 **Basic info and demographics.** Mariana Restrepo *(surname assumed)*, 20 *(assumed)*,
 undergraduate engineering student in Bogotá with a full course load, living with her
 family *(assumed)*. Defining quote: *"I can't pin down the cause, and that's why I don't
@@ -302,12 +307,22 @@ know what to do about it."*
 to vent; and to notice what she feels *while* it happens, not hours later.
 
 **Desires and motivations.** She wants to stop carrying an exhaustion she treats as
-permanent, and to tell someone without turning her situation into their burden. She
-believes emotional growth is possible with reflection and effort.
+permanent: the **Mariana** map records it as a baseline rather than the result of any one
+day, and the interview behind that map describes a third-semester student who came
+straight out of an intersemestral course with no holidays and jokes that she is
+permanently tired. She wants to tell someone without turning her situation into their
+burden — the same map has her holding back for exactly that reason. And she believes
+emotional growth is possible with reflection and effort, which the **Yolanda** map states
+directly.
 
-**Why?** Because a good day can still end badly, and with no cause to point at she has
-nothing to fix; and because the anger lands before she understands what happened, and it
-damages the people around her.
+**Why?** Because a good day can still end badly and leave her with nothing to point at. In
+the interview behind the **Mariana** map, a cancelled class opened a six-hour gap in the
+middle of her day and she still arrived home bored and with no energy; asked for the cause,
+she could only call it *"a mix of many things"* she was unable to pin down. With no single
+cause there is nothing to fix, so the feeling is never resolved. And because, in the
+**Yolanda** map, the anger arrives before she understands what happened: she delays
+answering people while she is still angry, and is left afterwards with guilt over a
+situation she believes she could have acted differently in.
 
 **Pain points.** No single label fits her day — overwhelmed, worried and hopeful at once.
 The same situation keeps affecting her mood hours or days later. She answers "nothing" or
