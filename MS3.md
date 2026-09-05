@@ -292,8 +292,8 @@ belonging, not introspection.
 
 > **Where the motivations come from.** The *Desires and motivations* and *Why?* fields
 > below are traced back to the two maps this persona is built from: **Mariana**, drawn from
-> the P1 interview written up in [MS2](./MS2) § 4, and **Yolanda**, in § 4 of this page. No
-> motivation was kept that neither source supports.
+> the P1 interview written up in [MS2](./MS2), and **Yolanda**, in the empathy maps
+> section of this page. No motivation was kept that neither source supports.
 
 **Basic info and demographics.** Mariana Restrepo *(surname assumed)*, 20 *(assumed)*,
 undergraduate engineering student in Bogotá with a full course load, living with her
