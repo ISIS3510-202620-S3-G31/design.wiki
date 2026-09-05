@@ -100,7 +100,7 @@ The following recordings and transcripts document the interviews conducted by th
 
 - Interview topic: Breaking Out of Everyday Routines
 - Recording: [Video](https://drive.google.com/file/d/1lLAk56J68YMp0uca6r3_yIC83oX9vHDi/view?usp=sharing) (there were problems with the audio in the recording but the live transcription recorded everything)
-- Transcript: [transcription.txt](https://github.com/user-attachments/files/31095402/transcription.txt)
+- Transcript: [transcription.txt](https://uniandes-my.sharepoint.com/:t:/g/personal/de_foreroc1_uniandes_edu_co/IQCU73TACIt-Q6E5zoGZ-BKLAWJ84TinrdmVQgoNIGRxQ0Q?e=79TxhH)
 
 
 #### Yefran Cespedes
@@ -118,7 +118,7 @@ We looked at two problems and found something similar in both. On emotions, many
 
 Complete transcripts and recordings, when the participant authorized them, are linked in the individual evidence at the end of the previous section.
 
-- Podcast: [Podcast Group 31.mp3](https://github.com/user-attachments/files/31095133/Podcast.Group.31.mp3)
+- Podcast: [Podcast Group 31.mp3](https://uniandes-my.sharepoint.com/:u:/g/personal/de_foreroc1_uniandes_edu_co/IQAkfzHSKbVLSJqXN9Ec2zQkAezYRMezIMPkNAGne9SE-Kk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=mnSADt)
 
 ---
 
@@ -242,7 +242,7 @@ These four elements are why this direction won over ideas that only solved one o
 * **First Solution Video Presentation:** [Link to Video](https://www.youtube.com/watch?v=5H1tpmu75AM)
 * **Prototype Description:** A therapeutic potato that reflects the user's emotions after a series of questions and mini-games. The potato serves as a companion that provides emotional empathy and support. Through these interactions, the app identifies the user's emotional state and adapts the potato's appearance accordingly. Users can then regulate their emotions by taking care of the potato, completing guided meditations, and engaging in emotional regulation activities. Based on the detected emotional state, the app also provides personalized recommendations to support self-awareness and emotional wellbeing.
 
-* [**Prototype**](https://github.com/user-attachments/files/31095323/Prototipo.pdf)
+* [**Prototype**](https://uniandes-my.sharepoint.com/:b:/g/personal/de_foreroc1_uniandes_edu_co/IQDjjB3yIw8dRoaPmXekcUtkAZb9uRhdyp_xoNMuqM50MgY?e=6Leyop)
 
 * **Collaborative Work Evidence:** We did all the brainstorming and video preparation together, as you can see in the following recording:
 
