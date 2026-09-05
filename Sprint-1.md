@@ -138,6 +138,8 @@ Additionally, the platform explores specialized, privacy-first B2B and professio
 
 <img width="100%" alt="Empathy map Template_2026-09-05_00-57-18" src="https://github.com/user-attachments/assets/7d43b509-c0da-4388-b8f3-f03cddee382a" />
 
+[View Sardina Carpenter's empathy map in Mural](https://app.mural.co/t/a96390/m/a96390/1787288321160/761c1f9ae8689319265421931571efb0a181c736?sender=u9161a910efd5b03cec734587)
+
 
 > **Corrections & Additions:**
 > - **David Forero (`davideforerocuniandes`):** Mariana Empathy Map (fix *Sees* quadrant with literal observations) and fix Draw.io arrows.
