@@ -85,6 +85,17 @@ proposal that survived criterion 2 without weakening the rest**, because it does
 compete with the other ideas on the board — it contains them. Most of what we generated
 during divergence is not an alternative to the Toolbox, it is a candidate tool inside it.
 
+
+| Interview pain point | Evidence | Toolbox tool that resolves it |
+| -- | -- | -- |
+| Silence protects the other person, not the self | Nico held back a second time telling a friend how he felt because he didn't want to "molestar quejándome de lo mismo"; Mariana's map records the same reflex, holding back so as not to add weight to people already carrying enough. | Anonymous vents — removes the other person from the equation entirely, so there is no one to protect.|
+| The phone occupies the moment but does nothing for it | MA, asked what role the phone played while upset, answered flatly, "que podía hacer el celular por mí"; Sebastián's own transcript shows him opening a YouTube video specifically to stop talking to himself before sleep, not to process anything. | Bounded distraction — accepts that distraction is what the phone is already used for, and gives it a deliberate exit instead of competing with it.|
+| Naming the emotion is the actual blocker, not lack of vocabulary | Sebastián, who describes himself as unusually good at recalling detail, could not reconstruct why a specific evening felt "raro" when asked directly; Ari only arrives at an answer after physically sitting still or lying down to "indagar" in himself. | Emotion journal with optional prompts, and short tracker entries — neither demands an immediate diagnosis, which is exactly the step Sebastián and Ari both stall on.|
+| Reflection already happens, but only inside another activity | Ari reflects while walking or staring at the ceiling; Nico's handwritten notebook exists purely to stop ruminating and organize thoughts, not to produce a record. | Breathing/grounding and ambient sound — designed to sit inside an activity the user already does, rather than asking for a dedicated "reflection session".|
+| No trace survives the week | Nico admits he never rereads his own notebook — "me da cringe... es solo para desahogarme" — and MA says she'd have to reconstruct her week from her camera roll if asked. | Tracker — logging is incidental to using the tool, so the record exists whether or not the user ever intends to keep one.|
+| Disclosure has been socially costly before | MA chose to stay silent with her father after a disagreement specifically "porque no quería seguir peleando" — the same social cost insight 8 describes. | Anonymous vents — the "no witness" condition insight 8 requires is a structural property of the tool, not a promise.|
+
+
 #### Ideas we deliberately discarded
 
 Convergence also meant discarding, and several ideas were rejected for reasons that go
