@@ -66,17 +66,17 @@ The following recordings and transcripts document the interviews conducted by th
 - Interview topic: Emotional Awareness and Regulation
 - Transcript:
 
-1. [2026-08-09-p1-sofia-gonzalez.md](https://github.com/user-attachments/files/31091267/2026-08-09-p1-sofia-gonzalez.md)
+1. [P1 - Sofia Gonzales](https://uniandes-my.sharepoint.com/:t:/g/personal/de_foreroc1_uniandes_edu_co/IQCmIBLEwAM7SLp9V_OCCsNYAUIuf3SNQ4wsHP49e4oXts8?e=xbF9eI)
 
-2. [2026-08-09-p2-miguel-martines.md](https://github.com/user-attachments/files/31091268/2026-08-09-p2-miguel-martines.md)
+2. [P2 - Miguel Martinez](https://github.com/user-attachments/files/31091268/2026-08-09-p2-miguel-martines.md)
 
-3. [2026-08-09-p3-juan-robayo.md](https://github.com/user-attachments/files/31091269/2026-08-09-p3-juan-robayo.md)
+3. [P3 - Juan Robayo](https://github.com/user-attachments/files/31091269/2026-08-09-p3-juan-robayo.md)
 
-4. [2026-08-09-p4-claudia-linares.md](https://github.com/user-attachments/files/31091270/2026-08-09-p4-claudia-linares.md)
+4. [P4 - Claudia Linares](https://github.com/user-attachments/files/31091270/2026-08-09-p4-claudia-linares.md)
 
-5. [2026-08-09-p5-pablo-parra.md](https://github.com/user-attachments/files/31091271/2026-08-09-p5-pablo-parra.md)
+5. [P5 - Pablo Parra](https://github.com/user-attachments/files/31091271/2026-08-09-p5-pablo-parra.md)
 
-6. [2026-08-09-p6-santiago-bernal.md](https://github.com/user-attachments/files/31091272/2026-08-09-p6-santiago-bernal.md)
+6. [P6 - Santiago Bernal](https://github.com/user-attachments/files/31091272/2026-08-09-p6-santiago-bernal.md)
 
 #### Laura Avelino
 
