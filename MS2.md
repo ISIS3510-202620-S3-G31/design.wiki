@@ -92,7 +92,7 @@ The following recordings and transcripts document the interviews conducted by th
 #### Felipe Gaitán
 
 - Interview topic: Breaking Out of Everyday Routines
-- Recording: [Entrevista](https://github.com/user-attachments/files/31090625/entrevista.1.mp3cut.net.mp3)
+- Recording: [Entrevista](https://uniandes-my.sharepoint.com/:u:/g/personal/de_foreroc1_uniandes_edu_co/IQCnLDYSUxr8QbUm1QxR1jQEAfSe_-1bWSjJs0amcAfiVQs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1moZHf)
 - Transcript: [Transcripcion](https://github.com/user-attachments/files/31094214/transcripcion-entrevista-felipegaitan.md)
 
 
