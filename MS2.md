@@ -633,7 +633,7 @@ Santiago experiences emotional discomfort but struggles to understand exactly wh
   width="100%">
 
 ### Journey Map 2: Afia’s Journey Map
-<img width="1920" height="500" alt="Orange and White Modern Customer Journey Map Brainstorm" src="https://github.com/user-attachments/assets/3eae2225-7e4a-433f-9262-a51c23aab074" />
+<img width="100%" alt="Afia's Journey Map" src="https://github.com/user-attachments/assets/d840db8e-d650-489a-b6d0-fcb0ff600e4c" />
 
 
 
