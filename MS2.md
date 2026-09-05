@@ -122,499 +122,74 @@ Complete transcripts and recordings, when the participant authorized them, are l
 
 ---
 
-## 4. "What–How–Why" Situations
-
-*Four complete situations identified per conducted interview:*
-
-### Interview Felipe Gaitan - Breaking out of Everyday Routines
-#### Situation 1: Extended rest during class-free days
-* **What:** Having no mandatory academic responsibilities on these two days, she completely disconnects from her academic routine and remains in bed. 
-* **How:** She behaves in an extremely relaxed and passive manner, feeling comfortable without the pressure of alarms or the need to stick to a strict schedule like the rest of the week.
-* **Why (Assumption to validate):** She likely experiences physical or mental fatigue accumulated from her intense class schedule (Tuesday through Thursday), causing her to view completely free days exclusively as a space for biological recovery and full disconnection from obligations
-sleeping until late afternoon without engaging in any structured or demanding activities.
-* **Who:** A young female university student whose current schedule concentrates all her classes in the middle of the week, allowing her two fully free days.
-
-#### Situation 2: Planned dining outings to try new restaurants with her boyfriend
-* **What:** She temporarily breaks her usual daily loop (commuting between home and university and eating on campus) to travel with her boyfriend to new dining spots.
-* **How:** She behaves actively and enthusiastically, showing openness to join a shared plan with someone she trusts completely.
-* **Why (Assumption to validate):** The motivation to explore new places likely stems from the value she places on quality time with her partner, where his presence provides the emotional security needed to step out of her rigid routine.
-* **Who:** A young university student in a stable romantic relationship who relies on her partner for both leisure activities and emotional support.
-
-#### Situation 3: Spontaneous lunch invitations with friends on campus
-* **What:** Upon accidentally running into friends in the university hallways and realizing they are free, she modifies her immediate plans to eat lunch and socialise with them.
-* **How:** She reacts flexibly and without prior planning, seamlessly integrating into the group in response to direct social cues from her environment.
-* **Why (Assumption to validate):** She prioritizes social interaction and strengthening friendships over rigid schedule adherence, adapting her meal times to her peers' availability due to the enjoyment of their company.
-* **Who:** A well-integrated university student whose consistent presence on campus enables accidental encounters and shared meal spaces with peers.
-
-#### Situation 4: Disruption of daily hydration after forgetting her water bottle
-* **What:** She tries to build a healthy hydration habit by carrying a water bottle as a constant reminder; however, upon leaving it at home, she consumes no water all day due to the absence of this physical visual prompt.
-* **How:** She behaves passively and resignedly; without experiencing an internal physiological urge of thirst, she does not seek alternative ways to hydrate and simply forgets to drink water.
-* **Why (Assumption to validate):** The healthy behavior is not yet automated as an intrinsic habit, relying critically on the water bottle as an external trigger. Without it, the action fails to execute due to the lack of conscious physiological thirst signals.
-* **Who:** A young university student in the early, unstable stages of building healthy personal habits (e.g., eating breakfast, drinking water), making her consistency vulnerable to daily oversight.
-
-### Interview Gabriel Guevara - Breaking out of Everyday Routines
-#### Situation 1: Started to learn how to do animations.
-* **What:** She already had some experience drawing, but she never tried how to do animations because of how imposing the process is. She decided to get out of her comfort zone.
-* **How:** She had enough free time and the encouragement to try get involved into something more complex. 
-* **Why (Assumption to validate):** She mentioned that social forces were the most important factor over every other factor. Getting out of her comfort zone was easier as she received the support to actually take the risk. She was still afraid of doing something not good enough, but according to her, the anxiety of failure was overrided by the support of those around.
-* **Who:** A young female university student with enough free time and with a small social circle. She has artist skills and performs them as a hobby.
-
-#### Situation 2: Wanted to propose new plans with friends, which causes some level of anxiety.
-* **What:** She sometimes has impulses to take a proactive stance and propose some fun exterior plans with her friends. She finds it challenging.
-* **How:** Reports some social flow and emotional availability to ideate new plans, usually with her closest academic circle.
-* **Why (Assumption to validate):** She attributes the feeling to spontaneous burst of both loneliness and sociability. She thinks of it more as a natural response to social distress than an actual intrinsic desire to socialize
-* **Who:** A young university student living alone with a reduced social circle. She is the daughter of immigrant parents in Germany.
-
-#### Situation 3: Spontaneous plans are usually more successful at bringing her out of her comfort zone.
-* **What:** The plans that come out of nowhere with no previous warnings are better at making her try new stuff.
-* **How:** She shows a neutral response to both events. However, she mentions that most of her plans are spontaneous both with friends and family.
-* **Why (Assumption to validate):** Because of the lack of time of reaction, she feels some level of pressure to give a response without giving it a major thought. Her objective remains having a good time no matter what the plan could be.
-* **Who:** A young German student living in a small city in the border with Switzerland. Often is bothered by the lack of activities around.
-
-#### Situation 4: Sudden calls with family and friends. Something she considers unusual.
-* **What:** She often seems herself answering non planned calls from close relatives or friends even late during the night.
-* **How:** She usually texts her cousins and sisters through Whatsapp and suddenly they start calls to dive into deeper conversations or to add more details. The same happends with friends but through other methods. The calls can last for hours.
-* **Why (Assumption to validate):** She mentions satisfaction even if the calls were not expected at all. She also says that the level of satisfaction depends heavily on who is on the other side of the call, enjoying them mostly if it's with people they trust.
-* **Who:** A young German girl living in the City of Konstanz. A good chunk of her social circle is encompassed by people outside of the city or even country.
-
-### Interviews David Forero - Emotional Awareness and Regulation
-
-#### P1 (Industrial Engineering student, design minor)
-
-#### Situation 1: An unexpectedly free afternoon that still ended badly
-* **What:** A class was cancelled and she gained a six-hour gap in the middle of her day; despite this being objectively good news, she arrived home bored and with no energy.
-* **How:** She behaves passively during the gap, spending it on her phone rather than on the work she could have advanced, and only notices the mood once the day is already over.
-* **Why (Assumption to validate):** She cannot attribute the feeling to any single event, and says so herself: the cause is "a mix of many things" she is unable to pin down. A day with a good cause and a bad outcome leaves her without anything to point at, so the feeling is never resolved.
-* **Who:** A third-semester student who came straight out of an intersemestral course with no holidays, is starting her major subjects, and jokes that she is permanently tired.
-
-#### Situation 2: Reading an assigned text on her phone minutes before a quiz
-* **What:** Having run out of time before an evaluation, she attempted for the only time to read an academic text directly on her phone.
-* **How:** She behaves hurriedly and under pressure; the reading files do not open correctly and the reduced screen makes the text too difficult to follow, so she abandons the attempt.
-* **Why (Assumption to validate):** The phone was the only device available in that moment. Under time pressure the friction of the format stops being an annoyance and becomes disqualifying, which is why she describes it as "not efficient at all".
-* **Who:** A student who normally reads on her laptop; this happened in her first semester and she has never repeated it.
-
-#### Situation 3: Using highlighter colours as her only bookmark
-* **What:** She marks up her readings with several highlighter colours organised by category, and uses the point where the colours stop to find where she left off.
-* **How:** She behaves methodically, sometimes transferring the highlights into a paper notebook, and returns to them before exams to locate concepts quickly.
-* **Why (Assumption to validate):** Past the last highlight the document looks exactly as it did originally, which tells her she has not been there yet. The colour frontier is doing the work a bookmark would do, because nothing else in her setup keeps her position.
-* **Who:** A methodical reader who reviews her own annotations before evaluations and works across two formats, digital document and physical notebook.
-
-#### Situation 4: Downloading every file to her laptop in advance
-* **What:** She downloads all of her academic material onto her laptop ahead of time, without thinking twice about it.
-* **How:** She behaves deliberately and habitually, treating the laptop as the only device that handles her files properly, since in her experience a phone or a tablet does not.
-* **Why (Assumption to validate):** She has no backup connection: when the signal fails, her only recourse is to hope the available internet is good enough. Downloading everything beforehand removes that dependency entirely.
-* **Who:** A student who is always on mobile data with no Wi-Fi fallback, and who has built a preventive habit around that constraint.
-
-#### P2 (Law student)
-
-#### Situation 1: Answering "fine" without considering the question
-* **What:** Asked how he was, he answered that he was fine and moved on.
-* **How:** He responds immediately and without elaborating, and reports that he did not think about it much afterwards.
-* **Why (Assumption to validate):** The question does not register as a genuine one, so it does not receive a genuine answer; the exchange functions as a social formula rather than an invitation to talk.
-* **Who:** A law student with a heavy weekly reading load, accustomed to keeping conversations moving.
-
-#### Situation 2: An overthinking day kept entirely to himself
-* **What:** He had a day like any other in which he overthought more than usual, and told nobody about it.
-* **How:** He behaves silently and without seeking anyone out, carrying the day on his own.
-* **Why (Assumption to validate):** He states the reason plainly: he does not feel close enough to anyone to tell them. Unlike the rest of the sample, his silence comes from an absence of confidants rather than from a decision to protect them.
-* **Who:** The only participant of the six who reports having no one he trusts enough to talk to.
-
-#### Situation 3: Reading in a shared ride to catch up on a missed text
-* **What:** Having skipped an assigned reading, he read it on his phone inside a shared ride on his way to class.
-* **How:** He behaves improvisationally, reading in a moving vehicle and getting through only part of the text.
-* **Why (Assumption to validate):** The ride was the last available slot before class. He describes the outcome himself: he advanced what he could, but very little of the reading stayed with him.
-* **Who:** A student who normally reads on a laptop and treats the phone as a last resort under time pressure.
-
-#### Situation 4: Starting to take notes, outside the device where he reads
-* **What:** He has recently begun taking notes while reading, writing them by hand in his semester notebook, and does go back to them.
-* **How:** He behaves deliberately, as someone in the middle of changing a study habit rather than someone with an established system.
-* **Why (Assumption to validate):** He is trying to fix his own retention problem. The entire effort lives outside the device where the reading happens, which means nothing connects the note back to the text that produced it.
-* **Who:** A student with around five long readings per week who is actively building a habit that is not yet stable.
-
-P3 (Social Communication student)
-
-#### Situation 1: Saying he was fine while carrying family problems
-* **What:** Weighed down by family matters and with his head full, he was asked how he was and answered that he was fine, "with life's usual things".
-* **How:** He responds in a cheerful, closing tone — "y pa lante" — that shuts the topic rather than opening it.
-* **Why (Assumption to validate):** Answering honestly would have opened a conversation he had already decided not to have, and the upbeat closing formula prevents a follow-up question.
-* **Who:** A student close to graduating, dealing with family matters that he considers his own to carry.
-
-#### Situation 2: Telling his family over coffee in the kitchen
-* **What:** He did tell his family what was going on, and the conversation happened while they were having coffee together in the kitchen.
-* **How:** He behaves openly and spontaneously; nobody asked and nothing was scheduled, the conversation simply came up while sharing an ordinary moment.
-* **Why (Assumption to validate):** The setting did the work that a direct question could not: because the moment was not framed as a conversation about feelings, it cost him nothing to start one. This is one of only two cases in the sample where communication actually happened.
-* **Who:** A student who lives with his family and shares everyday domestic moments with them.
-
-#### Situation 3: Twenty attempts at reading on the phone, most of them abandoned
-* **What:** He estimates he has tried to read on his phone around twenty times, and says most attempts ended the same way.
-* **How:** On the last one he grew overwhelmed by the additional content the page kept suggesting, closed the article, and returned to it later.
-* **Why (Assumption to validate):** He attributes the failure to the medium rather than to himself, saying there are too many factors pulling attention away. The interface is competing with the text it is supposed to deliver.
-* **Who:** A reader with good retention who now deliberately looks for physical formats when the reading matters.
-
-#### Situation 4: Notes taken for a review that never comes
-* **What:** He takes notes only when a reading contains important names or key data, and confirms he has never gone back to look at them.
-* **How:** He behaves selectively and minimally, trusting his memory for everything else.
-* **Why (Assumption to validate):** The notes are written for a future review that does not happen, which suggests their real function is to help him concentrate while reading rather than to be consulted later.
-* **Who:** A student assigned roughly one long reading per week, confident in his own retention.
-
-P4 (Billing manager, medical accounts — not a student)
-
-#### Situation 1: Saying she was fine, then being harsher with the same person
-* **What:** Asked how she was in the middle of a conflict, she answered that she was fine, and afterwards behaved more rudely towards that same person.
-* **How:** She gives a neutral answer in the moment, and the irritation surfaces later, redirected at the person who asked.
-* **Why (Assumption to validate):** Hiding the feeling did not make it go away; it changed shape and came out through her behaviour instead of her words.
-* **Who:** A working professional, the only non-student in the sample, with a full daily work routine.
-
----
-
-#### Situation 2: Telling the person directly after an argument in public
-* **What:** After a political discussion in a public place that made her uncomfortable, she told the person involved how she felt.
-* **How:** She acts directly and towards the person concerned rather than towards a third party, and he responds by acknowledging that he understood her concern.
-* **Why (Assumption to validate):** She does not keep things in, and says so explicitly. Naming the feeling to the right person is what resolved the situation, and she reports the acknowledgement as the part that helped.
-* **Who:** The counter-case of the sample: she tells her best friend and sometimes her partner, though not her mother or her sisters.
-
----
-
-#### Situation 3: Reading on her phone every day, with an app that remembers for her
-* **What:** She reads on her phone daily inside a reading app, and highlights more there than she does on paper.
-* **How:** She behaves comfortably and habitually; the app stores every highlight in a folder called "reseñas" and marks the point where she stopped, and she revisits those highlights from time to time.
-* **Why (Assumption to validate):** Mobile reading works for her because the app removes the two frictions that the other participants describe as reasons to abandon it: losing your annotations and losing your place.
-* **Who:** The only participant who reads on the phone by preference rather than by necessity, and who uses a laptop only for work material.
-
----
-
-#### Situation 4: No recollection at all of the previous week
-* **What:** Asked how her previous week had been, she could not answer, and added that she would have nowhere to get the answer from.
-* **How:** She responds with a blank rather than a partial recollection, without attempting to reconstruct the week.
-* **Why (Assumption to validate):** Nothing recorded the week as it happened, so there is no material left to rebuild it from. The answer is unavailable rather than withheld, which reframes "I'm fine" as the only response actually within reach.
-* **Who:** An adult with a demanding work routine and no habit of keeping any record of her days.
-
----
-
-### Interview 5: David Forero - Emotions - P5 (Systems Engineering student, iPhone)
-
-#### Situation 1: The automatic "todo bien, y tú?"
-* **What:** Asked how he is, he answers "all good, and you?" and immediately looks for another topic of conversation.
-* **How:** He describes the response as automatic, given without stopping to consider the real answer, whether that answer would be good or bad.
-* **Why (Assumption to validate):** The exchange functions as a social protocol rather than a question, and he states that he does not go deeper into it.
-* **Who:** A Systems Engineering student currently running a personal project he describes as frustrating.
-
----
-
-#### Situation 2: Telling his mother in the car, sometimes
-* **What:** Worried about whether he should be further along with his projects, he sometimes tells his mother about it.
-* **How:** The conversation is always casual — in the car, over a meal, while sharing a moment — and she responds by proposing alternative ways to proceed.
-* **Why (Assumption to validate):** The conversation works precisely because it is unplanned and attached to another activity, which keeps the stakes low enough to start it. He notes that he tells her "sometimes yes, sometimes no", suggesting the opportunity has to appear rather than be created.
-* **Who:** A student with a stable channel of communication available to him, which he uses irregularly.
-
----
-
-#### Situation 3: One to four hours of playing music
-* **What:** When something is weighing on him he plays music, in sessions lasting from one hour up to three or four.
-* **How:** The length is bounded only by whatever other plans he has; previously he used writing fiction for the same purpose.
-* **Why (Assumption to validate):** He does not describe this as processing the feeling directly, but as connecting with abstract things that are difficult to understand and dissipating them. The relief is real, which is what makes the activity repeat.
-* **Who:** A musician and former fiction writer, comfortable approaching emotion indirectly rather than naming it.
-
----
-
-#### Situation 4: Reading a full PDF for a final, capturing nothing
-* **What:** He read a complete PDF to study for his Enterprise Architecture final exam, taking no notes and extracting no ideas.
-* **How:** He read straight through, either at home or in a university library, and ended the session worried about the exam.
-* **Why (Assumption to validate):** Reading without capturing anything left him with no evidence of what he had covered, so the session produced no sense of progress to offset the worry.
-* **Who:** A student who reads study material on an iPad or a laptop and reserves the phone for chats, and who relies on remembering where things are rather than annotating them.
-
----
-
-### Interview 6: David Forero - Emotions - P6 (Civil Engineering student)
-
-#### Situation 1: Answering honestly and regretting it
-* **What:** Asked how he was, he answered "más o menos", and the other person became worried.
-* **How:** He gives an honest answer once, and describes feeling vulnerable immediately afterwards.
-* **Why (Assumption to validate):** Honesty produced an unwanted consequence — concern in someone else — and he notes that this is not a question people usually answer for real. The cost of the truthful answer is paid instantly, while the benefit is not.
-* **Who:** A student for whom answering the question genuinely is an exception rather than a habit.
-
----
-
-#### Situation 2: A day on autopilot, told to nobody
-* **What:** He spent a day going through the motions, doing things because they had to be done and drifting through the whole day, and told nobody.
-* **How:** He behaves functionally and silently, completing his obligations without addressing the state he is in.
-* **Why (Assumption to validate):** He gives two reasons himself: the habit of keeping his thoughts to himself, and not wanting to worry anyone. His silence is a long-standing pattern rather than a reaction to this particular day.
-* **Who:** The most closed participant of the six; his silence comes from habit, not from a lack of people around him.
-
----
-
-#### Situation 3: Falling asleep over an ethics reading on his phone
-* **What:** Three semesters ago he tried to read material for an ethics course on his phone and fell asleep before finishing it.
-* **How:** He made the attempt and lost to drowsiness; he stopped reading on his phone altogether more than a year ago.
-* **Why (Assumption to validate):** He describes the phone as uncomfortable to read on. After enough failed attempts the behaviour was abandoned entirely rather than adjusted, which is the strongest form of rejection in the sample.
-* **Who:** A student with no assigned readings, who reads on paper on the rare occasions he reads at all.
-
----
-
-#### Situation 4: Reflecting only while doing something else
-* **What:** He processes how he feels while riding his bicycle or his motorbike, or while walking his dog.
-* **How:** He never sits down to think; the reflection is always attached to another physical activity.
-* **Why (Assumption to validate):** Reflection appears to need a vehicle to happen at all — an empty moment is not enough to trigger it, which is consistent with the rest of the sample, where the conversations that worked were also attached to another activity.
-* **Who:** A student who describes himself explicitly as someone who reflects while doing something else.
-
-
-
-
-### Interviews 7: Laura Avelino 
-
-
-#### Situation 1 – Negative emotions
-
-* **What:** Experiences negative emotions related to personal problems.
-* **How:** Talks to someone they trust to describe the situation and understand what they are feeling.
-* **Why:** They need help identifying and processing their emotions.
-
-#### Situation 2 – Not knowing what they feel
-
-* **What:** Has difficulty understanding their emotions in certain personal situations.
-* **How:** Explains the situation to another person and answers questions that help them identify the emotion.
-* **Why:** Sometimes another person's perspective helps them understand themselves better.
-
-#### Situation 3 – Needing emotional support
-
-* **What:** Feels that a personal situation is difficult to handle alone.
-* **How:** Looks for someone they completely trust, usually someone close to them.
-* **Why:** Having a safe person to talk to makes it easier to express what they are feeling.
-
-#### Situation 4 – Dealing with emotions privately
-
-* **What:** Does not always have someone available to talk to.
-* **How:** Keeps the emotions to themselves until they can find someone they trust.
-* **Why:** They do not feel comfortable discussing personal emotions with people they do not completely trust.
-
----
-
-### Interviews 8: Laura Avelino 
-
-#### Situation 1 – Emotions that have not been released
-
-* **What:** Sometimes feels that they have not completely let go of an emotion.
-* **How:** Writes in a notebook to express what they are still feeling.
-* **Why:** Writing gives them a way to release emotions when they are still processing them.
-
-#### Situation 2 – Needing someone to listen
-
-* **What:** Has emotions that they want to express.
-* **How:** Talks to someone they trust.
-* **Why:** The main purpose is to feel heard and release what they are carrying emotionally, rather than necessarily receiving advice.
-
-#### Situation 3 – Not having someone available
-
-* **What:** Needs to express their emotions but does not have someone to talk to.
-* **How:** Uses writing as an alternative.
-* **Why:** The notebook becomes a private space where they can express themselves.
-
-#### Situation 4 – Processing emotions over time
-
-* **What:** Does not always resolve an emotion immediately.
-* **How:** Gives themselves time and uses writing or conversation to process it.
-* **Why:** They need a way to gradually let go of the emotion instead of simply ignoring it.
-
----
-
-### Interviews 9: Laura Avelino 
-
-#### Situation 1 – Feeling emotionally overwhelmed
-
-* **What:** Experiences situations where their emotions are strong.
-* **How:** Takes some time to calm down before talking to someone.
-* **Why:** They do not want their emotions to control the conversation.
-
-#### Situation 2 – Talking while still upset
-
-* **What:** Needs to discuss a situation with another person but is still emotional.
-* **How:** Waits until they feel calmer before starting the conversation.
-* **Why:** They are concerned that reacting while emotional could hurt the other person.
-
-#### Situation 3 – Trying to understand their emotions
-
-* **What:** Is not completely sure what they are feeling.
-* **How:** Reflects on the situation before talking to someone.
-* **Why:** Understanding their own emotions helps them explain themselves more clearly.
-
-#### Situation 4 – Difficult conversations
-
-* **What:** Needs to talk about an emotionally difficult situation with someone else.
-* **How:** First processes the situation alone and then discusses it with the person they trust.
-* **Why:** They want to have a more controlled and constructive conversation instead of reacting impulsively.
-
----
-
-### Interviews 10: Laura Avelino 
-
-#### Situation 1 – Difficult emotions
-
-* **What:** Experiences difficult emotions in different situations.
-* **How:** Usually talks to someone they trust.
-* **Why:** Talking is their main way of processing and managing emotions.
-
-#### Situation 2 – Not being able to talk to someone
-
-* **What:** Sometimes cannot find someone available to talk to.
-* **How:** Writes about what they are feeling.
-* **Why:** Writing becomes an alternative when their preferred method, talking, is not possible.
-
-#### Situation 3 – Needing to express emotions
-
-* **What:** Feels the need to get their emotions out instead of keeping them inside.
-* **How:** Looks for a trusted person to talk to.
-* **Why:** They feel more comfortable processing emotions through communication.
-
-#### Situation 4 – Looking for a trusted person
-
-* **What:** Wants to discuss personal emotional situations.
-* **How:** Chooses someone they completely trust, rather than just anyone.
-* **Why:** Emotional vulnerability requires a sense of safety and trust for them.
-
----
-
-### Interviews 11: Laura Avelino 
-
-#### Situation 1 – Negative emotions
-
-* **What:** Experiences negative emotions and difficult feelings about themselves.
-* **How:** Tends to avoid thinking or talking about them.
-* **Why:** Confronting those emotions is uncomfortable, so avoidance feels easier.
-
-#### Situation 2 – Feeling “too emotional”
-
-* **What:** Sometimes feels that they are being too emotional.
-* **How:** Instead of analyzing those emotions, they look for something else to focus on.
-* **Why:** They prefer to move away from the emotional situation rather than confront it.
-
-#### Situation 3 – Staying constantly busy
-
-* **What:** Does not want to have free time to think about their emotions.
-* **How:** Takes on many university activities and keeps themselves busy.
-* **Why:** Being occupied prevents them from having time to reflect on what they are feeling.
-
-#### Situation 4 – Using entertainment as distraction
-
-* **What:** Wants to stop thinking about difficult emotions.
-* **How:** Watches YouTube and entertains themselves for long periods, sometimes until they fall asleep.
-* **Why:** Entertainment allows them to temporarily escape from their emotions. They also mentioned that they think this avoidance may be one reason their interpersonal relationships are not as good.
-
----
-
-### Interview: Laura Martinez - Emotional Awareness and Regulation
-
-Interviewee: Joseph (Systems Engineering Student)
-
-#### Situation 1: Sharing his emotional state with a trusted professor
-* **What:** Joseph is asked how he is doing and openly explains that he is currently going through psychological adjustments and therapy.
-* **How:** He responds honestly and directly instead of giving a generic answer such as "I'm fine". He appears comfortable sharing personal information in this context.
-* **Why (Assumption to validate):** The professor is also a close friend, creating a safe environment where emotional honesty feels natural and low-risk.
-* **Who:** A Systems Engineering student who is reflective, self-aware, and willing to discuss personal matters with people he trusts.
-
----
-
-#### Situation 2: Missing an important medical appointment due to transportation issues
-* **What:** Joseph misses an important medical appointment because of traffic congestion and delays in public transportation.
-* **How:** Although the situation frustrates him, he actively reframes it and avoids becoming overwhelmed. He reflects on alternative perspectives instead of dwelling on the negative outcome.
-* **Why (Assumption to validate):** He uses rational thinking as a personal emotional regulation strategy. By considering that larger problems could have occurred, he reduces the emotional impact of the event and maintains emotional stability.
-* **Who:** A Systems Engineering student who approaches challenging situations analytically and tends to regulate emotions through reasoning and perspective-taking.
-
----
-
-#### Situation 3: Seeking support from his aunt after feeling stressed
-* **What:** After the missed appointment, Joseph communicates with his aunt through WhatsApp and shares what happened.
-* **How:** He actively seeks support from someone he trusts and listens to her advice. He later follows her suggestion to move away from the stressful situation and relax.
-* **Why (Assumption to validate):** Family members provide emotional reassurance and alternative viewpoints that help him reduce stress and process the situation more effectively.
-* **Who:** A university student with a strong support network who feels comfortable discussing difficult experiences with trusted relatives.
-
----
-
-#### Situation 4: Monitoring and regulating emotions through internal dialogue
-* **What:** Joseph continuously analyzes his own thoughts using what he describes as multiple internal "voices" or lines of thinking.
-* **How:** One part of his thinking experiences concerns, questions, or emotional reactions, while another simultaneously evaluates those thoughts using evidence, previous knowledge, and logical reasoning.
-* **Why (Assumption to validate):** He has developed a personal metacognitive strategy that allows him to monitor emotional reactions in real time, helping him distinguish between irrational worries and realistic concerns.
-* **Who:** An analytical Systems Engineering student with strong self-reflection habits who relies on internal reasoning to understand and regulate emotions.
-
-
-### Interview 12: Yefran Céspedes — Breaking out of Everyday Routines
-#### Interviewee: Laurent (Nursing student)
-
-#### Situation 1: Reaching Sunday night without any deviation from routine
-
-| Field | Description |
-|---|---|
-| **What** | She realizes on Sunday night that she did nothing different over the weekend, and cannot pinpoint what specifically stopped her from acting on her plans. |
-| **How** | She behaves passively throughout the weekend, letting the days pass without engaging in any of the alternative activities she had in mind, and only registers the lack of change in retrospect. |
-| **Why (Assumption to validate)** | The absence of a single identifiable blocker suggests the failure is cumulative rather than caused by one event — no particular decision was consciously rejected, the weekend simply dissolved into inertia. This points to a default state (staying home) that requires no action, versus alternatives that all require some. |
-| **Who** | A nursing student with demanding hospital shifts during the week, whose free time falls exclusively on weekends. |
-
-#### Situation 2: Overthinking logistics after exhausting shifts
-
-| Field | Description |
-|---|---|
-| **What** | She wants to do something different — walk, try a new café — specifically to clear her mind after heavy hospital shifts, but stalls out on planning details: departure time, weather, transportation choice (Transmilenio vs. a car), and what to wear. |
-| **How** | She is deliberative at first but disengages as the number of small decisions accumulates, ultimately abandoning the plan before acting on it. |
-| **Why (Assumption to validate)** | Her decision-making capacity is already spent from a week of clinical decisions involving patients; by the weekend, even low-stakes choices (a jacket, a transport method) feel costly enough to cancel a plan that would otherwise be desirable. The friction is not the activity itself but the number of prior decisions required to reach it. |
-| **Who** | A nursing student whose work requires constant decision-making under pressure, leaving little cognitive reserve for personal planning. |
-
-#### Situation 3: Phone used to fill idle time, not to search for alternatives
-
-| Field | Description |
-|---|---|
-| **What** | On weekends when she cancels her plans and stays home, she spends the freed-up time watching videos on TikTok and Instagram. |
-| **How** | She defaults to passive scrolling rather than using the phone to look for lower-effort activities or alternative plans nearby. |
-| **Why (Assumption to validate)** | The phone is functioning as a replacement for the abandoned plan rather than as a tool that could have prevented the abandonment — it absorbs the time without addressing the original intention to do something different. |
-| **Who** | A nursing student who has a smartphone but does not currently use it to plan or discover activities. |
-
-#### Situation 4: Plans that never acquire a time, a place or a companion
-
-| Field | Description |
-|---|---|
-| **What** | The alternative activities she describes wanting to do exist only as general intentions; they are never fixed to a specific day, hour, place or person before the weekend begins. |
-| **How** | She carries the plan in her head through the week and only starts defining it once the free time has already arrived, at the moment when her available energy is lowest. |
-| **Why (Assumption to validate)** | An undefined plan has to be built from zero at the moment of execution, which is what makes the whole chain of decisions described in Situation 2 land at once. Nothing external — no agreed time, no reservation, no other person expecting her — raises the cost of not going, so cancelling has no consequence. |
-| **Who** | A nursing student who plans her free time entirely on her own and does not commit her weekend intentions to anyone else in advance. |
-
----
-
-#### Interview 13: Yefran Cespedes — Breaking out of Everyday Routines
-#### Interviewee: Nicolás (Systems Engineering student)
-
-#### Situation 1: Abandoning a plan before leaving the house
-
-| Field | Description |
-|---|---|
-| **What** | He reports that when he tries to break his routine, he frequently abandons the plan while still in the organizing phase — he does not even get as far as leaving home. |
-| **How** | He behaves indecisively once he starts planning, and the process itself, rather than any external obstacle, ends the attempt. |
-| **Why (Assumption to validate)** | The organizing phase itself functions as the point of failure, not a lack of desire to go out. This suggests the problem is structural rather than motivational. |
-| **Who** | A Systems Engineering student who describes this as a repeated pattern in his own behaviour rather than a single dated event. |
-
-#### Situation 2: The specific decisions that accumulate during planning
-
-| Field | Description |
-|---|---|
-| **What** | He lists the exact points where he gets stuck: where to go, how to get there, whether to request transportation, what to wear, and what time to leave. |
-| **How** | He works through each decision in sequence at first, but the accumulation itself becomes the reason he stops. |
-| **Why (Assumption to validate)** | No single decision is difficult on its own; it is their number and sequence that exhausts him before he acts. This mirrors Laurent's pattern, where the cost of leaving is measured in decisions made rather than in effort spent once out. |
-| **Who** | A Systems Engineering student who organizes his weekend outings alone and resolves every logistical detail himself before committing. |
-
-#### Situation 3: Phone as a refuge rather than a planning tool
-
-| Field | Description |
-|---|---|
-| **What** | When he cancels a plan he was organizing, he does not use his phone to search for an easier alternative; instead, he describes the phone itself as his "refuge" for passing time. |
-| **How** | He substitutes the abandoned plan with passive phone use rather than adapting the plan to something more feasible. |
-| **Why (Assumption to validate)** | The phone currently absorbs the time freed up by an abandoned plan instead of helping resolve the friction that caused the abandonment in the first place — echoing the same phone role Laurent described. |
-| **Who** | A Systems Engineering student who has a smartphone available but does not use it as a discovery or planning tool. |
-
-#### Situation 4: A pattern with no specific occasion attached to it
-
-| Field | Description |
-|---|---|
-| **What** | Asked for a concrete occasion, he describes the behaviour in general terms — as something that happens to him repeatedly — without locating a particular date, plan or weekend. |
-| **How** | He answers by describing the process rather than an event, reconstructing how the abandonment usually unfolds instead of recalling one instance of it. |
-| **Why (Assumption to validate)** | Abandoned plans leave no trace: nothing is written down, nobody else was told, and nothing was booked, so there is no material from which to reconstruct a specific case. The failure is never registered anywhere, which may be why it repeats without ever being confronted. |
-| **Who** | A Systems Engineering student who keeps his plans entirely in his head and does not share them with anyone before executing them. |
+## 4. "What–How–Why" Situations Matrix
+
+| Interviewee / Context | Situation | What | How | Why (Assumption to validate) | Who |
+|---|---|---|---|---|---|
+| **Felipe Gaitán**<br>(Breaking Routines) | **Situation 1:** Extended rest during class-free days | Having no mandatory academic responsibilities on these two days, she completely disconnects from her academic routine and remains in bed. | She behaves in an extremely relaxed and passive manner, feeling comfortable without the pressure of alarms or the need to stick to a strict schedule like the rest of the week. | She likely experiences physical or mental fatigue accumulated from her intense class schedule (Tuesday through Thursday), causing her to view completely free days exclusively as a space for biological recovery and full disconnection from obligations, sleeping until late afternoon without engaging in any structured or demanding activities. | A young female university student whose current schedule concentrates all her classes in the middle of the week, allowing her two fully free days. |
+| **Felipe Gaitán**<br>(Breaking Routines) | **Situation 2:** Planned dining outings to try new restaurants with her boyfriend | She temporarily breaks her usual daily loop (commuting between home and university and eating on campus) to travel with her boyfriend to new dining spots. | She behaves actively and enthusiastically, showing openness to join a shared plan with someone she trusts completely. | The motivation to explore new places likely stems from the value she places on quality time with her partner, where his presence provides the emotional security needed to step out of her rigid routine. | A young university student in a stable romantic relationship who relies on her partner for both leisure activities and emotional support. |
+| **Felipe Gaitán**<br>(Breaking Routines) | **Situation 3:** Spontaneous lunch invitations with friends on campus | Upon accidentally running into friends in the university hallways and realizing they are free, she modifies her immediate plans to eat lunch and socialise with them. | She reacts flexibly and without prior planning, seamlessly integrating into the group in response to direct social cues from her environment. | She prioritizes social interaction and strengthening friendships over rigid schedule adherence, adapting her meal times to her peers' availability due to the enjoyment of their company. | A well-integrated university student whose consistent presence on campus enables accidental encounters and shared meal spaces with peers. |
+| **Felipe Gaitán**<br>(Breaking Routines) | **Situation 4:** Disruption of daily hydration after forgetting her water bottle | She tries to build a healthy hydration habit by carrying a water bottle as a constant reminder; however, upon leaving it at home, she consumes no water all day due to the absence of this physical visual prompt. | She behaves passively and resignedly; without experiencing an internal physiological urge of thirst, she does not seek alternative ways to hydrate and simply forgets to drink water. | The healthy behavior is not yet automated as an intrinsic habit, relying critically on the water bottle as an external trigger. Without it, the action fails to execute due to the lack of conscious physiological thirst signals. | A young university student in the early, unstable stages of building healthy personal habits (e.g., eating breakfast, drinking water), making her consistency vulnerable to daily oversight. |
+| **Gabriel Guevara**<br>(Breaking Routines) | **Situation 1:** Started to learn how to do animations | She already had some experience drawing, but she never tried how to do animations because of how imposing the process is. She decided to get out of her comfort zone. | She had enough free time and the encouragement to try get involved into something more complex. | She mentioned that social forces were the most important factor over every other factor. Getting out of her comfort zone was easier as she received the support to actually take the risk. She was still afraid of doing something not good enough, but according to her, the anxiety of failure was overrided by the support of those around. | A young female university student with enough free time and with a small social circle. She has artist skills and performs them as a hobby. |
+| **Gabriel Guevara**<br>(Breaking Routines) | **Situation 2:** Wanted to propose new plans with friends, which causes some level of anxiety | She sometimes has impulses to take a proactive stance and propose some fun exterior plans with her friends. She finds it challenging. | Reports some social flow and emotional availability to ideate new plans, usually with her closest academic circle. | She attributes the feeling to spontaneous burst of both loneliness and sociability. She thinks of it more as a natural response to social distress than an actual intrinsic desire to socialize. | A young university student living alone with a reduced social circle. She is the daughter of immigrant parents in Germany. |
+| **Gabriel Guevara**<br>(Breaking Routines) | **Situation 3:** Spontaneous plans are usually more successful at bringing her out of her comfort zone | The plans that come out of nowhere with no previous warnings are better at making her try new stuff. | She shows a neutral response to both events. However, she mentions that most of her plans are spontaneous both with friends and family. | Because of the lack of time of reaction, she feels some level of pressure to give a response without giving it a major thought. Her objective remains having a good time no matter what the plan could be. | A young German student living in a small city in the border with Switzerland. Often is bothered by the lack of activities around. |
+| **Gabriel Guevara**<br>(Breaking Routines) | **Situation 4:** Sudden calls with family and friends. Something she considers unusual | She often seems herself answering non planned calls from close relatives or friends even late during the night. | She usually texts her cousins and sisters through Whatsapp and suddenly they start calls to dive into deeper conversations or to add more details. The same happends with friends but through other methods. The calls can last for hours. | She mentions satisfaction even if the calls were not expected at all. She also says that the level of satisfaction depends heavily on who is on the other side of the call, enjoying them mostly if it's with people they trust. | A young German girl living in the City of Konstanz. A good chunk of her social circle is encompassed by people outside of the city or even country. |
+| **David Forero (P1)**<br>(Emotional Awareness) | **Situation 1:** An unexpectedly free afternoon that still ended badly | A class was cancelled and she gained a six-hour gap in the middle of her day; despite this being objectively good news, she arrived home bored and with no energy. | She behaves passively during the gap, spending it on her phone rather than on the work she could have advanced, and only notices the mood once the day is already over. | She cannot attribute the feeling to any single event, and says so herself: the cause is "a mix of many things" she is unable to pin down. A day with a good cause and a bad outcome leaves her without anything to point at, so the feeling is never resolved. | A third-semester student who came straight out of an intersemestral course with no holidays, is starting her major subjects, and jokes that she is permanently tired. |
+| **David Forero (P1)**<br>(Emotional Awareness) | **Situation 2:** Reading an assigned text on her phone minutes before a quiz | Having run out of time before an evaluation, she attempted for the only time to read an academic text directly on her phone. | She behaves hurriedly and under pressure; the reading files do not open correctly and the reduced screen makes the text too difficult to follow, so she abandons the attempt. | The phone was the only device available in that moment. Under time pressure the friction of the format stops being an annoyance and becomes disqualifying, which is why she describes it as "not efficient at all". | A student who normally reads on her laptop; this happened in her first semester and she has never repeated it. |
+| **David Forero (P1)**<br>(Emotional Awareness) | **Situation 3:** Using highlighter colours as her only bookmark | She marks up her readings with several highlighter colours organised by category, and uses the point where the colours stop to find where she left off. | She behaves methodically, sometimes transferring the highlights into a paper notebook, and returns to them before exams to locate concepts quickly. | Past the last highlight the document looks exactly as it did originally, which tells her she has not been there yet. The colour frontier is doing the work a bookmark would do, because nothing else in her setup keeps her position. | A methodical reader who reviews her own annotations before evaluations and works across two formats, digital document and physical notebook. |
+| **David Forero (P1)**<br>(Emotional Awareness) | **Situation 4:** Downloading every file to her laptop in advance | She downloads all of her academic material onto her laptop ahead of time, without thinking twice about it. | She behaves deliberately and habitually, treating the laptop as the only device that handles her files properly, since in her experience a phone or a tablet does not. | She has no backup connection: when the signal fails, her only recourse is to hope the available internet is good enough. Downloading everything beforehand removes that dependency entirely. | A student who is always on mobile data with no Wi-Fi fallback, and who has built a preventive habit around that constraint. |
+| **David Forero (P2)**<br>(Emotional Awareness) | **Situation 1:** Answering "fine" without considering the question | Asked how he was, he answered that he was fine and moved on. | He responds immediately and without elaborating, and reports that he did not think about it much afterwards. | The question does not register as a genuine one, so it does not receive a genuine answer; the exchange functions as a social formula rather than an invitation to talk. | A law student with a heavy weekly reading load, accustomed to keeping conversations moving. |
+| **David Forero (P2)**<br>(Emotional Awareness) | **Situation 2:** An overthinking day kept entirely to himself | He had a day like any other in which he overthought more than usual, and told nobody about it. | He behaves silently and without seeking anyone out, carrying the day on his own. | He states the reason plainly: he does not feel close enough to anyone to tell them. Unlike the rest of the sample, his silence comes from an absence of confidants rather than from a decision to protect them. | The only participant of the six who reports having no one he trusts enough to talk to. |
+| **David Forero (P2)**<br>(Emotional Awareness) | **Situation 3:** Reading in a shared ride to catch up on a missed text | Having skipped an assigned reading, he read it on his phone inside a shared ride on his way to class. | He behaves improvisationally, reading in a moving vehicle and getting through only part of the text. | The ride was the last available slot before class. He describes the outcome himself: he advanced what he could, but very little of the reading stayed with him. | A student who normally reads on a laptop and treats the phone as a last resort under time pressure. |
+| **David Forero (P2)**<br>(Emotional Awareness) | **Situation 4:** Starting to take notes, outside the device where he reads | He has recently begun taking notes while reading, writing them by hand in his semester notebook, and does go back to them. | He behaves deliberately, as someone in the middle of changing a study habit rather than someone with an established system. | He is trying to fix his own retention problem. The entire effort lives outside the device where the reading happens, which means nothing connects the note back to the text that produced it. | A student with around five long readings per week who is actively building a habit that is not yet stable. |
+| **David Forero (P3)**<br>(Emotional Awareness) | **Situation 1:** Saying he was fine while carrying family problems | Weighed down by family matters and with his head full, he was asked how he was and answered that he was fine, "with life's usual things". | He responds in a cheerful, closing tone — "y pa lante" — that shuts the topic rather than opening it. | Answering honestly would have opened a conversation he had already decided not to have, and the upbeat closing formula prevents a follow-up question. | A student close to graduating, dealing with family matters that he considers his own to carry. |
+| **David Forero (P3)**<br>(Emotional Awareness) | **Situation 2:** Telling his family over coffee in the kitchen | He did tell his family what was going on, and the conversation happened while they were having coffee together in the kitchen. | He behaves openly and spontaneously; nobody asked and nothing was scheduled, the conversation simply came up while sharing an ordinary moment. | The setting did the work that a direct question could not: because the moment was not framed as a conversation about feelings, it cost him nothing to start one. | A student who lives with his family and shares everyday domestic moments with them. |
+| **David Forero (P3)**<br>(Emotional Awareness) | **Situation 3:** Twenty attempts at reading on the phone, most of them abandoned | He estimates he has tried to read on his phone around twenty times, and says most attempts ended the same way. | On the last one he grew overwhelmed by the additional content the page kept suggesting, closed the article, and returned to it later. | He attributes the failure to the medium rather than to himself, saying there are too many factors pulling attention away. The interface is competing with the text it is supposed to deliver. | A reader with good retention who now deliberately looks for physical formats when the reading matters. |
+| **David Forero (P3)**<br>(Emotional Awareness) | **Situation 4:** Notes taken for a review that never comes | He takes notes only when a reading contains important names or key data, and confirms he has never gone back to look at them. | He behaves selectively and minimally, trusting his memory for everything else. | The notes are written for a future review that does not happen, which suggests their real function is to help him concentrate while reading rather than to be consulted later. | A student assigned roughly one long reading per week, confident in his own retention. |
+| **David Forero (P4)**<br>(Emotional Awareness) | **Situation 1:** Saying she was fine, then being harsher with the same person | Asked how she was in the middle of a conflict, she answered that she was fine, and afterwards behaved more rudely towards that same person. | She gives a neutral answer in the moment, and the irritation surfaces later, redirected at the person who asked. | Hiding the feeling did not make it go away; it changed shape and came out through her behaviour instead of her words. | A working professional, the only non-student in the sample, with a full daily work routine. |
+| **David Forero (P4)**<br>(Emotional Awareness) | **Situation 2:** Telling the person directly after an argument in public | After a political discussion in a public place that made her uncomfortable, she told the person involved how she felt. | She acts directly and towards the person concerned rather than towards a third party, and he responds by acknowledging that he understood her concern. | She does not keep things in, and says so explicitly. Naming the feeling to the right person is what resolved the situation, and she reports the acknowledgement as the part that helped. | The counter-case of the sample: she tells her best friend and sometimes her partner, though not her mother or her sisters. |
+| **David Forero (P4)**<br>(Emotional Awareness) | **Situation 3:** Reading on her phone every day, with an app that remembers for her | She reads on her phone daily inside a reading app, and highlights more there than she does on paper. | She behaves comfortably and habitually; the app stores every highlight in a folder called "reseñas" and marks the point where she stopped, and she revisits those highlights from time to time. | Mobile reading works for her because the app removes the two frictions that the other participants describe as reasons to abandon it: losing your annotations and losing your place. | The only participant who reads on the phone by preference rather than by necessity, and who uses a laptop only for work material. |
+| **David Forero (P4)**<br>(Emotional Awareness) | **Situation 4:** No recollection at all of the previous week | Asked how her previous week had been, she could not answer, and added that she would have nowhere to get the answer from. | She responds with a blank rather than a partial recollection, without attempting to reconstruct the week. | Nothing recorded the week as it happened, so there is no material left to rebuild it from. The answer is unavailable rather than withheld, which reframes "I'm fine" as the only response actually within reach. | An adult with a demanding work routine and no habit of keeping any record of her days. |
+| **David Forero (P5)**<br>(Emotional Awareness) | **Situation 1:** The automatic "todo bien, y tú?" | Asked how he is, he answers "all good, and you?" and immediately looks for another topic of conversation. | He describes the response as automatic, given without stopping to consider the real answer, whether that answer would be good or bad. | The exchange functions as a social protocol rather than a question, and he states that he does not go deeper into it. | A Systems Engineering student currently running a personal project he describes as frustrating. |
+| **David Forero (P5)**<br>(Emotional Awareness) | **Situation 2:** Telling his mother in the car, sometimes | Worried about whether he should be further along with his projects, he sometimes tells his mother about it. | The conversation is always casual — in the car, over a meal, while sharing a moment — and she responds by proposing alternative ways to proceed. | The conversation works precisely because it is unplanned and attached to another activity, which keeps the stakes low enough to start it. | A student with a stable channel of communication available to him, which he uses irregularly. |
+| **David Forero (P5)**<br>(Emotional Awareness) | **Situation 3:** One to four hours of playing music | When something is weighing on him he plays music, in sessions lasting from one hour up to three or four. | The length is bounded only by whatever other plans he has; previously he used writing fiction for the same purpose. | He does not describe this as processing the feeling directly, but as connecting with abstract things that are difficult to understand and dissipating them. | A musician and former fiction writer, comfortable approaching emotion indirectly rather than naming it. |
+| **David Forero (P5)**<br>(Emotional Awareness) | **Situation 4:** Reading a full PDF for a final, capturing nothing | He read a complete PDF to study for his Enterprise Architecture final exam, taking no notes and extracting no ideas. | He read straight through, either at home or in a university library, and ended the session worried about the exam. | Reading without capturing anything left him with no evidence of what he had covered, so the session produced no sense of progress to offset the worry. | A student who reads study material on an iPad or a laptop and reserves the phone for chats, relying on memory. |
+| **David Forero (P6)**<br>(Emotional Awareness) | **Situation 1:** Answering honestly and regretting it | Asked how he was, he answered "más o menos", and the other person became worried. | He gives an honest answer once, and describes feeling vulnerable immediately afterwards. | Honesty produced an unwanted consequence — concern in someone else — and he notes that this is not a question people usually answer for real. | A student for whom answering the question genuinely is an exception rather than a habit. |
+| **David Forero (P6)**<br>(Emotional Awareness) | **Situation 2:** A day on autopilot, told to nobody | He spent a day going through the motions, doing things because they had to be done and drifting through the whole day, and told nobody. | He behaves functionally and silently, completing his obligations without addressing the state he is in. | The habit of keeping his thoughts to himself, and not wanting to worry anyone. His silence is a long-standing pattern rather than a reaction to this particular day. | The most closed participant of the six; his silence comes from habit, not from a lack of people around him. |
+| **David Forero (P6)**<br>(Emotional Awareness) | **Situation 3:** Falling asleep over an ethics reading on his phone | Three semesters ago he tried to read material for an ethics course on his phone and fell asleep before finishing it. | He made the attempt and lost to drowsiness; he stopped reading on his phone altogether more than a year ago. | He describes the phone as uncomfortable to read on. After enough failed attempts the behaviour was abandoned entirely rather than adjusted. | A student with no assigned readings, who reads on paper on the rare occasions he reads at all. |
+| **David Forero (P6)**<br>(Emotional Awareness) | **Situation 4:** Reflecting only while doing something else | He processes how he feels while riding his bicycle or his motorbike, or while walking his dog. | He never sits down to think; the reflection is always attached to another physical activity. | Reflection appears to need a vehicle to happen at all — an empty moment is not enough to trigger it. | A student who describes himself explicitly as someone who reflects while doing something else. |
+| **Laura Avelino (Int 7)**<br>(Emotional Awareness) | **Situation 1:** Negative emotions | Experiences negative emotions related to personal problems. | Talks to someone they trust to describe the situation and understand what they are feeling. | They need help identifying and processing their emotions. | A university student dealing with personal problems who seeks guidance to understand her feelings. |
+| **Laura Avelino (Int 7)**<br>(Emotional Awareness) | **Situation 2:** Not knowing what they feel | Has difficulty understanding their emotions in certain personal situations. | Explains the situation to another person and answers questions that help them identify the emotion. | Sometimes another person's perspective helps them understand themselves better. | A university student who benefits from structured, guided questions from a trusted confidant. |
+| **Laura Avelino (Int 7)**<br>(Emotional Awareness) | **Situation 3:** Needing emotional support | Feels that a personal situation is difficult to handle alone. | Looks for someone they completely trust, usually someone close to them. | Having a safe person to talk to makes it easier to express what they are feeling. | A university student facing complex personal moments requiring a safe emotional environment. |
+| **Laura Avelino (Int 7)**<br>(Emotional Awareness) | **Situation 4:** Dealing with emotions privately | Does not always have someone available to talk to. | Keeps the emotions to themselves until they can find someone they trust. | They do not feel comfortable discussing personal emotions with people they do not completely trust. | A university student who reserves emotional disclosure strictly for high-trust relationships. |
+| **Laura Avelino (Int 8)**<br>(Emotional Awareness) | **Situation 1:** Emotions that have not been released | Sometimes feels that they have not completely let go of an emotion. | Writes in a notebook to express what they are still feeling. | Writing gives them a way to release emotions when they are still processing them. | A university student who uses physical journaling as a reflective emotional outlet. |
+| **Laura Avelino (Int 8)**<br>(Emotional Awareness) | **Situation 2:** Needing someone to listen | Has emotions that they want to express. | Talks to someone they trust. | The main purpose is to feel heard and release what they are carrying emotionally, rather than necessarily receiving advice. | A university student seeking empathetic listening rather than active problem-solving. |
+| **Laura Avelino (Int 8)**<br>(Emotional Awareness) | **Situation 3:** Not having someone available | Needs to express their emotions but does not have someone to talk to. | Uses writing as an alternative. | The notebook becomes a private space where they can express themselves. | A university student who adapts by journaling when interpersonal channels are unavailable. |
+| **Laura Avelino (Int 8)**<br>(Emotional Awareness) | **Situation 4:** Processing emotions over time | Does not always resolve an emotion immediately. | Gives themselves time and uses writing or conversation to process it. | They need a way to gradually let go of the emotion instead of simply ignoring it. | A university student who approaches emotional resolution as a gradual, multi-step process. |
+| **Laura Avelino (Int 9)**<br>(Emotional Awareness) | **Situation 1:** Feeling emotionally overwhelmed | Experiences situations where their emotions are strong. | Takes some time to calm down before talking to someone. | They do not want their emotions to control the conversation. | A university student who prioritizes de-escalation before communicating during high-stress moments. |
+| **Laura Avelino (Int 9)**<br>(Emotional Awareness) | **Situation 2:** Talking while still upset | Needs to discuss a situation with another person but is still emotional. | Waits until they feel calmer before starting the conversation. | They are concerned that reacting while emotional could hurt the other person. | A thoughtful university student mindful of the impact of impulsive emotional reactions. |
+| **Laura Avelino (Int 9)**<br>(Emotional Awareness) | **Situation 3:** Trying to understand their emotions | Is not completely sure what they are feeling. | Reflects on the situation before talking to someone. | Understanding their own emotions helps them explain themselves more clearly. | A university student who engages in pre-conversation reflection to gain clarity. |
+| **Laura Avelino (Int 9)**<br>(Emotional Awareness) | **Situation 4:** Difficult conversations | Needs to talk about an emotionally difficult situation with someone else. | First processes the situation alone and then discusses it with the person they trust. | They want to have a more controlled and constructive conversation instead of reacting impulsively. | A university student who structures difficult interpersonal conversations deliberately. |
+| **Laura Avelino (Int 10)**<br>(Emotional Awareness) | **Situation 1:** Difficult emotions | Experiences difficult emotions in different situations. | Usually talks to someone they trust. | Talking is their main way of processing and managing emotions. | A university student whose primary emotional regulation strategy is verbal communication. |
+| **Laura Avelino (Int 10)**<br>(Emotional Awareness) | **Situation 2:** Not being able to talk to someone | Sometimes cannot find someone available to talk to. | Writes about what they are feeling. | Writing becomes an alternative when their preferred method, talking, is not possible. | A university student who turns to writing as an alternative when alone. |
+| **Laura Avelino (Int 10)**<br>(Emotional Awareness) | **Situation 3:** Needing to express emotions | Feels the need to get their emotions out instead of keeping them inside. | Looks for a trusted person to talk to. | They feel more comfortable processing emotions through communication. | A university student who experiences discomfort from internalizing emotional tension. |
+| **Laura Avelino (Int 10)**<br>(Emotional Awareness) | **Situation 4:** Looking for a trusted person | Wants to discuss personal emotional situations. | Chooses someone they completely trust, rather than just anyone. | Emotional vulnerability requires a sense of safety and trust for them. | A university student with selective boundaries for emotional sharing. |
+| **Laura Avelino (Int 11)**<br>(Emotional Awareness) | **Situation 1:** Negative emotions | Experiences negative emotions and difficult feelings about themselves. | Tends to avoid thinking or talking about them. | Confronting those emotions is uncomfortable, so avoidance feels easier. | A university student prone to emotional avoidance when facing difficult feelings about herself. |
+| **Laura Avelino (Int 11)**<br>(Emotional Awareness) | **Situation 2:** Feeling “too emotional” | Sometimes feels that they are being too emotional. | Instead of analyzing those emotions, they look for something else to focus on. | They prefer to move away from the emotional situation rather than confront it. | A university student who deflects attention to external tasks when feeling overwhelmed. |
+| **Laura Avelino (Int 11)**<br>(Emotional Awareness) | **Situation 3:** Staying constantly busy | Does not want to have free time to think about their emotions. | Takes on many university activities and keeps themselves busy. | Being occupied prevents them from having time to reflect on what they are feeling. | A student who uses high academic workload as a shield against emotional rumination. |
+| **Laura Avelino (Int 11)**<br>(Emotional Awareness) | **Situation 4:** Using entertainment as distraction | Wants to stop thinking about difficult emotions. | Watches YouTube and entertains themselves for long periods, sometimes until they fall asleep. | Entertainment allows them to temporarily escape from their emotions; mentions this avoidance may impair interpersonal relationships. | A student who uses digital media consumption as a nocturnal emotional coping mechanism. |
+| **Laura Martínez**<br>(Emotional Awareness) | **Situation 1:** Sharing his emotional state with a trusted professor | Joseph is asked how he is doing and openly explains that he is currently going through psychological adjustments and therapy. | He responds honestly and directly instead of giving a generic answer such as "I'm fine". He appears comfortable sharing personal information in this context. | The professor is also a close friend, creating a safe environment where emotional honesty feels natural and low-risk. | Joseph, a Systems Engineering student who is reflective, self-aware, and willing to discuss personal matters with people he trusts. |
+| **Laura Martínez**<br>(Emotional Awareness) | **Situation 2:** Missing an important medical appointment due to transportation issues | Joseph misses an important medical appointment because of traffic congestion and delays in public transportation. | Although the situation frustrates him, he actively reframes it and avoids becoming overwhelmed. He reflects on alternative perspectives instead of dwelling on the negative outcome. | He uses rational thinking as a personal emotional regulation strategy. By considering that larger problems could have occurred, he reduces the emotional impact of the event and maintains emotional stability. | Joseph, a Systems Engineering student who approaches challenging situations analytically and tends to regulate emotions through reasoning and perspective-taking. |
+| **Laura Martínez**<br>(Emotional Awareness) | **Situation 3:** Seeking support from his aunt after feeling stressed | After the missed appointment, Joseph communicates with his aunt through WhatsApp and shares what happened. | He actively seeks support from someone he trusts and listens to her advice. He later follows her suggestion to move away from the stressful situation and relax. | Family members provide emotional reassurance and alternative viewpoints that help him reduce stress and process the situation more effectively. | Joseph, a university student with a strong support network who feels comfortable discussing difficult experiences with trusted relatives. |
+| **Laura Martínez**<br>(Emotional Awareness) | **Situation 4:** Monitoring and regulating emotions through internal dialogue | Joseph continuously analyzes his own thoughts using what he describes as multiple internal "voices" or lines of thinking. | One part of his thinking experiences concerns, questions, or emotional reactions, while another simultaneously evaluates those thoughts using evidence, previous knowledge, and logical reasoning. | He has developed a personal metacognitive strategy that allows him to monitor emotional reactions in real time, helping him distinguish between irrational worries and realistic concerns. | Joseph, an analytical Systems Engineering student with strong self-reflection habits who relies on internal reasoning to understand and regulate emotions. |
+| **Yefran Céspedes (Laurent)**<br>(Breaking Routines) | **Situation 1:** Reaching Sunday night without any deviation from routine | She realizes on Sunday night that she did nothing different over the weekend, and cannot pinpoint what specifically stopped her from acting on her plans. | She behaves passively throughout the weekend, letting the days pass without engaging in any of the alternative activities she had in mind, and only registers the lack of change in retrospect. | The absence of a single identifiable blocker suggests the failure is cumulative rather than caused by one event — no particular decision was consciously rejected, the weekend simply dissolved into inertia. | Laurent, a nursing student with demanding hospital shifts during the week, whose free time falls exclusively on weekends. |
+| **Yefran Céspedes (Laurent)**<br>(Breaking Routines) | **Situation 2:** Overthinking logistics after exhausting shifts | She wants to do something different — walk, try a new café — specifically to clear her mind after heavy hospital shifts, but stalls out on planning details: departure time, weather, transportation choice (Transmilenio vs. a car), and what to wear. | She is deliberative at first but disengages as the number of small decisions accumulates, ultimately abandoning the plan before acting on it. | Her decision-making capacity is already spent from a week of clinical decisions involving patients; by the weekend, even low-stakes choices (a jacket, a transport method) feel costly enough to cancel a plan that would otherwise be desirable. | Laurent, a nursing student whose work requires constant decision-making under pressure, leaving little cognitive reserve for personal planning. |
+| **Yefran Céspedes (Laurent)**<br>(Breaking Routines) | **Situation 3:** Phone used to fill idle time, not to search for alternatives | On weekends when she cancels her plans and stays home, she spends the freed-up time watching videos on TikTok and Instagram. | She defaults to passive scrolling rather than using the phone to look for lower-effort activities or alternative plans nearby. | The phone is functioning as a replacement for the abandoned plan rather than as a tool that could have prevented the abandonment — it absorbs the time without addressing the original intention to do something different. | Laurent, a nursing student who has a smartphone but does not currently use it to plan or discover activities. |
+| **Yefran Céspedes (Laurent)**<br>(Breaking Routines) | **Situation 4:** Plans that never acquire a time, a place or a companion | The alternative activities she describes wanting to do exist only as general intentions; they are never fixed to a specific day, hour, place or person before the weekend begins. | She carries the plan in her head through the week and only starts defining it once the free time has already arrived, at the moment when her available energy is lowest. | An undefined plan has to be built from zero at the moment of execution, which is what makes the whole chain of decisions land at once. Nothing external raises the cost of not going, so cancelling has no consequence. | Laurent, a nursing student who plans her free time entirely on her own and does not commit her weekend intentions to anyone else in advance. |
+| **Yefran Céspedes (Nicolás)**<br>(Breaking Routines) | **Situation 1:** Abandoning a plan before leaving the house | He reports that when he tries to break his routine, he frequently abandons the plan while still in the organizing phase — he does not even get as far as leaving home. | He behaves indecisively once he starts planning, and the process itself, rather than any external obstacle, ends the attempt. | The organizing phase itself functions as the point of failure, not a lack of desire to go out. This suggests the problem is structural rather than motivational. | Nicolás, a Systems Engineering student who describes this as a repeated pattern in his own behaviour rather than a single dated event. |
+| **Yefran Céspedes (Nicolás)**<br>(Breaking Routines) | **Situation 2:** The specific decisions that accumulate during planning | He lists the exact points where he gets stuck: where to go, how to get there, whether to request transportation, what to wear, and what time to leave. | He works through each decision in sequence at first, but the accumulation itself becomes the reason he stops. | No single decision is difficult on its own; it is their number and sequence that exhausts him before he acts. The cost of leaving is measured in decisions made rather than in effort spent once out. | Nicolás, a Systems Engineering student who organizes his weekend outings alone and resolves every logistical detail himself before committing. |
+| **Yefran Céspedes (Nicolás)**<br>(Breaking Routines) | **Situation 3:** Phone as a refuge rather than a planning tool | When he cancels a plan he was organizing, he does not use his phone to search for an easier alternative; instead, he describes the phone itself as his "refuge" for passing time. | He substitutes the abandoned plan with passive phone use rather than adapting the plan to something more feasible. | The phone currently absorbs the time freed up by an abandoned plan instead of helping resolve the friction that caused the abandonment in the first place. | Nicolás, a Systems Engineering student who has a smartphone available but does not use it as a discovery or planning tool. |
+| **Yefran Céspedes (Nicolás)**<br>(Breaking Routines) | **Situation 4:** A pattern with no specific occasion attached to it | Asked for a concrete occasion, he describes the behaviour in general terms — as something that happens to him repeatedly — without locating a particular date, plan or weekend. | He answers by describing the process rather than an event, reconstructing how the abandonment usually unfolds instead of recalling one instance of it. | Abandoned plans leave no trace: nothing is written down, nobody else was told, and nothing was booked, so there is no material from which to reconstruct a specific case. | Nicolás, a Systems Engineering student who keeps his plans entirely in his head and does not share them with anyone before executing them. |
 
 ---
 ## 5. User Journey Maps
