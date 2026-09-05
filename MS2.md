@@ -87,7 +87,7 @@ The following recordings and transcripts document the interviews conducted by th
 
 - Interview topic: Emotional Awareness and Regulation
 - Recording: [Recording](https://github.com/user-attachments/assets/6f1077fc-ac9a-481f-832c-48efd404ab77)
-- Transcript: [Transcript](https://github.com/user-attachments/files/31094198/Transcript.Entrevista.-.Laura.Martinez.pdf)
+- Transcript: [Transcript](https://uniandes-my.sharepoint.com/:b:/g/personal/de_foreroc1_uniandes_edu_co/IQCW5tHfJnBTQpdwXtFhzUibAZpdMBZWALidn5vXdbkmPOg?e=9NNpbB)
 
 #### Felipe Gaitán
 
