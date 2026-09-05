@@ -93,7 +93,7 @@ The following recordings and transcripts document the interviews conducted by th
 
 - Interview topic: Breaking Out of Everyday Routines
 - Recording: [Entrevista](https://uniandes-my.sharepoint.com/:u:/g/personal/de_foreroc1_uniandes_edu_co/IQCnLDYSUxr8QbUm1QxR1jQEAfSe_-1bWSjJs0amcAfiVQs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1moZHf)
-- Transcript: [Transcripcion](https://github.com/user-attachments/files/31094214/transcripcion-entrevista-felipegaitan.md)
+- Transcript: [Transcripcion](https://uniandes-my.sharepoint.com/:t:/g/personal/de_foreroc1_uniandes_edu_co/IQDQcSFslWSXQpzCzA1GaSJYAfEMIkCToT92rVp51-Junhs?e=wQT4a1)
 
 
 #### Gabriel Guevara
