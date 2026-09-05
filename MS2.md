@@ -203,9 +203,10 @@ Santiago experiences emotional discomfort but struggles to understand exactly wh
 *Visual Diagram:*
 
 <img
-  src="https://github.com/user-attachments/assets/95e17676-1393-47c8-8cb7-da43c8f36683"
+  src="https://github.com/user-attachments/assets/6adfcfdc-6d1c-4fdd-a1e6-56201316331f"
   alt="Santiago Journey Map"
   width="100%">
+
 
 ### Journey Map 2: Afia’s Journey Map
 <img width="100%" alt="Afia's Journey Map" src="https://github.com/user-attachments/assets/d840db8e-d650-489a-b6d0-fcb0ff600e4c" />
