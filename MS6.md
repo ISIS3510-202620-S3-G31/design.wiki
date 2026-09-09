@@ -12,4 +12,4 @@
 
 
 Neumorphism prototype for C1:
-https://claude.ai/code/artifact/f6162efb-9ad1-486d-8d1f-7bb16e9c7758
+[Prototipo interactivo](https://claude.ai/code/artifact/f6162efb-9ad1-486d-8d1f-7bb16e9c7758)
