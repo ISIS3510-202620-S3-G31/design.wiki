@@ -104,38 +104,30 @@ We use Sorean for titles and big headings, and Figtree for everything else (body
 <img width="100%" alt="ark-icon-library-min" src="https://github.com/user-attachments/assets/52dcc4b5-b58c-4f9e-8bd0-ed1367f54d13" />
 
 ### 4.1 Overview
-8 iconos, dos grupos:
+8 icons, two groups:
 
-| Grupo | Iconos |
+| Group | Icons |
 |---|---|
-| Navegación | Inicio, Herramientas, Estadísticas, Aleatorio, Perfil |
-| Herramientas | Respiración, Mapa corporal, Recuerdos |
+| Navigation | Home, Tools, Stats, Random, Profile |
+| Tools | Breathing, Body map, Memories |
 
-**Estilo:** formas simples (círculos, rectángulos), relleno sólido, esquinas redondeadas. Sin contornos, sombras ni degradados.
+**Style:** simple shapes (circles, rectangles), solid fill, rounded corners. No outlines, shadows, or gradients.
 
 
 ### 4.2 Icon Style
 
-- **Relleno sólido**, color `#221100` (café oscuro casi negro).
-- **Esquinas redondeadas** en todo: bien redondeadas en barras, suaves en bloques.
-- **Un solo icono** usa un color distinto: *Recuerdos*, en crema `#F9DEAA` — solo se ve sobre fondo oscuro.
-- **Un solo icono** usa contorno en vez de relleno: *Inicio*, en el techo de la casa.
-### 4.3 Icon Library
-**Navegación**
-
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ecfb0e2d-b865-4adb-9a99-00988f58cdd9" />
-**Herramientas**
-
-<img width="720" height="147" alt="image" src="https://github.com/user-attachments/assets/ec7fc6b2-d7a6-487f-b777-6f5d9f705b61" />
+- **Solid fill**, color `#221100` (dark brown, almost black).
+- **Rounded corners** everywhere: well-rounded on bars, soft on blocks.
+- **A single icon** uses a different color: *Memories*, in cream `#F9DEAA` — only visible on a dark background.
+- **A single icon** uses an outline instead of a fill: *Home*, on the house roof.
 
 ### 4.4 Icon Sizes
-| Tamaño | Uso |
+| Size | Usage |
 |---|---|
-| Pequeño (22 px) | Barra de navegación |
-| Mediano (34 px) | Tarjetas de herramientas |
+| Small (22 px) | Navigation bar |
+| Medium (34 px) | Tool cards |
 
-Al tocar un icono, el área clickeable debe ser de al menos 48 × 48 px, aunque el dibujo sea más pequeño.
-
+When tapping an icon, the touchable area must be at least 48 × 48 px, even if the graphic is smaller.
 
 
 ## 5. Mascot
