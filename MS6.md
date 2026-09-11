@@ -104,16 +104,38 @@ We use Sorean for titles and big headings, and Figtree for everything else (body
 <img width="100%" alt="ark-icon-library-min" src="https://github.com/user-attachments/assets/52dcc4b5-b58c-4f9e-8bd0-ed1367f54d13" />
 
 ### 4.1 Overview
+8 iconos, dos grupos:
+
+| Grupo | Iconos |
+|---|---|
+| Navegación | Inicio, Herramientas, Estadísticas, Aleatorio, Perfil |
+| Herramientas | Respiración, Mapa corporal, Recuerdos |
+
+**Estilo:** formas simples (círculos, rectángulos), relleno sólido, esquinas redondeadas. Sin contornos, sombras ni degradados.
+
 
 ### 4.2 Icon Style
 
+- **Relleno sólido**, color `#221100` (café oscuro casi negro).
+- **Esquinas redondeadas** en todo: bien redondeadas en barras, suaves en bloques.
+- **Un solo icono** usa un color distinto: *Recuerdos*, en crema `#F9DEAA` — solo se ve sobre fondo oscuro.
+- **Un solo icono** usa contorno en vez de relleno: *Inicio*, en el techo de la casa.
 ### 4.3 Icon Library
+**Navegación**
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ecfb0e2d-b865-4adb-9a99-00988f58cdd9" />
+**Herramientas**
+
+<img width="720" height="147" alt="image" src="https://github.com/user-attachments/assets/ec7fc6b2-d7a6-487f-b777-6f5d9f705b61" />
 
 ### 4.4 Icon Sizes
+| Tamaño | Uso |
+|---|---|
+| Pequeño (22 px) | Barra de navegación |
+| Mediano (34 px) | Tarjetas de herramientas |
 
-### 4.5 Main Icons
+Al tocar un icono, el área clickeable debe ser de al menos 48 × 48 px, aunque el dibujo sea más pequeño.
 
-### 4.6 Icon Usage Guidelines
 
 
 ## 5. Mascot
