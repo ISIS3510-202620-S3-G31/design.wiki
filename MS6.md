@@ -25,6 +25,7 @@ Neumorphism prototype for C1:
 ## 2. Colour Palette
 
 ### 2.1 Overview
+<img width="1351" height="139" alt="image" src="https://github.com/user-attachments/assets/00184aa5-52c6-4094-82cb-0d9162e7bdf7" />
 
 ### 2.2 Colour Rationale
 
