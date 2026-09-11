@@ -26,13 +26,32 @@ Neumorphism prototype for C1:
 
 ### 2.1 Overview
 
-### 2.2 Primary Colours
+### 2.2 Colour Rationale
 
-### 2.3 Secondary Colours
+Explain the reasoning behind the selected colour palette and how the colours relate to the product's identity, purpose, and users.
 
-### 2.4 Background Colours
+### 2.3 Colour Palette
 
-### 2.5 Text Colours
+| Colour | Preview | HEX | RGB | Usage |
+|---|---|---|---|---|
+| Primary |  |  |  |  |
+| Secondary |  |  |  |  |
+| Accent |  |  |  |  |
+| Background |  |  |  |  |
+| Surface |  |  |  |  |
+| Text |  |  |  |  |
+| Success |  |  |  |  |
+| Warning |  |  |  |  |
+| Error |  |  |  |  |
+|  |  |  |  |  |
+
+### 2.4 Colour Usage Guidelines
+
+Describe how each colour should and should not be used throughout the interface.
+
+### 2.5 Accessibility
+
+Document accessibility considerations, including contrast and readability. Temas de daltonismo
 
 ### 2.6 Semantic Colours
 
