@@ -25,7 +25,7 @@ The app makes emotional check-ins easy and stress-free. Users do not need to fin
 ## 2. Colour Palette
 
 ### 2.1 Overview
-<img width="1351" height="139" alt="image" src="https://github.com/user-attachments/assets/00184aa5-52c6-4094-82cb-0d9162e7bdf7" />
+<img width="313" height="428" alt="image" src="https://github.com/user-attachments/assets/b77908e2-4a39-42ec-bc43-6bb37547275b" />
 
 ### 2.2 Colour Rationale
 We use warm colors with a summer-inspired palette because they help convey the main feelings we want the application to evoke: energy, tranquility, and adventure. Warm tones create a welcoming and positive atmosphere, while the summer theme adds a sense of openness, exploration, and freedom. This is especially relevant to our application because users are encouraged to experiment with different tools, explore their emotions, and learn more about themselves. The colors therefore support the idea that emotional exploration can be an active and personal journey rather than something negative or intimidating.
