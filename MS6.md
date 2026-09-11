@@ -109,7 +109,10 @@ Document accessibility considerations, including contrast and readability. Temas
 ### 6.0 First models with different design forms
 Neumorphism prototype for C1:
 [Interactive Prototype](https://claude.ai/code/artifact/f6162efb-9ad1-486d-8d1f-7bb16e9c7758) - Intended for mobile devices
+Liquid Glass prototype for C1: 
+[Prototype](https://stitch.withgoogle.com/projects/7763484360592542112)
 
+#### Validations of the first prototype
 
 ### 6.1 Overview
 
