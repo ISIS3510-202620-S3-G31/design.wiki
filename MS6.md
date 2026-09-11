@@ -100,6 +100,9 @@ We use Sorean for titles and big headings, and Figtree for everything else (body
 
 ## 4. Icons
 
+
+<img width="2080" height="340" alt="ark-icon-library-min" src="https://github.com/user-attachments/assets/52dcc4b5-b58c-4f9e-8bd0-ed1367f54d13" />
+
 ### 4.1 Overview
 
 ### 4.2 Icon Style
