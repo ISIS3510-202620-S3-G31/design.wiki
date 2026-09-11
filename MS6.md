@@ -11,11 +11,9 @@
 > * **Cuenta temporal:** @Flackius
 
 
-Neumorphism prototype for C1:
-[Interactive Prototype](https://claude.ai/code/artifact/f6162efb-9ad1-486d-8d1f-7bb16e9c7758) - Intended for mobile devices
 
 
-# Design Wiki
+# MS6
 
 ## 1. Value Proposition
 
@@ -109,6 +107,9 @@ Document accessibility considerations, including contrast and readability. Temas
 ## 6. UI Prototype
 
 ### 6.0 First models with different design forms
+Neumorphism prototype for C1:
+[Interactive Prototype](https://claude.ai/code/artifact/f6162efb-9ad1-486d-8d1f-7bb16e9c7758) - Intended for mobile devices
+
 
 ### 6.1 Overview
 
