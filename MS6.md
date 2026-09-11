@@ -46,20 +46,14 @@ We use warm colors with a summer-inspired palette because they help convey the m
 | Error | <img width="50" height="46" alt="image" src="https://github.com/user-attachments/assets/5827c3a2-4fc2-44c3-8f2d-85f305efc1f2" /> | #B31212 | Used for error messages, validation failures, critical alerts, and destructive actions. It clearly communicates problems that require immediate user attention. |
 
 
-### 2.4 Colour Usage Guidelines
 
-Describe how each colour should and should not be used throughout the interface.
-
-### 2.5 Accessibility
+### 2.4 Accessibility
 
 The color palette uses contrasts that make the different elements easier to distinguish for people with color blindness. However, some colors especially reds, oranges, and yellows may appear similar depending on the type of color blindness, which can make them difficult to distinguish when color is the only visual cue.
 
-To address this, the interface will not rely solely on color to communicate information. We will also use different shapes, icons, labels, and other visual elements  to provide additional ways to identify and differentiate elements. This ensures that color works as a visual support rather than being the only way users can understand or interact with the application.
+To address this, the interface will not rely solely on color to communicate information. We will also use different shapes, icons, labels, and other visual elements to provide additional ways to identify and differentiate elements. This ensures that color works as a visual support rather than being the only way users can understand or interact with the application.
 
 
-### 2.6 Semantic Colours
-
-### 2.7 Colour Usage Guidelines
 
 ## 3. Fonts
 
