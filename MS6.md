@@ -36,14 +36,14 @@ We use warm colors with a summer-inspired palette because they help convey the m
 
 | Colour | Preview | Code| Usage |
 |---|---|---|---|
-| Primary |  | #F8840E  |  |
-| Secondary |  | #2BA79B |  |
-| Accent |  | #EB5249 |  |
-| Background |  | #F9DEAA |  |
-| Text |  | #221100 |  |
-| Success |  | #C5FAA8 |  |
-| Warning |  | #FFF170 |  |
-| Error |  | #B31212 |  |
+| Primary |  | #F8840E  | Used for primary call-to-action buttons, key interactive elements, and important highlights. This color draws users' attention and encourages engagement with the platform's main actions. |
+| Secondary |  | #2BA79B | Used for secondary actions, navigation elements, informational sections, and supporting interface components. It reinforces trust, balance, and consistency throughout the experience. |
+| Accent |  | #EB5249 | Used sparingly to emphasize important information, feature highlights, and elements that require immediate attention. It provides visual contrast and strengthens content hierarchy. |
+| Background |  | #F9DEAA | Used for page backgrounds, cards, containers, and large surface areas. It creates a warm, welcoming atmosphere while maintaining visual comfort and readability. |
+| Text |  | #221100 | Used for headings, body text, icons, and other high-contrast elements. It ensures readability and accessibility across all interface components. |
+| Success |  | #C5FAA8 | Used for confirmation messages, successful actions, completed tasks, and positive feedback. It communicates achievement, safety, and progress. |
+| Warning |  | #FFF170 | Used for cautions, reminders, and situations that require user attention without indicating a critical problem. It helps users identify potential issues before they become errors. |
+| Error |  | #B31212 | Used for error messages, validation failures, critical alerts, and destructive actions. It clearly communicates problems that require immediate user attention. |
 |  |  |  |  |
 
 ### 2.4 Colour Usage Guidelines
