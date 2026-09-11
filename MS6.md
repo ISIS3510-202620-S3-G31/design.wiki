@@ -36,28 +36,14 @@ We use warm colors with a summer-inspired palette because they help convey the m
 
 | Colour | Preview | Code| Usage |
 |---|---|---|---|
-| Primary | 
-<img width="70" height="57" alt="image" src="https://github.com/user-attachments/assets/7446bc6e-7cf1-4644-ba63-0a62b04a2dd5" />
- | #F8840E  | Used for primary call-to-action buttons, key interactive elements, and important highlights. This color draws users' attention and encourages engagement with the platform's main actions. |
-| Secondary | 
-<img width="75" height="65" alt="image" src="https://github.com/user-attachments/assets/dacb6238-f258-4a1d-9a71-bc5adb7760d7" />
- | #2BA79B | Used for secondary actions, navigation elements, informational sections, and supporting interface components. It reinforces trust, balance, and consistency throughout the experience. |
-| Accent | 
-<img width="48" height="46" alt="image" src="https://github.com/user-attachments/assets/d02df475-d490-436b-b5fb-3c2f5e1909e2" />
- | #EB5249 | Used sparingly to emphasize important information, feature highlights, and elements that require immediate attention. It provides visual contrast and strengthens content hierarchy. |
-| Background |  | #F9DEAA | Used for page backgrounds, cards, containers, and large surface areas. It creates a warm, welcoming atmosphere while maintaining visual comfort and readability. |
-| Text | 
-<img width="51" height="52" alt="image" src="https://github.com/user-attachments/assets/b1c0a93b-304a-45ec-8e59-596dbdb10c88" />
- | #221100 | Used for headings, body text, icons, and other high-contrast elements. It ensures readability and accessibility across all interface components. |
-| Success | 
-<img width="51" height="47" alt="image" src="https://github.com/user-attachments/assets/359b4658-17a5-42bf-902a-d06c0e6da12b" />
- | #C5FAA8 | Used for confirmation messages, successful actions, completed tasks, and positive feedback. It communicates achievement, safety, and progress. |
-| Warning | 
-<img width="51" height="45" alt="image" src="https://github.com/user-attachments/assets/c55f136d-eb86-4cd9-a7d4-6ed21ccdeb36" />
- | #FFF170 | Used for cautions, reminders, and situations that require user attention without indicating a critical problem. It helps users identify potential issues before they become errors. |
-| Error | 
-<img width="50" height="46" alt="image" src="https://github.com/user-attachments/assets/5827c3a2-4fc2-44c3-8f2d-85f305efc1f2" />
- | #B31212 | Used for error messages, validation failures, critical alerts, and destructive actions. It clearly communicates problems that require immediate user attention. |
+| Primary | <img width="70" height="57" alt="image" src="https://github.com/user-attachments/assets/7446bc6e-7cf1-4644-ba63-0a62b04a2dd5" /> | #F8840E  | Used for primary call-to-action buttons, key interactive elements, and important highlights. This color draws users' attention and encourages engagement with the platform's main actions. |
+| Secondary | <img width="75" height="65" alt="image" src="https://github.com/user-attachments/assets/dacb6238-f258-4a1d-9a71-bc5adb7760d7" /> | #2BA79B | Used for secondary actions, navigation elements, informational sections, and supporting interface components. It reinforces trust, balance, and consistency throughout the experience. |
+| Accent | <img width="48" height="46" alt="image" src="https://github.com/user-attachments/assets/d02df475-d490-436b-b5fb-3c2f5e1909e2" /> | #EB5249 | Used sparingly to emphasize important information, feature highlights, and elements that require immediate attention. It provides visual contrast and strengthens content hierarchy. |
+| Background | <img width="51" height="42" alt="image" src="https://github.com/user-attachments/assets/e4676d1b-5222-4050-8b8f-5607df176991" /> | #F9DEAA | Used for page backgrounds, cards, containers, and large surface areas. It creates a warm, welcoming atmosphere while maintaining visual comfort and readability. |
+| Text | <img width="51" height="52" alt="image" src="https://github.com/user-attachments/assets/b1c0a93b-304a-45ec-8e59-596dbdb10c88" /> | #221100 | Used for headings, body text, icons, and other high-contrast elements. It ensures readability and accessibility across all interface components. |
+| Success | <img width="51" height="47" alt="image" src="https://github.com/user-attachments/assets/359b4658-17a5-42bf-902a-d06c0e6da12b" /> | #C5FAA8 | Used for confirmation messages, successful actions, completed tasks, and positive feedback. It communicates achievement, safety, and progress. |
+| Warning | <img width="51" height="45" alt="image" src="https://github.com/user-attachments/assets/c55f136d-eb86-4cd9-a7d4-6ed21ccdeb36" /> | #FFF170 | Used for cautions, reminders, and situations that require user attention without indicating a critical problem. It helps users identify potential issues before they become errors. |
+| Error | <img width="50" height="46" alt="image" src="https://github.com/user-attachments/assets/5827c3a2-4fc2-44c3-8f2d-85f305efc1f2" /> | #B31212 | Used for error messages, validation failures, critical alerts, and destructive actions. It clearly communicates problems that require immediate user attention. |
 
 
 ### 2.4 Colour Usage Guidelines
