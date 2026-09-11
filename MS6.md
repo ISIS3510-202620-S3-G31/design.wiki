@@ -34,18 +34,17 @@ We use warm colors with a summer-inspired palette because they help convey the m
 
 ### 2.3 Colour Palette
 
-| Colour | Preview | HEX | RGB | Usage |
-|---|---|---|---|---|
-| Primary |  |  |  |  |
-| Secondary |  |  |  |  |
-| Accent |  |  |  |  |
-| Background |  |  |  |  |
-| Surface |  |  |  |  |
-| Text |  |  |  |  |
-| Success |  |  |  |  |
-| Warning |  |  |  |  |
-| Error |  |  |  |  |
-|  |  |  |  |  |
+| Colour | Preview | Code| Usage |
+|---|---|---|---|
+| Primary |  | #F8840E  |  |
+| Secondary |  | #2BA79B |  |
+| Accent |  | #EB5249 |  |
+| Background |  | #F9DEAA |  |
+| Text |  | #221100 |  |
+| Success |  | #C5FAA8 |  |
+| Warning |  | #FFF170 |  |
+| Error |  | #B31212 |  |
+|  |  |  |  |
 
 ### 2.4 Colour Usage Guidelines
 
