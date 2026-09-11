@@ -53,7 +53,10 @@ Describe how each colour should and should not be used throughout the interface.
 
 ### 2.5 Accessibility
 
-Document accessibility considerations, including contrast and readability. Temas de daltonismo
+The color palette uses *ontrasts that make the different elements easier to distinguish for people with color blindness. However, some colors—especially **reds, oranges, and yellows may appear similar depending on the type of color blindness, which can make them difficult to distinguish when color is the only visual cue.
+
+To address this, the interface will not rely solely on color to communicate information. We will also use different shapes, icons, labels, and other visual elements  to provide additional ways to identify and differentiate elements. This ensures that color works as a visual support rather than being the only way users can understand or interact with the application.
+
 
 ### 2.6 Semantic Colours
 
