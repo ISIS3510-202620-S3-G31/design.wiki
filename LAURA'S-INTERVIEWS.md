@@ -1,3 +1,5 @@
+<img width="22" height="22" alt="profile" src="https://github.com/user-attachments/assets/10351554-a5b8-4e78-98d3-1dac6235b857" />
+
 Pingúinito 
 [7:47 PM, 07/08/2026] lau: Cuéntame la última vez que alguien te preguntó cómo estabas y no supiste bien qué responder. ¿Qué pasó?
 [7:47 PM, 07/08/2026] Mi Pingüinitooo: Y si no me acuerdo?
