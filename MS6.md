@@ -17,7 +17,9 @@
 
 ## 1. Value Proposition
 
-### 1.1 Key Benefits
+For young adults and individuals who want to better recognize, understand, and manage their daily emotions, our application provides a centralized, private emotional toolbox that brings together different coping and reflection exercises in one place. Unlike generic mental health apps that force users into rigid meditation routines or unrealistically assume that people already know how to name their exact emotion upfront, our solution adapts directly to the user's immediate mood, context, and energy level.
+
+The app makes emotional check-ins easy and stress-free. Users do not need to find the perfect label right away; they can log how they feel through quick taps, text, or voice notes, write out their thoughts in a private space without feeling judged, or try situational exercises like the Scream Tank, Tear Collection, Custom Interval Breathing, Body Mapping, or the Achievement Jar. Over time, the app turns everyday interactions into clear self-knowledge, helping users notice recurring patterns in their mood, identify what specific situations trigger certain feelings, and discover which regulation tools actually help them regain balance. We supply the user with the tools and information it needs in order to support their mental health.
 
 
 ## 2. Colour Palette
