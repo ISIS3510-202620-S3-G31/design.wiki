@@ -13,3 +13,112 @@
 
 Neumorphism prototype for C1:
 [Interactive Prototype](https://claude.ai/code/artifact/f6162efb-9ad1-486d-8d1f-7bb16e9c7758) - Intended for mobile devices
+
+
+# Design Wiki
+
+## 1. Value Proposition
+
+### 1.1 Key Benefits
+
+
+## 2. Colour Palette
+
+### 2.1 Overview
+
+### 2.2 Primary Colours
+
+### 2.3 Secondary Colours
+
+### 2.4 Background Colours
+
+### 2.5 Text Colours
+
+### 2.6 Semantic Colours
+
+### 2.7 Colour Usage Guidelines
+
+
+## 3. Fonts
+
+### 3.1 Overview
+
+### 3.2 Primary Font
+
+### 3.3 Secondary Font
+
+### 3.4 Typography Hierarchy
+
+### 3.5 Font Sizes
+
+### 3.6 Font Weights
+
+### 3.7 Typography Guidelines
+
+
+## 4. Icons
+
+### 4.1 Overview
+
+### 4.2 Icon Style
+
+### 4.3 Icon Library
+
+### 4.4 Icon Sizes
+
+### 4.5 Main Icons
+
+### 4.6 Icon Usage Guidelines
+
+
+## 5. Mascot
+
+### 5.1 Overview
+
+### 5.2 Concept
+
+### 5.3 Personality
+
+### 5.4 Visual Characteristics
+
+### 5.5 Expressions and Poses
+
+### 5.6 Mascot Usage Guidelines
+
+
+## 6. UI Prototype
+
+### 6.0 First models with different design forms
+
+### 6.1 Overview
+
+### 6.2 Design Principles
+
+### 6.3 Main Screens
+
+### 6.4 Components
+
+### 6.5 User Interactions
+
+### 6.6 Responsive Design
+
+### 6.7 Prototype Link
+
+
+## 7. Navigational Patterns
+
+### 7.1 Overview
+
+### 7.2 Navigation Structure
+
+### 7.3 Main Navigation
+
+### 7.4 Secondary Navigation
+
+### 7.5 Navigation Hierarchy
+
+### 7.6 User Flows
+
+### 7.7 Navigation Patterns
+
+### 7.8 Navigation Guidelines
