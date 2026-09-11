@@ -137,26 +137,71 @@ We use Sorean for titles and big headings, and Figtree for everything else (body
 ## 6. UI Prototype
 
 ### 6.0 First models with different design forms
-Neumorphism prototype for C1:
+
+- Neumorphism prototype for C1:
 [Interactive Prototype](https://claude.ai/code/artifact/f6162efb-9ad1-486d-8d1f-7bb16e9c7758) - Intended for mobile devices <br>
-Liquid Glass prototype for C1: 
+- Liquid Glass prototype for C1:
 [Prototype](https://stitch.withgoogle.com/projects/7763484360592542112)
+- Material Design 3 prototype for C1:
+[Prototype](https://stitch.withgoogle.com/projects/15953749492729180634)
 
 #### Validations of the first prototype
 
+We picked Material Design 3 because it felt the least stimulating out of the three. Since our app is about calm, a less stimulating style helps promote that feeling instead of fighting against it.
+
 ### 6.1 Overview
+
+Our prototype is called "Caja de herramientas" (Toolbox). It's a mobile-first app that gives the user small tools to check in with their emotions: a breathing exercise, a body map, and a "cookie jar" to save good memories. The whole app uses warm, soft colors to keep the calm feeling from the branding.
 
 ### 6.2 Design Principles
 
+- Calm first: soft warm colors (orange, teal, red, cream) instead of bright, loud ones.
+- Simple choices: each screen gives the user just a few clear options, nothing overwhelming.
+- User control: the user can adjust timers, patterns, and durations to fit what they need.
+- A bit of play: the "random" screen adds a fun, low-pressure way to pick a tool.
+
 ### 6.3 Main Screens
+
+- **Toolbox (Home):** shows the three main tools as big cards, plus a quick stat and a link to Statistics.
+- **Breathing by patterns:** a circular timer with a countdown, pattern selector (2 or 3 steps), and steppers to set inhale/exhale seconds and total duration.
+- **Body mapping:** a body silhouette the user taps to mark where they feel something, with tabs for past days.
+- **Cookie jar:** a jar illustration to save short text memories and "take a cookie" back out later.
+- **Leave it to chance:** a grid of random shapes that leads to a random tool.
+- **Statistics:** shows activity numbers, a 7-day bar chart, and the most used tool.
+- **Profile:** a bottom sheet with basic user info.
 
 ### 6.4 Components
 
+- Big rounded cards (used on the Toolbox screen)
+- Circular breathing timer with progress rings
+- Stepper buttons (+ / −) for numeric values
+- Pill/segmented buttons for picking options (pattern, duration)
+- Bottom navigation bar with 3 tabs (Herramientas, Al azar, Estadísticas)
+- Bar chart for weekly stats
+- Stat tiles (small rounded boxes with a number + label)
+- Text input box (for saving memories)
+- Bottom sheet modal (profile)
+- Body silhouette (tappable zones)
+
 ### 6.5 User Interactions
+
+- Tap a card on the Toolbox to open that tool.
+- Use + / − steppers to adjust breathing time and duration.
+- Tap a pill button to switch pattern (2/3 steps) or pick a preset duration.
+- Tap "Empezar" to start the breathing session, "Reiniciar" to reset it.
+- Tap a zone on the body silhouette to log a feeling there.
+- Type a memory and tap "Añadir al frasco" to save it; tap "Sacar una galleta" to get one back.
+- Tap a random shape on "Al azar" to jump to a random tool.
+- Tap the bottom nav icons to switch between Herramientas, Al azar, and Estadísticas.
+- Tap the profile icon to open the profile bottom sheet, tap "Cerrar" to close it.
 
 ### 6.6 Responsive Design
 
+The prototype is mobile-first: we tested it at a 375px phone width and the layout keeps working well — cards stack full-width, text stays readable, and the bottom nav bar stays fixed at the bottom. On wider screens the content stays centered in one column instead of stretching too wide, so it still feels like a mobile app.
+
 ### 6.7 Prototype Link
+
+[Interactive Prototype](https://claude.ai/code/artifact/f13cabca-d2fc-4df4-aa56-b06c5cd61260) - Intended for mobile devices
 
 
 ## 7. Navigational Patterns
