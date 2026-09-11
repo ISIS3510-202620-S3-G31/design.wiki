@@ -63,17 +63,49 @@ Document accessibility considerations, including contrast and readability. Temas
 
 ### 3.1 Overview
 
+We picked Sorean and Figtree because our app is all about calm. Sorean has a soft, round shape that feels friendly and relaxed, so it's perfect for titles that set the tone. Figtree is clean and simple, easy to read without adding visual noise, which keeps the rest of the app feeling light and calm too.
+
 ### 3.2 Primary Font
+
+<img width="231" height="84" alt="image" src="https://github.com/user-attachments/assets/1499857c-6a8a-428e-87b7-42b3153e73c9" />
+
+[Font Link](https://www.dafont.com/es/sorean.font)
 
 ### 3.3 Secondary Font
 
+<img width="193" height="77" alt="Screenshot 2026-09-11 at 12 49 40 PM" src="https://github.com/user-attachments/assets/39564b6e-51a0-4623-9f63-4f782cfbcad5" />
+
+[Font Link](https://fonts.google.com/specimen/Figtree)
+
 ### 3.4 Typography Hierarchy
+
+We use Sorean for titles and big headings, and Figtree for everything else (body text, buttons, labels). This keeps titles feeling strong and easy to read, while the rest of the text stays clean and simple.
 
 ### 3.5 Font Sizes
 
+- H1: 28px (Sorean)
+- H2: 22px (Figtree)
+- H3: 18px (Figtree)
+- Body: 14px (Figtree)
+
 ### 3.6 Font Weights
 
+- H1 (Sorean): Regular
+- H2 / H3 (Figtree): 400
+- Body (Figtree): 400
+- Buttons / labels (Figtree): 400
+
 ### 3.7 Typography Guidelines
+
+- Don't mix more than these two fonts in the app.
+- Use Sorean only for titles, not for long text (it's harder to read in paragraphs).
+- Keep enough spacing between lines so text doesn't feel crowded.
+- Always check contrast with the background color so text stays readable.
+
+### Comments
+
+- Laura Avelino: I completed 3.1, 3.2, 3.4, 3.5, 3.6, 3.7
+- David Forero: I completed 3.3
 
 
 ## 4. Icons
