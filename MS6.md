@@ -98,12 +98,6 @@ We use Sorean for titles and big headings, and Figtree for everything else (body
 - Keep enough spacing between lines so text doesn't feel crowded.
 - Always check contrast with the background color so text stays readable.
 
-### Comments
-
-- Laura Avelino: I completed 3.1, 3.2, 3.4, 3.5, 3.6, 3.7
-- David Forero: I completed 3.3
-
-
 ## 4. Icons
 
 ### 4.1 Overview
@@ -208,16 +202,47 @@ The prototype is mobile-first: we tested it at a 375px phone width and the layou
 
 ### 7.1 Overview
 
+Our app uses simple, flat navigation. Most tools are just one tap away from Home, so the user never feels lost or stuck deep in menus.
+
 ### 7.2 Navigation Structure
+
+The app has two levels: a bottom tab bar for the 3 main sections, and a home icon on each tool screen to go back. It's a shallow structure — no deep menus, everything is close to Home.
 
 ### 7.3 Main Navigation
 
+A bottom tab bar with 3 tabs: **Herramientas** (Home), **Al azar** (Random), and **Estadísticas** (Stats). It's always visible, so the user can jump between sections anytime.
+
 ### 7.4 Secondary Navigation
+
+Inside each tool (Breathing, Body mapping, Cookie jar), a home icon on the top-left takes the user back to the Toolbox. The profile icon on the top-right opens a bottom sheet, which is a small secondary navigation on top of the current screen.
 
 ### 7.5 Navigation Hierarchy
 
+1. **Level 1:** Bottom tabs (Herramientas / Al azar / Estadísticas)
+2. **Level 2:** Individual tools (Breathing, Body mapping, Cookie jar), opened from a card on Home
+3. **Overlay:** Profile bottom sheet, opens on top of any screen
+
 ### 7.6 User Flows
+
+- **Pick a tool directly:** Home → tap a tool card → use the tool → home icon back to Home.
+- **Pick a tool randomly:** Al azar tab → tap a shape → lands on a random tool.
+- **Check progress:** Estadísticas tab → view activity numbers and weekly chart.
+- **Check profile:** tap profile icon (any screen) → bottom sheet opens → tap Cerrar to close.
 
 ### 7.7 Navigation Patterns
 
+- Tab bar for top-level switching (always on screen, no extra taps).
+- Home icon for going back one level, always in the same spot (top-left).
+- Bottom sheet for quick info that doesn't need a full new screen (profile).
+- Card taps as the main way to enter a tool, keeping Home simple and visual.
+
 ### 7.8 Navigation Guidelines
+
+- Keep the home icon and profile icon in the same spot on every tool screen, so it feels predictable.
+- Don't nest tools inside each other — every tool should be reachable in 1-2 taps from Home.
+- Use the bottom sheet only for short info, not full flows.
+- Keep the tab bar to 3 items max, so it stays easy to scan.
+
+## Group Contribution
+
+- David Forero: completed section 3 (except 3.2), section 6, and section 7
