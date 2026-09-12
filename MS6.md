@@ -159,8 +159,6 @@ The mascot is a small sprouting seed, representing personal growth, self-discove
 
 ### 5.5 Expressions and Poses
 
-### 5.6 Mascot Usage Guidelines
-
 
 ## 6. UI Prototype
 
