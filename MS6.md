@@ -158,7 +158,18 @@ The mascot is a small sprouting seed, representing personal growth, self-discove
 - Limbs: Simple, stubby arms and legs used for expressive poses.
 
 ### 5.5 Expressions and Poses
-
+| Emotion / Pose | Visual Cues | App Context / Usage |
+| -- | -- | --|
+| Neutral / Welcoming | Soft smile, arms standing relaxed | Default home state, initial app onboarding|
+| Joyful / Celebrating | Open-mouth smile, arm waving or raised | Completing a breathing session, saving a memory|
+| Sad / Tearful | Downward mouth, single teardrop, drooped posture | Logging low mood, empathetic check-in response|
+| Angry / Frustrated | Slanted eyebrows, downturned mouth, hands on hips | Logging anger or frustration in mood tracking|
+| Surprised / Shocked | Wide circular eyes, open oval mouth | Unexpected prompt, sudden mood shift log|
+| Anxious / Nervous | Squiggled mouth, hand touching face/chest | Scream Tank entry, high-stress exercise prompt|
+| Mindful / Zen | Closed eyes, seated cross-legged, calm posture | Active breathing exercises, meditation tool|
+| Ecstatic / Energetic | Wide arms, sparkling stars, joyful movement | Achievement Jar milestones, streak completions|
+| Curious / Puzzled | One wide eye, question mark overhead | "Leave it to chance" random tool selector|
+| Confident / Playful | Subtle wink, sly smile, hands on waist | Encouraging self-reflection prompts|
 
 ## 6. UI Prototype
 
