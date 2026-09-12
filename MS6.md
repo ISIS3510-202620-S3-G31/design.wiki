@@ -274,6 +274,7 @@ Inside each tool (Breathing, Body mapping, Cookie jar), a home icon on the top-l
 1. **Level 1:** Bottom tabs (Herramientas / Al azar / Estadísticas)
 2. **Level 2:** Individual tools (Breathing, Body mapping, Cookie jar), opened from a card on Home
 3. **Overlay:** Profile bottom sheet, opens on top of any screen
+
 <img width="384" height="201" alt="image" src="https://github.com/user-attachments/assets/0b4a70ca-0ddc-45ff-b300-b97914ffe690" />
 
 
