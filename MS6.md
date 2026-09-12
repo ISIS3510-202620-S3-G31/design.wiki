@@ -306,3 +306,4 @@ Inside each tool (Breathing, Body mapping, Cookie jar), a home icon on the top-l
 - Yefran Cespedes: completed section 7
 - Felipe Gaitan: completed section 4
 - Gabriel Guevara: completed section 5
+- Laura Martinez: completed section 1 and section 2
