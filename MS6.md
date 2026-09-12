@@ -134,6 +134,7 @@ When tapping an icon, the touchable area must be at least 48 × 48 px, even if t
 ## 5. Mascot
 
 ### 5.1 Overview
+Our mascot serves as a gentle, reassuring guide throughout the app. Designed to make emotional exploration feel safe and accessible, the character accompanies users during check-ins, breathing exercises, and reflection moments.
 
 ### 5.2 Concept
 
