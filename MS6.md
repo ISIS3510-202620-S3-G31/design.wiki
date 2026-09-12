@@ -260,6 +260,8 @@ The app has two levels: a bottom tab bar for the 3 main sections, and a home ico
 
 ### 7.3 Main Navigation
 
+<img width="363" height="64" alt="image" src="https://github.com/user-attachments/assets/ba94f52e-8055-4e0a-9a98-9c999997d55b" />
+
 A bottom tab bar with 3 tabs: **Herramientas** (Home), **Al azar** (Random), and **Estadísticas** (Stats). It's always visible, so the user can jump between sections anytime.
 
 ### 7.4 Secondary Navigation
@@ -296,6 +298,7 @@ Inside each tool (Breathing, Body mapping, Cookie jar), a home icon on the top-l
 ## Group Contribution
 
 - Laura Avelino: completed section 1, section 2 and section 3.2
-- David Forero: completed section 3 (except 3.2), section 6, and section 7
+- David Forero: completed section 3 (except 3.2), section 6.
+- Yefran Cespedes: completed section 7
 - Felipe Gaitan: completed section 4
 - Gabriel Guevara: completed section 5
