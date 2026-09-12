@@ -266,6 +266,9 @@ A bottom tab bar with 3 tabs: **Herramientas** (Home), **Al azar** (Random), and
 
 ### 7.4 Secondary Navigation
 
+<img width="378" height="408" alt="image" src="https://github.com/user-attachments/assets/ae910d2a-387f-4054-8616-8f6723999205" />
+
+
 Inside each tool (Breathing, Body mapping, Cookie jar), a home icon on the top-left takes the user back to the Toolbox. The profile icon on the top-right opens a bottom sheet, which is a small secondary navigation on top of the current screen.
 
 ### 7.5 Navigation Hierarchy
