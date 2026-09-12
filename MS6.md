@@ -265,9 +265,7 @@ The app has two levels: a bottom tab bar for the 3 main sections, and a home ico
 A bottom tab bar with 3 tabs: **Herramientas** (Home), **Al azar** (Random), and **Estadísticas** (Stats). It's always visible, so the user can jump between sections anytime.
 
 ### 7.4 Secondary Navigation
-
-<img width="378" height="408" alt="image" src="https://github.com/user-attachments/assets/ae910d2a-387f-4054-8616-8f6723999205" />
-
+<img width="378" height="408" alt="image" src="https://github.com/user-attachments/assets/67a9f359-d107-496c-847d-4b597d85ae3d" />
 
 Inside each tool (Breathing, Body mapping, Cookie jar), a home icon on the top-left takes the user back to the Toolbox. The profile icon on the top-right opens a bottom sheet, which is a small secondary navigation on top of the current screen.
 
