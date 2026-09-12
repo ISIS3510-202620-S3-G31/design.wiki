@@ -147,6 +147,15 @@ The mascot is a small sprouting seed, representing personal growth, self-discove
 - Curious & Expressive: Mirrors a wide range of human emotions, showing that experiencing mixed or difficult feelings is a natural part of growth.
 
 ### 5.4 Visual Characteristics
+- Body Shape: A soft, rounded teardrop/seed silhouette in warm cream (#F9DEAA).
+
+- Sprout: A two-leaf teal stem (#2BA79B) atop the head that twitches or adjusts based on mood, symbolizing vitality and growth.
+
+- Glowing Heart: A central, multi-layered gradient heart (transitioning from orange #F8840E to accent red #EB5249) glowing on the torso.
+
+- Facial Features: Minimalist dark brown (#221100) dot eyes, soft line mouth, and expressive line eyebrows for nuanced feelings.
+
+- Limbs: Simple, stubby arms and legs used for expressive poses.
 
 ### 5.5 Expressions and Poses
 
