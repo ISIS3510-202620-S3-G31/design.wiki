@@ -134,7 +134,11 @@ When tapping an icon, the touchable area must be at least 48 × 48 px, even if t
 ## 5. Mascot
 
 ### 5.1 Overview
+
+<img width="50%" alt="Bloom mugshot" src="https://github.com/user-attachments/assets/2693e2ca-0c28-40ed-a34a-40994ac4ac46" />
+
 Our mascot, called Bloom, serves as a gentle, reassuring guide throughout the app. Designed to make emotional exploration feel safe and accessible, the character accompanies users during check-ins, breathing exercises, and reflection moments.
+
 
 ### 5.2 Concept
 The mascot is a small sprouting seed, representing personal growth, self-discovery, and emotional nurturing. At its core is a warm, glowing gradient heart on its chest, symbolizing emotional intelligence and reminding users that every emotion originates from a valid core.
