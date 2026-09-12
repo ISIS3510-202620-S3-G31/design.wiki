@@ -134,7 +134,7 @@ When tapping an icon, the touchable area must be at least 48 × 48 px, even if t
 ## 5. Mascot
 
 ### 5.1 Overview
-Our mascot serves as a gentle, reassuring guide throughout the app. Designed to make emotional exploration feel safe and accessible, the character accompanies users during check-ins, breathing exercises, and reflection moments.
+Our mascot, called Bloom, serves as a gentle, reassuring guide throughout the app. Designed to make emotional exploration feel safe and accessible, the character accompanies users during check-ins, breathing exercises, and reflection moments.
 
 ### 5.2 Concept
 The mascot is a small sprouting seed, representing personal growth, self-discovery, and emotional nurturing. At its core is a warm, glowing gradient heart on its chest, symbolizing emotional intelligence and reminding users that every emotion originates from a valid core.
@@ -158,6 +158,9 @@ The mascot is a small sprouting seed, representing personal growth, self-discove
 - Limbs: Simple, stubby arms and legs used for expressive poses.
 
 ### 5.5 Expressions and Poses
+
+<img width="100%" alt="mascot poses" src="https://github.com/user-attachments/assets/677dba38-15fe-4073-8d7f-00032066ea29" />
+
 | Emotion / Pose | Visual Cues | App Context / Usage |
 | -- | -- | --|
 | Neutral / Welcoming | Soft smile, arms standing relaxed | Default home state, initial app onboarding|
