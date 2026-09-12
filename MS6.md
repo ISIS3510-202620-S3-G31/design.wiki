@@ -140,6 +140,11 @@ Our mascot serves as a gentle, reassuring guide throughout the app. Designed to 
 The mascot is a small sprouting seed, representing personal growth, self-discovery, and emotional nurturing. At its core is a warm, glowing gradient heart on its chest, symbolizing emotional intelligence and reminding users that every emotion originates from a valid core.
 
 ### 5.3 Personality
+- Empathetic & Non-judgmental: Validates all feelings without rating them as "good" or "bad."
+
+- Gentle & Calm: Provides a soothing visual presence without distracting or overwhelming the user.
+
+- Curious & Expressive: Mirrors a wide range of human emotions, showing that experiencing mixed or difficult feelings is a natural part of growth.
 
 ### 5.4 Visual Characteristics
 
