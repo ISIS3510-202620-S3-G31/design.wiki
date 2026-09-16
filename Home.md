@@ -25,4 +25,5 @@ Welcome to our project wiki for ISIS-3510: Mobile Applications Development.
 [MS5](./MS5)
 
 [MS6](./MS6)
+
 [MS7](./MS7)
