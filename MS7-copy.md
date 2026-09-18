@@ -12,7 +12,7 @@ The app makes emotional check-ins easy and stress-free. Users do not need to fin
 # 2. Design Decisions
 
 [Describe the main design decisions made throughout the project.]
-You can find more details in MS6.
+You can find more details in MS6. [MS6](https://github.com/ISIS3510-202620-S3-G31/design/wiki/MS6)
 ---
 
 # 3. Architectural Decisions
@@ -43,6 +43,9 @@ Call-return
 * DAO 
 * Faccade (depronto)
 * Singleton (para prevenir) 
+* Strategy (para el deploid de las herramientnas asi no nos preocupamos por crear uno para cada una, sino uno en general que ayude tammbien a no preocuparnos cuando añadimmos nuevas tools)
+* Factory (para la creación de herramientas pero no estamos seguros)
+* Builder 
 
 
 ### Description
@@ -105,4 +108,5 @@ Call-return
 |---|---|
 | User| [Description] |
 | Tool (abstract) | [Description] |
-| Rating  | [Is the score that one user gives to a specific tool ] |
+| Rating  | Is the score that one user gives to a specific tool  |
+| Emotional checking |   |
