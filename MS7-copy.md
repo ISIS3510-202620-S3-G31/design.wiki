@@ -35,7 +35,7 @@ You can find more details in MS6.
 ## 3.2 Architectural Pattern
 
 **Selected Pattern:**  
-[Name of the architectural pattern.]
+Call-retorn
 
 ### Description
 
