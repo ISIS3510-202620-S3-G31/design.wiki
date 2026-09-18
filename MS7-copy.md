@@ -1,6 +1,6 @@
 ## 1. Value Proposition
  
-### 1.1 Base value proposition
+### 1.1 Value proposition
 For young adults and individuals who want to better recognize, understand, and manage their daily emotions, our application provides a centralized and private emotional toolbox that brings together different coping and reflection exercises in one place. Unlike generic mental health apps that force users into rigid meditation routines or unrealistically assume that people already know how to name their exact emotion upfront, our solution adapts directly to the user immediate mood, context, and energy level. The app makes emotional check-ins easy and stress-free because users do not need to find the perfect label right away. They can log how they feel through quick taps, text, or voice notes, write out their thoughts in a private space without feeling judged, or try situational exercises like the Scream Tank, Tear Collection, Custom Interval Breathing, Body Mapping, or the Achievement Jar. The fundamental value delivered is accessible mental health support that turns everyday emotional check-ins into lasting self-knowledge and balance.
  
 ### 1.2 Context-aware (CAS) features
