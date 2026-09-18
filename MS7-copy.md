@@ -20,104 +20,70 @@ Our smart features create unique value by replacing passive writing and reading 
 
 ---
 
-# 2. Design Decisions
-<br>
-[Describe the main design decisions made throughout the project.]
-You can find more details in MS6. [MS6](https://github.com/ISIS3510-202620-S3-G31/design/wiki/MS6)
----
+# 2. Architectural Decisions
 
-# 3. Architectural Decisions
+The architecture of our application is created to support our main goals: working with an offline first approach, protecting user privacy by saving all personal notes on the phone, and making it easy to add new tools in the future. We use a Call-Return style with a small group of standard mobile patterns so the user interface, business logic, and local database remain separated.
 
-## 3.1 Architectural Style
+### 2.1 Architectural Styles
 
-**Selected Style:**  
-Call-return
+| Style | Layer | Justification | Use in the App |
+|---|---|---|---|
+| Call-Return | Whole App | Protects user privacy by isolating database access so personal notes and feelings never leave the phone without permission. | The user interface calls methods in the ViewModels, the ViewModels call the Domain logic and Tool Factory, and the Domain calls the Repository to read or write local data, with each layer waiting for the return value. |
 
-### Description
+### 2.2 Architectural Patterns
 
-[Describe the architectural style and how it is applied to the project.]
+| Pattern | Layer | Justification | Use in the App |
+|---|---|---|---|
+| MVVM | Presentation Layer | Keeps active exercises running smoothly without losing user input or resetting timers during screen rotations, and updates charts automatically. | All screens observe reactive StateFlow streams exposed by ViewModels. For example, during Custom Interval Breathing the ViewModel preserves the active countdown timer when the user rotates the device, and when a check-in is submitted the dashboard screen updates its charts automatically. |
+| Repository | Data Layer | Guarantees that the app is offline first so users experiencing acute emotional distress can open tools and log data with zero loading delay. | EmotionRepository serves as the single source of truth for the app. It directly connects to the local Room database to save new check-in entries, retrieve stored Achievement Jar notes, and load tool settings without making any network requests. |
 
-### Reason for Selection
+### 2.3 Design Patterns
 
-[Explain why this style was selected.]
-
----
-
-## 3.2 Architectural Patterns
-
-**Selected Pattern:**  
-* N-tier
-* MVVM 
-* Reposoitory 
-
-## 3.3 Design Patterns 
-* DAO 
-* Faccade (depronto)
-* Singleton (para prevenir) 
-* Strategy (para el deploid de las herramientnas asi no nos preocupamos por crear uno para cada una, sino uno en general que ayude tammbien a no preocuparnos cuando añadimmos nuevas tools)
-* Factory (para la creación de herramientas pero no estamos seguros)
-* Builder 
-
-
-### Description
-
-[Describe the architectural pattern and how it is applied to the project.]
-
-### Reason for Selection
-
-[Explain why this pattern was selected.]
+| Pattern | Layer | Justification | Use in the App |
+|---|---|---|---|
+| Strategy | Domain Layer | Follows the Open/Closed Principle by allowing the team to add new coping tools in future sprints without modifying the main player screen or navigation code. | Every coping exercise including Scream Tank, Custom Breathing, Tear Collection, Body Mapping, Achievement Jar, Photo of the Day, and Emotional Detective implements the shared EmotionalToolStrategy interface with start, processInput, and complete methods. The single ToolPlayer container executes any active tool through this interface. |
+| Factory Method | Domain Layer | Avoids writing large if-else blocks and hardware setup routines inside user interface screens, keeping the view code simple and clean. | The ToolFactory class takes a ToolType parameter and instantiates the concrete strategy, injecting its specific hardware requirements. It initializes the AudioRecordManager for the Scream Tank, configures the VibratorController for Custom Breathing, and connects local database handles for Tear Collection and Achievement Jar. |
+| DAO | Data Layer | Isolates raw SQLite queries from business logic so database changes do not break domain rules or user interface components. | EmotionCheckInDao and ToolRecordDao define clean database methods using Room annotations to insert check-in records, query weekly mood history for the dashboard, and fetch random positive notes from the Achievement Jar. |
 
 ---
 
-## 3.3 Components Diagram
+## 2.4 Class Diagram
 
-![Components Diagram](link-to-image)
+![Class Diagram](link-to-class-diagram)
 
-### Description
-
-[Explain the main components and their responsibilities.]
-
-### Components
-
-| Component | Responsibility |
-|---|---|
-| [Component 1] | [Description] |
-| [Component 2] | [Description] |
-| [Component 3] | [Description] |
-
----
-
-## 3.4 Deployment Diagram
-
-![Deployment Diagram](link-to-image)
-
-### Description
-
-[Explain how the system is deployed and how the different elements communicate.]
-
-### Deployment Elements
-
-| Element | Description |
-|---|---|
-| [Element 1] | [Description] |
-| [Element 2] | [Description] |
-| [Element 3] | [Description] |
+| Class or Enumeration | Type | Attributes and Methods | Responsibility |
+|---|---|---|---|
+| EmotionType | Enumeration | RAGE, ANXIETY, SADNESS, OVERTHINKING, TIREDNESS, CALM | List of emotions the user can select during check-in. |
+| IntensityLevel | Enumeration | LOW, MEDIUM, HIGH, CRISIS | Scale of how strong the emotion feels. |
+| ToolType | Enumeration | SCREAM_TANK, CUSTOM_BREATHING, TEAR_COLLECTION, BODY_MAPPING, ACHIEVEMENT_JAR, PHOTO_OF_THE_DAY, EMOTIONAL_DETECTIVE | Unique identifiers for all tools in the toolbox. |
+| SensoryBodyZone | Enumeration | HEAD, CHEST, STOMACH, SHOULDERS, HANDS | Physical areas used in the Body Mapping exercise. |
+| User | Domain Class | id: String, name: String, createdAt: Date | Basic profile data stored locally on the phone. |
+| CheckInRecord | Domain Class | id: Long, timestamp: Date, emotion: EmotionType, intensity: IntensityLevel, note: String, energyLevel: Int | Stores a single emotional check-in entry. |
+| ContextTag | Domain Class | id: Long, label: String, category: String | Situational tags like Exams, Commute, or Insomnia linked to check-ins. |
+| EmotionalToolStrategy | Interface | start(), processInput(), complete() | Common interface implemented by all exercise classes. |
+| ScreamTankTool | Domain Class | durationSeconds: Int, peakDecibels: Float, execute() | Uses microphone sensing to let the user blow or scream away tension. |
+| BreathingTool | Domain Class | inhaleSeconds: Int, holdSeconds: Int, exhaleSeconds: Int, execute() | Controls custom interval pacing and triggers haptic vibration pulses. |
+| TearCollectionTool | Domain Class | cryingCount: Int, reliefNote: String, execute() | Keeps track of crying episodes and allows logging relief notes. |
+| BodyMappingTool | Domain Class | selectedZone: SensoryBodyZone, sensation: String, execute() | Lets users tap body zones to map where they physically feel tension. |
+| AchievementJarTool | Domain Class | noteTitle: String, noteContent: String, saveNote(), getRandomNote() | Saves small daily wins in a jar and pulls them out on bad days. |
+| PhotoOfTheDayTool | Domain Class | photoUri: String, timestamp: Date, savePhoto() | Saves one daily caption-free picture as a visual grounding anchor. |
+| EmotionalDetectiveTool | Domain Class | questionStep: Int, detectedTrigger: String, analyzeAnswers() | Guides the user through simple questions to find root triggers. |
+| ToolFactory | Factory Class | createTool(toolType: ToolType): EmotionalToolStrategy | Creates the concrete tool object and connects its sensors or timers. |
+| EmotionRepository | Repository Class | saveCheckIn(record), getWeeklyHistory(): List | Manages saving and reading records from the local database. |
+| EmotionCheckInDao | DAO Interface | insertCheckIn(record), getRecentCheckIns() | SQL queries to read and write check-in data in SQLite. |
 
 ---
 
-## 3.5 Class Diagram
+## 2.5 Components Diagram
 
-![Class Diagram](link-to-image)
+![Components Diagram](link-to-components-diagram)
 
-### Description
-
-[Explain the main classes, their responsibilities, and their relationships.]
-
-### Main Classes
-
-| Class | Responsibility |
-|---|---|
-| User| [Description] |
-| Tool (abstract) | [Description] |
-| Rating  | Is the score that one user gives to a specific tool  |
-| Emotional checking |   |
+| Tier | Component | Responsibility |
+|---|---|---|
+| Client Tier | UI Views and Navigation | Renders the dashboard, check-in screen, and active tool views. |
+| Client Tier | Emotion ViewModels | Holds screen state, listens to UI clicks, and communicates with domain logic. |
+| Logic Tier | Tool Execution Engine | Runs the active coping exercise through the Strategy interface. |
+| Logic Tier | Tool Factory | Creates the concrete tool objects and connects their needed hardware. |
+| Logic Tier | CAS Inference Engine | Checks the selected emotion, tags, and time of day to suggest the best tool. |
+| Data Tier | Emotion Repository | Acts as the single local access point for all check-in and tool history. |
+| Data Tier | Room Database and DAOs | Executes data operations on the encrypted local SQLite database. |
