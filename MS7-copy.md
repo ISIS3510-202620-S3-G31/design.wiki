@@ -32,10 +32,13 @@ Call-return
 
 ---
 
-## 3.2 Architectural Pattern
+## 3.2 Architectural Patterns
 
 **Selected Pattern:**  
-Call-retorn
+* N-tier
+* MVVM 
+* Reposoitory 
+* DAO 
 
 ### Description
 
