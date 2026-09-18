@@ -38,7 +38,12 @@ Call-return
 * N-tier
 * MVVM 
 * Reposoitory 
+
+## 3.3 Design Patterns 
 * DAO 
+* Faccade (depronto)
+* Singleton (para prevenir) 
+
 
 ### Description
 
@@ -98,6 +103,6 @@ Call-return
 
 | Class | Responsibility |
 |---|---|
-| [Class 1] | [Description] |
-| [Class 2] | [Description] |
-| [Class 3] | [Description] |
+| User| [Description] |
+| Tool (abstract) | [Description] |
+| Rating  | [Is the score that one user gives to a specific tool ] |
