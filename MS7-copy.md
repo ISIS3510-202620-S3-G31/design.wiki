@@ -20,7 +20,7 @@ You can find more details in MS6.
 ## 3.1 Architectural Style
 
 **Selected Style:**  
-[Name of the architectural style.]
+Call-return
 
 ### Description
 
