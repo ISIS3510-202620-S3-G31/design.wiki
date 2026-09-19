@@ -61,8 +61,9 @@ The architecture of our application is created to support our main goals: workin
 
 <img width="100%" alt="Deployment Diagram" src="https://github.com/user-attachments/assets/acb6b2ba-0606-4246-9149-2d15316c8f58" />
 
-
 # 3. MockUps
+
+Para ver los mockups en Figma, dirijase a: [Mockups - Móviles](https://www.figma.com/design/rRK2PaQHviIX9whD0YEaKL/Mockups---Moviles?node-id=0-1&t=YKG4f4zlJjr8KkCW-1)
 
 ### Felipe Gaitan 
 <img src="https://github.com/user-attachments/assets/bd7075e3-0fd5-4f3d-bb02-6686767cd985" width="40%" alt="Photo of the day" />
