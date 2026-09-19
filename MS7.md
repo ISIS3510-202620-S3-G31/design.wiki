@@ -48,8 +48,7 @@ The architecture of our application is created to support our main goals: workin
 
 ## 2.4 Class Diagram
 
-<img width="100%" alt="Arquitectura - Moviles - Digramas de clases (1)" src="https://github.com/user-attachments/assets/36cc321f-b835-4c80-93ee-c0449c20ed10" />
-
+<img width="100%" alt="Arquitectura - Moviles - Digramas de clases" src="https://github.com/user-attachments/assets/b815b3f5-154a-46a4-8f50-c5524577ed45" />
 
 ---
 
@@ -60,3 +59,11 @@ The architecture of our application is created to support our main goals: workin
 ## 2.6 Deployment Diagram
 
 <img width="100%" alt="Deployment Diagram" src="https://github.com/user-attachments/assets/acb6b2ba-0606-4246-9149-2d15316c8f58" />
+
+
+# 3. MockUps
+
+
+# 4. Native Prototypes
+# 4.1. Flutter
+# 4.2. Kotlin
