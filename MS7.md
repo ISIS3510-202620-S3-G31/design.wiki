@@ -72,7 +72,8 @@ The architecture of our application is created to support our main goals: workin
 
 ### Laura Avelino 
 
-<img width=100% alt="Scream Tank" src="https://github.com/user-attachments/assets/47d2efad-8bc3-40b1-960e-60366d23c39e" />
+<img width="40%" alt="Scream Tank" src="https://github.com/user-attachments/assets/47d2efad-8bc3-40b1-960e-60366d23c39e" />
+<img width="40%"  alt="Body mapping" src="https://github.com/user-attachments/assets/7acd762c-3e65-4f44-9832-5ef04dbf2baf" />
 
 
 # 4. Native Prototypes
