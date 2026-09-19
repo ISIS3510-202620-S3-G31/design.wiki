@@ -42,7 +42,6 @@ The architecture of our application is created to support our main goals: workin
 | Pattern | Layer | Justification | Use in the App |
 |---|---|---|---|
 | Strategy | Domain Layer | Follows the Open/Closed Principle by allowing the team to add new coping tools in future sprints without modifying the main player screen or navigation code. | Every coping exercise including Scream Tank, Custom Breathing, Tear Collection, Body Mapping, Achievement Jar, Photo of the Day, and Emotional Detective implements the shared EmotionalToolStrategy interface with start, processInput, and complete methods. The single ToolPlayer container executes any active tool through this interface. |
-| Factory Method | Domain Layer | Avoids writing large if-else blocks and hardware setup routines inside user interface screens, keeping the view code simple and clean. | The ToolFactory class takes a ToolType parameter and instantiates the concrete strategy, injecting its specific hardware requirements. It initializes the AudioRecordManager for the Scream Tank, configures the VibratorController for Custom Breathing, and connects local database handles for Tear Collection and Achievement Jar. |
 | DAO | Data Layer | Isolates raw SQLite queries from business logic so database changes do not break domain rules or user interface components. | EmotionCheckInDao and ToolRecordDao define clean database methods using Room annotations to insert check-in records, query weekly mood history for the dashboard, and fetch random positive notes from the Achievement Jar. |
 
 ---
@@ -51,39 +50,8 @@ The architecture of our application is created to support our main goals: workin
 
 ![Class Diagram](link-to-class-diagram)
 
-| Class or Enumeration | Type | Attributes and Methods | Responsibility |
-|---|---|---|---|
-| EmotionType | Enumeration | RAGE, ANXIETY, SADNESS, OVERTHINKING, TIREDNESS, CALM | List of emotions the user can select during check-in. |
-| IntensityLevel | Enumeration | LOW, MEDIUM, HIGH, CRISIS | Scale of how strong the emotion feels. |
-| ToolType | Enumeration | SCREAM_TANK, CUSTOM_BREATHING, TEAR_COLLECTION, BODY_MAPPING, ACHIEVEMENT_JAR, PHOTO_OF_THE_DAY, EMOTIONAL_DETECTIVE | Unique identifiers for all tools in the toolbox. |
-| SensoryBodyZone | Enumeration | HEAD, CHEST, STOMACH, SHOULDERS, HANDS | Physical areas used in the Body Mapping exercise. |
-| User | Domain Class | id: String, name: String, createdAt: Date | Basic profile data stored locally on the phone. |
-| CheckInRecord | Domain Class | id: Long, timestamp: Date, emotion: EmotionType, intensity: IntensityLevel, note: String, energyLevel: Int | Stores a single emotional check-in entry. |
-| ContextTag | Domain Class | id: Long, label: String, category: String | Situational tags like Exams, Commute, or Insomnia linked to check-ins. |
-| EmotionalToolStrategy | Interface | start(), processInput(), complete() | Common interface implemented by all exercise classes. |
-| ScreamTankTool | Domain Class | durationSeconds: Int, peakDecibels: Float, execute() | Uses microphone sensing to let the user blow or scream away tension. |
-| BreathingTool | Domain Class | inhaleSeconds: Int, holdSeconds: Int, exhaleSeconds: Int, execute() | Controls custom interval pacing and triggers haptic vibration pulses. |
-| TearCollectionTool | Domain Class | cryingCount: Int, reliefNote: String, execute() | Keeps track of crying episodes and allows logging relief notes. |
-| BodyMappingTool | Domain Class | selectedZone: SensoryBodyZone, sensation: String, execute() | Lets users tap body zones to map where they physically feel tension. |
-| AchievementJarTool | Domain Class | noteTitle: String, noteContent: String, saveNote(), getRandomNote() | Saves small daily wins in a jar and pulls them out on bad days. |
-| PhotoOfTheDayTool | Domain Class | photoUri: String, timestamp: Date, savePhoto() | Saves one daily caption-free picture as a visual grounding anchor. |
-| EmotionalDetectiveTool | Domain Class | questionStep: Int, detectedTrigger: String, analyzeAnswers() | Guides the user through simple questions to find root triggers. |
-| ToolFactory | Factory Class | createTool(toolType: ToolType): EmotionalToolStrategy | Creates the concrete tool object and connects its sensors or timers. |
-| EmotionRepository | Repository Class | saveCheckIn(record), getWeeklyHistory(): List | Manages saving and reading records from the local database. |
-| EmotionCheckInDao | DAO Interface | insertCheckIn(record), getRecentCheckIns() | SQL queries to read and write check-in data in SQLite. |
-
 ---
 
 ## 2.5 Components Diagram
-
+<img width="4096" height="1477" alt="image" src="https://github.com/user-attachments/assets/42509af5-2e7c-40a8-a51b-bf7459bf169f" />
 ![Components Diagram](link-to-components-diagram)
-
-| Tier | Component | Responsibility |
-|---|---|---|
-| Client Tier | UI Views and Navigation | Renders the dashboard, check-in screen, and active tool views. |
-| Client Tier | Emotion ViewModels | Holds screen state, listens to UI clicks, and communicates with domain logic. |
-| Logic Tier | Tool Execution Engine | Runs the active coping exercise through the Strategy interface. |
-| Logic Tier | Tool Factory | Creates the concrete tool objects and connects their needed hardware. |
-| Logic Tier | CAS Inference Engine | Checks the selected emotion, tags, and time of day to suggest the best tool. |
-| Data Tier | Emotion Repository | Acts as the single local access point for all check-in and tool history. |
-| Data Tier | Room Database and DAOs | Executes data operations on the encrypted local SQLite database. |
