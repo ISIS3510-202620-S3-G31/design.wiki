@@ -45,6 +45,7 @@ The architecture of our application is created to support our main goals: workin
 | DAO | Data Layer | Isolates raw SQLite queries from business logic so database changes do not break domain rules or user interface components. | EmotionCheckInDao and ToolRecordDao define clean database methods using Room annotations to insert check-in records, query weekly mood history for the dashboard, and fetch random positive notes from the Achievement Jar. |
 
 ---
+For all the following diagrams, you can find them here: [Lucidchart Diagrams](https://lucid.app/lucidchart/75d9d39d-cf3b-4f9b-9520-5378fe915aa6/edit?viewport_loc=-944%2C-2243%2C7314%2C3004%2C0_0&invitationId=inv_15df7c4f-83ad-42df-87f1-84071c5196e3)
 
 ## 2.4 Class Diagram
 
