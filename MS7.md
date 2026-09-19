@@ -48,7 +48,7 @@ The architecture of our application is created to support our main goals: workin
 
 ## 2.4 Class Diagram
 
-!<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7f723e35-f581-4f32-84b1-d3cd84b8190d" />
+<img width="100%" alt="Arquitectura - Moviles - Digramas de clases" src="https://github.com/user-attachments/assets/b815b3f5-154a-46a4-8f50-c5524577ed45" />
 
 ---
 
