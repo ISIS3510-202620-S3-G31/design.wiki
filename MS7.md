@@ -76,6 +76,7 @@ The architecture of our application is created to support our main goals: workin
 <img width="40%"  alt="Body mapping" src="https://github.com/user-attachments/assets/7acd762c-3e65-4f44-9832-5ef04dbf2baf" />
 
 ### Laura Martinez
+I designed the mockups for Emotional Detective and Tear Collection, creating guided flows where users can investigate situational triggers behind their current mood through sequential clues, as well as privately log crying episodes inside a digital jar to track emotional relief and practice self-compassion.
 <img width="100%" alt="Emotion Detective" src="https://github.com/user-attachments/assets/858e3ba2-080a-431a-9749-aeaf9deba765" />
 <img width="100%" alt="Tear Collection" src="https://github.com/user-attachments/assets/8d9d9b23-e4cf-4e99-9c76-95af845d25c9" />
 
