@@ -53,5 +53,9 @@ The architecture of our application is created to support our main goals: workin
 ---
 
 ## 2.5 Components Diagram
-<img width="4096" height="1477" alt="image" src="https://github.com/user-attachments/assets/42509af5-2e7c-40a8-a51b-bf7459bf169f" />
-![Components Diagram](link-to-components-diagram)
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/42509af5-2e7c-40a8-a51b-bf7459bf169f" />
+
+## 2.6 Deployment Diagram
+
+<img width="100%" alt="Deployment Diagram" src="https://github.com/user-attachments/assets/acb6b2ba-0606-4246-9149-2d15316c8f58" />
