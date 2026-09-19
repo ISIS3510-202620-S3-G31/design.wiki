@@ -65,5 +65,5 @@ The architecture of our application is created to support our main goals: workin
 
 
 # 4. Native Prototypes
-# 4.1. Flutter
-# 4.2. Kotlin
+## 4.1. Flutter
+## 4.2. Kotlin
