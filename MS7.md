@@ -88,3 +88,4 @@ I designed the mockups for Emotional Detective and Tear Collection, creating gui
 # 4. Native Prototypes
 ## 4.1. Flutter
 ## 4.2. Kotlin
+[Kotlin](https://github.com/[ISIS3510-202620-S3-G31/frontend-kotlin](https://github.com/ISIS3510-202620-S3-G31/frontend-kotlin))
