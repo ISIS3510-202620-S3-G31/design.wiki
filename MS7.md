@@ -85,6 +85,10 @@ I designed the mockups for Emotional Detective and Tear Collection, creating gui
 ### David Forero
 <img width="100%" alt="Tool Hub, Achievement Jar and Custom Breathing" src="https://github.com/user-attachments/assets/ea51c0f1-e326-4655-96fe-e450d73b092d" />
 
+### Yefran Cespedes
+<img width="509" height="489" alt="image" src="https://github.com/user-attachments/assets/dcfd7093-8ca0-42da-8b5d-349cc22de48d" />
+
+
 # 4. Native Prototypes
 
 Para la implementación de los prototipos nativos, trabajamos de manera respectiva en cada uno de los frontends. Cabe aclarar que, si bien en la fase de diseño se generaron 2 mockups por cada miembro del equipo, para la implementación nativa nos repartimos equitativamente entre los subgrupos de Kotlin y Flutter con el objetivo de desarrollar exactamente lo mismo en ambas plataformas. 
