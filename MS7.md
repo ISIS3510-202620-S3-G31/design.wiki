@@ -48,7 +48,7 @@ The architecture of our application is created to support our main goals: workin
 
 ## 2.4 Class Diagram
 
-![Class Diagram](link-to-class-diagram)
+!<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7f723e35-f581-4f32-84b1-d3cd84b8190d" />
 
 ---
 
