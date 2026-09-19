@@ -65,9 +65,9 @@ The architecture of our application is created to support our main goals: workin
 # 3. MockUps
 
 Felipe G
-<img width="100%" alt="Photo of the day" src="https://github.com/user-attachments/assets/bd7075e3-0fd5-4f3d-bb02-6686767cd985" />
+<img width="40%" alt="Photo of the day" src="https://github.com/user-attachments/assets/bd7075e3-0fd5-4f3d-bb02-6686767cd985" />
 
-<img width="100%" alt="Blow it out" src="https://github.com/user-attachments/assets/b127f42d-c300-4872-b1fd-085c0179b2d4" />
+<img width="50%" alt="Blow it out" src="https://github.com/user-attachments/assets/b127f42d-c300-4872-b1fd-085c0179b2d4" />
 
 
 
