@@ -86,6 +86,18 @@ I designed the mockups for Emotional Detective and Tear Collection, creating gui
 <img width="100%" alt="Tool Hub, Achievement Jar and Custom Breathing" src="https://github.com/user-attachments/assets/ea51c0f1-e326-4655-96fe-e450d73b092d" />
 
 # 4. Native Prototypes
+
+Para la implementación de los prototipos nativos, trabajamos de manera respectiva en cada uno de los frontends. Cabe aclarar que, si bien en la fase de diseño se generaron 2 mockups por cada miembro del equipo, para la implementación nativa nos repartimos equitativamente entre los subgrupos de Kotlin y Flutter con el objetivo de desarrollar exactamente lo mismo en ambas plataformas. 
+
+De esta manera, en ambos repositorios se dejó lista la pantalla principal de herramientas (Tool Hub) junto con las siguientes *tools*:
+- Custom Breathing
+- Scream Tank
+- Photo of the Day
+- Emotional Detective
+- Tear Collection
+
 ## 4.1. Flutter
+[Repositorio Flutter](https://github.com/ISIS3510-202620-S3-G31/frontend-flutter.git)
+
 ## 4.2. Kotlin
-[Kotlin](https://github.com/[ISIS3510-202620-S3-G31/frontend-kotlin](https://github.com/ISIS3510-202620-S3-G31/frontend-kotlin))
+[Repositorio Kotlin](https://github.com/ISIS3510-202620-S3-G31/frontend-kotlin)
