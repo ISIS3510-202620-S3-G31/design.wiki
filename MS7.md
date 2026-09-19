@@ -80,7 +80,8 @@ I designed the mockups for Emotional Detective and Tear Collection, creating gui
 <img width="100%" alt="Emotion Detective" src="https://github.com/user-attachments/assets/858e3ba2-080a-431a-9749-aeaf9deba765" />
 <img width="100%" alt="Tear Collection" src="https://github.com/user-attachments/assets/8d9d9b23-e4cf-4e99-9c76-95af845d25c9" />
 
-
+### David Forero
+<img width="100%" alt="Tool Hub, Achievement Jar and Custom Breathing" src="https://github.com/user-attachments/assets/ea51c0f1-e326-4655-96fe-e450d73b092d" />
 
 # 4. Native Prototypes
 ## 4.1. Flutter
